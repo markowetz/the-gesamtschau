@@ -1,0 +1,101 @@
+{
+ "videos": [
+  {
+   "id": "V12",
+   "title": {
+    "de": "Bis zu welcher Größe kann sich eine Gruppe noch selbst organisieren?",
+    "en": "Up to what size can a group still organize itself?",
+    "fr": "Jusqu'à quelle taille un groupe peut-il encore s'organiser lui-même ?",
+    "es": "¿Hasta qué tamaño puede un grupo organizarse por sí mismo?",
+    "pt": "Até que tamanho um grupo ainda consegue se organizar sozinho?",
+    "ru": "До какого размера группа ещё может организовываться сама?"
+   },
+   "description": {
+    "de": "Ohne Regeln organisieren sich erstaunlich wenige Menschen: etwa siebzehn. Jenseits dieser Grenze – Dunbars Schallmauer – braucht es Regeln statt Blicke, und die Geschichte der Menschheit wird zu einem Kampf gegen diese Mauer.",
+    "en": "Surprisingly few people can organize themselves without rules: about seventeen. Beyond that limit – Dunbar's wall – it takes rules instead of eyes, and human history becomes a struggle against this wall.",
+    "fr": "Sans règles, étonnamment peu de personnes s'organisent elles-mêmes : environ dix-sept. Au-delà de cette limite – le mur de Dunbar – il faut des règles plutôt que des regards, et l'histoire de l'humanité devient une lutte contre ce mur.",
+    "es": "Sin reglas, sorprendentemente pocas personas se organizan solas: unas diecisiete. Más allá de ese límite – el muro de Dunbar – hacen falta reglas en lugar de miradas, y la historia de la humanidad se convierte en una lucha contra este muro.",
+    "pt": "Sem regras, surpreendentemente poucas pessoas se organizam sozinhas: cerca de dezessete. Além desse limite – o muro de Dunbar – são necessárias regras em vez de olhares, e a história da humanidade se torna uma luta contra esse muro.",
+    "ru": "Без правил самостоятельно организуются удивительно немногие: около семнадцати человек. За этой границей – стеной Данбара – нужны правила вместо взглядов, и история человечества становится борьбой с этой стеной."
+   },
+   "mp4": {
+    "de": "https://archive.org/download/the-gesamtschau-v12-dunbar-wall/de-V12-schallmauer-mesh-rw.mp4",
+    "en": "https://archive.org/download/the-gesamtschau-v12-dunbar-wall/en-V12-dunbar-wall-mesh-rw.mp4",
+    "fr": "https://archive.org/download/the-gesamtschau-v12-dunbar-wall/fr-V12-mur-de-dunbar-mesh-rw.mp4",
+    "es": "https://archive.org/download/the-gesamtschau-v12-dunbar-wall/es-V12-muro-de-dunbar-mesh-rw.mp4",
+    "pt": "https://archive.org/download/the-gesamtschau-v12-dunbar-wall/pt-V12-muro-de-dunbar-mesh-rw.mp4",
+    "ru": "https://archive.org/download/the-gesamtschau-v12-dunbar-wall/ru-V12-stena-danbara-mesh-rw.mp4"
+   },
+   "archive": "https://archive.org/details/the-gesamtschau-v12-dunbar-wall",
+   "license": "CC BY-ND 4.0",
+   "posts": {
+    "Bluesky": {
+     "de": "https://bsky.app/profile/the-gesamtschau-de.bsky.social/post/3n3mhydeorz22",
+     "en": "https://bsky.app/profile/the-gesamtschau-en.bsky.social/post/3n3mlqebska2s",
+     "fr": "https://bsky.app/profile/the-gesamtschau-fr.bsky.social/post/3n3mmpwl3om2i",
+     "es": "https://bsky.app/profile/the-gesamtschau-es.bsky.social/post/3n3mmgaxqjl23",
+     "pt": "https://bsky.app/profile/the-gesamtschau-pt.bsky.social/post/3n3mm63oe332x",
+     "ru": "https://bsky.app/profile/the-gesamtschau-ru.bsky.social/post/3n3mmyis5dg2m"
+    },
+    "Telegram": {
+     "de": "https://t.me/the_gesamtschau_de/3",
+     "en": "https://t.me/the_gesamtschau_en/2",
+     "fr": "https://t.me/the_gesamtschau_fr/2",
+     "es": "https://t.me/the_gesamtschau_es/2",
+     "pt": "https://t.me/the_gesamtschau_pt/2",
+     "ru": "https://t.me/the_gesamtschau_ru/2"
+    },
+    "Mastodon": {
+     "de": "https://mastodon.social/@The_Gesamtschau/117712228509256015",
+     "en": "https://mastodon.social/@the_gesamtschau_en/117712335042219342",
+     "fr": "https://mastodon.social/@the_gesamtschau_fr/117712339464018830",
+     "es": "https://mastodon.social/@the_gesamtschau_es/117712365418956722",
+     "pt": "https://mastodon.social/@the_gesamtschau_pt/117712347070372981",
+     "ru": "https://mastodon.social/@the_gesamtschau_ru/117712350365980144"
+    },
+    "PeerTube": {
+     "de": "https://clip.place/w/fvWjAEuKYrKLb8H8eLo3WX",
+     "en": "https://clip.place/w/8CCGRRbLF6qvi7KTo7QuPf",
+     "fr": "https://clip.place/w/sk3aX6UjTwuQWa66sk6sFM",
+     "es": "https://clip.place/w/jd2XTVrBqsYSjGZdbseiiH",
+     "pt": "https://clip.place/w/gBxXNmk1aDbvrdZAWZfgRW",
+     "ru": "https://clip.place/w/xujwceSA67voLogQv2Vddc"
+    }
+   }
+  }
+ ],
+ "channels": {
+  "Bluesky": {
+   "de": "https://bsky.app/profile/the-gesamtschau-de.bsky.social",
+   "en": "https://bsky.app/profile/the-gesamtschau-en.bsky.social",
+   "fr": "https://bsky.app/profile/the-gesamtschau-fr.bsky.social",
+   "es": "https://bsky.app/profile/the-gesamtschau-es.bsky.social",
+   "pt": "https://bsky.app/profile/the-gesamtschau-pt.bsky.social",
+   "ru": "https://bsky.app/profile/the-gesamtschau-ru.bsky.social"
+  },
+  "Telegram": {
+   "de": "https://t.me/the_gesamtschau_de",
+   "en": "https://t.me/the_gesamtschau_en",
+   "fr": "https://t.me/the_gesamtschau_fr",
+   "es": "https://t.me/the_gesamtschau_es",
+   "pt": "https://t.me/the_gesamtschau_pt",
+   "ru": "https://t.me/the_gesamtschau_ru"
+  },
+  "Mastodon": {
+   "de": "https://mastodon.social/@The_Gesamtschau",
+   "en": "https://mastodon.social/@the_gesamtschau_en",
+   "fr": "https://mastodon.social/@the_gesamtschau_fr",
+   "es": "https://mastodon.social/@the_gesamtschau_es",
+   "pt": "https://mastodon.social/@the_gesamtschau_pt",
+   "ru": "https://mastodon.social/@the_gesamtschau_ru"
+  },
+  "PeerTube": {
+   "de": "https://clip.place/c/the_gesamtschau_de",
+   "en": "https://clip.place/c/the_gesamtschau_en",
+   "fr": "https://clip.place/c/the_gesamtschau_fr",
+   "es": "https://clip.place/c/the_gesamtschau_es",
+   "pt": "https://clip.place/c/the_gesamtschau_pt",
+   "ru": "https://clip.place/c/the_gesamtschau_ru"
+  }
+ }
+}
