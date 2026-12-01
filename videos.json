@@ -60,6 +60,9 @@
      "es": "https://clip.place/w/jd2XTVrBqsYSjGZdbseiiH",
      "pt": "https://clip.place/w/gBxXNmk1aDbvrdZAWZfgRW",
      "ru": "https://clip.place/w/xujwceSA67voLogQv2Vddc"
+    },
+    "Facebook": {
+     "en": "https://www.facebook.com/637436586112398/videos/1124783793653502/"
     }
    }
   }
@@ -96,6 +99,14 @@
    "es": "https://clip.place/c/the_gesamtschau_es",
    "pt": "https://clip.place/c/the_gesamtschau_pt",
    "ru": "https://clip.place/c/the_gesamtschau_ru"
+  },
+  "Facebook": {
+   "de": "https://www.facebook.com/637436586112398",
+   "en": "https://www.facebook.com/637436586112398",
+   "fr": "https://www.facebook.com/637436586112398",
+   "es": "https://www.facebook.com/637436586112398",
+   "pt": "https://www.facebook.com/637436586112398",
+   "ru": "https://www.facebook.com/637436586112398"
   }
  }
 }
