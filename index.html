@@ -161,8 +161,6 @@
     .video-wrap { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: flex-start; margin-top: 0.5rem; }
     .video-col { width: 100%; max-width: 320px; }
     .video-wrap video { width: 100%; aspect-ratio: 9 / 16; background: #000; border: 1px solid var(--border); }
-    .video-meta { flex: 1 1 260px; }
-    .video-title { font-weight: 700; color: var(--yellow); margin-bottom: 0.6rem; }
     /* Platform links */
     .platform-links {
       display: flex;
@@ -376,17 +374,6 @@
         <div class="video-col">
           <video id="video-player" controls preload="metadata" playsinline></video>
           <div id="video-channels" class="platform-links"></div>
-        </div>
-        <div class="video-meta">
-          <p id="video-title" class="body-text video-title"></p>
-          <p id="video-desc" class="body-text"></p>
-          <p class="note"
-             data-de="Stimme synthetisch, Avatar computergeneriert. Inhalt und Redaktion: Alexander Markowetz. Lizenz CC BY-ND 4.0."
-             data-en="Synthetic voice, computer-generated avatar. Content and editing: Alexander Markowetz. License CC BY-ND 4.0."
-             data-es="Voz sintética, avatar generado por ordenador. Contenido y edición: Alexander Markowetz. Licencia CC BY-ND 4.0."
-             data-pt="Voz sintética, avatar gerado por computador. Conteúdo e edição: Alexander Markowetz. Licença CC BY-ND 4.0."
-             data-fr="Voix synthétique, avatar généré par ordinateur. Contenu et rédaction : Alexander Markowetz. Licence CC BY-ND 4.0."
-             data-ru="Синтетический голос, компьютерный аватар. Содержание и редакция: Александр Марковец. Лицензия CC BY-ND 4.0."></p>
         </div>
       </div>
     </section>
@@ -616,8 +603,6 @@
       const src = (v.mp4[lang] || v.mp4.en || Object.values(v.mp4)[0]) + '#t=5';   // Vorschaubild: Moderator mit Bauchbinde
       const player = document.getElementById('video-player');
       if (player.getAttribute('src') !== src) player.setAttribute('src', src);
-      document.getElementById('video-title').textContent = v.title[lang] || v.title.en;
-      document.getElementById('video-desc').textContent = v.description[lang] || v.description.en;
       const box = document.getElementById('video-channels');
       box.innerHTML = '';
       Object.entries(VIDEOS.channels).forEach(([name, urls]) => {
