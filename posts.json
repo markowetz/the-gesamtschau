@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-02",
+    "date": "2026-12-02",
+    "translations": {
+      "de": {
+        "title": "The Gesamtschau gibt es jetzt als Video",
+        "body": "Jeden Sonntag erscheint ein kurzes Erklärvideo zu Digitalisierung und Gesellschaft – in sechs Sprachen.\n\nZu sehen auf Bluesky, Telegram, Mastodon und PeerTube in allen sechs Sprachen, auf Facebook, Instagram und Threads auf Englisch, auf LinkedIn auf Deutsch und dauerhaft im Internet Archive. Die Links stehen im Abschnitt Videos auf dieser Seite.\n\nStimme synthetisch, Avatar computergeneriert. Inhalt und Redaktion: Alex Markowetz."
+      },
+      "en": {
+        "title": "The Gesamtschau is now on video",
+        "body": "Every Sunday, a short explainer video on digitalization and society is released – in six languages.\n\nWatch it on Bluesky, Telegram, Mastodon and PeerTube in all six languages, on Facebook, Instagram and Threads in English, on LinkedIn in German, and permanently on the Internet Archive. The links are in the Videos section of this page.\n\nSynthetic voice, computer-generated avatar. Content and editing: Alex Markowetz."
+      },
+      "es": {
+        "title": "The Gesamtschau ahora también en vídeo",
+        "body": "Cada domingo se publica un breve vídeo explicativo sobre digitalización y sociedad, en seis idiomas.\n\nDisponible en Bluesky, Telegram, Mastodon y PeerTube en los seis idiomas, en Facebook, Instagram y Threads en inglés, en LinkedIn en alemán y de forma permanente en Internet Archive. Los enlaces están en la sección Vídeos de esta página.\n\nVoz sintética, avatar generado por ordenador. Contenido y edición: Alex Markowetz."
+      },
+      "pt": {
+        "title": "The Gesamtschau agora também em vídeo",
+        "body": "Todos os domingos é publicado um pequeno vídeo explicativo sobre digitalização e sociedade, em seis línguas.\n\nDisponível no Bluesky, Telegram, Mastodon e PeerTube nas seis línguas, no Facebook, Instagram e Threads em inglês, no LinkedIn em alemão e de forma permanente no Internet Archive. Os links estão na secção Vídeos desta página.\n\nVoz sintética, avatar gerado por computador. Conteúdo e edição: Alex Markowetz."
+      },
+      "fr": {
+        "title": "The Gesamtschau désormais en vidéo",
+        "body": "Chaque dimanche paraît une courte vidéo explicative sur le numérique et la société, en six langues.\n\nÀ voir sur Bluesky, Telegram, Mastodon et PeerTube dans les six langues, sur Facebook, Instagram et Threads en anglais, sur LinkedIn en allemand et de façon permanente sur Internet Archive. Les liens se trouvent dans la section Vidéos de cette page.\n\nVoix synthétique, avatar généré par ordinateur. Contenu et rédaction : Alex Markowetz."
+      },
+      "ru": {
+        "title": "The Gesamtschau теперь и в видео",
+        "body": "Каждое воскресенье выходит короткое видео о цифровизации и обществе — на шести языках.\n\nСмотрите в Bluesky, Telegram, Mastodon и PeerTube на всех шести языках, в Facebook, Instagram и Threads на английском, в LinkedIn на немецком и на постоянной основе в Internet Archive. Ссылки — в разделе «Видео» на этой странице.\n\nСинтетический голос, компьютерный аватар. Содержание и редактура: Алекс Марковец."
+      }
+    }
+  },
+  {
     "id": "2026-03-24",
     "date": "2026-03-24",
     "translations": {
