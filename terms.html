@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nutzungsbedingungen — The Gesamtschau</title>
+  <link rel="canonical" href="https://www.the-gesamtschau.de/terms.html" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="favicon-180.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0d0d0d;
+      --fg: #e8e8e8;
+      --yellow: #ffe600;
+      --green: #00ff99;
+      --dim: #666;
+      --border: #333;
+      --mono: "IBM Plex Mono", "Courier New", monospace;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: var(--mono);
+      font-size: 14px;
+      line-height: 1.6;
+      padding: 0 1.5rem;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding-bottom: 4rem;
+    }
+
+    /* Top bar */
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.75rem;
+      color: var(--dim);
+    }
+
+    .topbar .site-id {
+      color: var(--yellow);
+      letter-spacing: 0.1em;
+      text-decoration: none;
+      transition: opacity 0.15s;
+    }
+
+    .topbar .site-id:hover { opacity: 0.7; }
+
+    .lang-bar { display: flex; gap: 0; }
+
+    .lang-bar button {
+      background: none;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: var(--dim);
+      padding: 0.2rem 0.6rem;
+      transition: background 0.1s, color 0.1s;
+    }
+
+    .lang-bar button + button { border-left: none; }
+
+    .lang-bar button.active {
+      background: var(--yellow);
+      color: #000;
+      border-color: var(--yellow);
+    }
+
+    .lang-bar button:not(.active):hover {
+      color: var(--fg);
+      border-color: var(--fg);
+    }
+
+    /* Header */
+    header {
+      padding: 3rem 0 2.5rem;
+      border-bottom: 2px solid var(--yellow);
+    }
+
+    header h1 {
+      font-family: var(--mono);
+      font-weight: 700;
+      font-size: clamp(2.4rem, 7vw, 4.5rem);
+      line-height: 1;
+      color: var(--yellow);
+      letter-spacing: -0.02em;
+    }
+
+    /* Blocks */
+    .block {
+      padding: 2rem 0;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .block-label {
+      font-size: 0.7rem;
+      color: var(--dim);
+      margin-bottom: 0.3rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .block p {
+      font-size: 0.9rem;
+      line-height: 1.75;
+      color: var(--fg);
+    }
+
+    .block a {
+      color: var(--green);
+      text-decoration: none;
+      transition: opacity 0.15s;
+    }
+
+    .block a:hover { opacity: 0.7; }
+
+    /* Footer */
+    footer {
+      padding-top: 2rem;
+      display: flex;
+      gap: 0.3rem;
+      align-items: center;
+      font-size: 0.72rem;
+      color: var(--dim);
+    }
+
+    footer a {
+      color: var(--dim);
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+
+    footer a:hover { color: var(--fg); }
+    footer .sep { color: var(--border); }
+
+    @media (max-width: 480px) {
+      body { padding: 0 1rem; font-size: 13px; }
+      header h1 { font-size: clamp(1.8rem, 10vw, 2.8rem); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Top bar -->
+    <div class="topbar">
+      <a class="site-id" href="index.html">THE-GESAMTSCHAU.DE</a>
+      <div class="lang-bar">
+        <button id="btn-de" onclick="setLang('de')">DE</button>
+        <button id="btn-en" onclick="setLang('en')">EN</button>
+        <button id="btn-es" onclick="setLang('es')">ES</button>
+        <button id="btn-pt" onclick="setLang('pt')">PT</button>
+        <button id="btn-fr" onclick="setLang('fr')">FR</button>
+        <button id="btn-ru" onclick="setLang('ru')">RU</button>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+      <h1>
+        <span
+         data-de="Nutzungsbedingungen"
+         data-en="Terms of Service"
+         data-es="Términos de servicio"
+         data-pt="Termos de serviço"
+         data-fr="Conditions d&#x27;utilisation"
+         data-ru="Условия использования"></span>
+      </h1>
+    </header>
+
+    <div class="block">
+      <p class="block-label"
+         data-de="Anbieter"
+         data-en="Provider"
+         data-es="Proveedor"
+         data-pt="Fornecedor"
+         data-fr="Fournisseur"
+         data-ru="Поставщик"></p>
+      <p>The Gesamtschau Institute UG (haftungsbeschränkt)<br>
+         Ippendorfer Allee 31, 53127 Bonn</p>
+      <p><a href="mailto:kontakt@markowetz.de">kontakt@markowetz.de</a></p>
+    </div>
+
+    <div class="block">
+      <p class="block-label"
+         data-de="Geltungsbereich"
+         data-en="Scope"
+         data-es="Ámbito"
+         data-pt="Âmbito"
+         data-fr="Champ d&#x27;application"
+         data-ru="Сфера действия"></p>
+      <p
+         data-de="Diese Nutzungsbedingungen gelten für die Website the-gesamtschau.de und für die Kanäle von The Gesamtschau auf Video- und Social-Media-Plattformen (z. B. TikTok, Bluesky, Telegram, Mastodon, PeerTube, LinkedIn, Internet Archive)."
+         data-en="These terms apply to the website the-gesamtschau.de and to The Gesamtschau&#x27;s channels on video and social media platforms (e.g. TikTok, Bluesky, Telegram, Mastodon, PeerTube, LinkedIn, Internet Archive)."
+         data-es="Estos términos se aplican al sitio web the-gesamtschau.de y a los canales de The Gesamtschau en plataformas de vídeo y redes sociales (p. ej. TikTok, Bluesky, Telegram, Mastodon, PeerTube, LinkedIn, Internet Archive)."
+         data-pt="Estes termos aplicam-se ao website the-gesamtschau.de e aos canais de The Gesamtschau em plataformas de vídeo e redes sociais (p. ex. TikTok, Bluesky, Telegram, Mastodon, PeerTube, LinkedIn, Internet Archive)."
+         data-fr="Ces conditions s&#x27;appliquent au site the-gesamtschau.de et aux chaînes de The Gesamtschau sur les plateformes vidéo et les réseaux sociaux (p. ex. TikTok, Bluesky, Telegram, Mastodon, PeerTube, LinkedIn, Internet Archive)."
+         data-ru="Настоящие условия распространяются на сайт the-gesamtschau.de и на каналы The Gesamtschau на видео- и социальных платформах (например, TikTok, Bluesky, Telegram, Mastodon, PeerTube, LinkedIn, Internet Archive)."></p>
+    </div>
+
+    <div class="block">
+      <p class="block-label"
+         data-de="Inhalte"
+         data-en="Content"
+         data-es="Contenidos"
+         data-pt="Conteúdos"
+         data-fr="Contenus"
+         data-ru="Содержание"></p>
+      <p
+         data-de="The Gesamtschau veröffentlicht nichtkommerzielle Bildungsinhalte von Alex Markowetz. Die Videos verwenden synthetische Stimmen und einen computergenerierten Avatar. Die Inhalte dienen der Information und stellen keine Beratung dar."
+         data-en="The Gesamtschau publishes non-commercial educational content by Alex Markowetz. The videos use synthetic voices and a computer-generated avatar. The content is for information only and does not constitute advice."
+         data-es="The Gesamtschau publica contenidos educativos no comerciales de Alex Markowetz. Los vídeos utilizan voces sintéticas y un avatar generado por ordenador. Los contenidos tienen fines informativos y no constituyen asesoramiento."
+         data-pt="The Gesamtschau publica conteúdos educativos não comerciais de Alex Markowetz. Os vídeos utilizam vozes sintéticas e um avatar gerado por computador. Os conteúdos têm fins informativos e não constituem aconselhamento."
+         data-fr="The Gesamtschau publie des contenus éducatifs non commerciaux d&#x27;Alex Markowetz. Les vidéos utilisent des voix synthétiques et un avatar généré par ordinateur. Les contenus sont fournis à titre informatif et ne constituent pas un conseil."
+         data-ru="The Gesamtschau публикует некоммерческие образовательные материалы Алекса Марковеца. В видео используются синтетические голоса и компьютерный аватар. Материалы носят информационный характер и не являются консультацией."></p>
+    </div>
+
+    <div class="block">
+      <p class="block-label"
+         data-de="Nutzungsrechte"
+         data-en="License"
+         data-es="Licencia"
+         data-pt="Licença"
+         data-fr="Licence"
+         data-ru="Лицензия"></p>
+      <p>
+        <span
+         data-de="Die Videos stehen, soweit nicht anders angegeben, unter der Lizenz CC BY-ND 4.0: Weitergabe mit Namensnennung ist erlaubt, Bearbeitungen nicht. "
+         data-en="Unless stated otherwise, the videos are licensed under CC BY-ND 4.0: sharing with attribution is permitted, adaptations are not. "
+         data-es="Salvo indicación contraria, los vídeos se publican bajo la licencia CC BY-ND 4.0: se permite compartirlos citando la autoría, pero no modificarlos. "
+         data-pt="Salvo indicação em contrário, os vídeos estão licenciados sob CC BY-ND 4.0: é permitido partilhá-los com atribuição, mas não modificá-los. "
+         data-fr="Sauf mention contraire, les vidéos sont publiées sous licence CC BY-ND 4.0 : le partage avec attribution est autorisé, les adaptations ne le sont pas. "
+         data-ru="Если не указано иное, видео распространяются по лицензии CC BY-ND 4.0: распространение с указанием автора разрешено, переработка — нет. "></span><a href="https://creativecommons.org/licenses/by-nd/4.0/" target="_blank" rel="noopener">CC BY-ND 4.0</a>
+      </p>
+    </div>
+
+    <div class="block">
+      <p class="block-label"
+         data-de="Veröffentlichungswerkzeug"
+         data-en="Publishing tool"
+         data-es="Herramienta de publicación"
+         data-pt="Ferramenta de publicação"
+         data-fr="Outil de publication"
+         data-ru="Инструмент публикации"></p>
+      <p
+         data-de="Für die Veröffentlichung nutzt The Gesamtschau ein eigenes Werkzeug (Upload-Gesamtschau). Es verbindet ausschließlich die eigenen Konten von The Gesamtschau mit den Plattformen, etwa über die Schnittstellen von TikTok (Login Kit, Content Posting API). Es steht Dritten nicht zur Verfügung und greift nicht auf Inhalte oder Daten anderer Nutzer zu."
+         data-en="For publishing, The Gesamtschau uses its own tool (Upload-Gesamtschau). It connects only The Gesamtschau&#x27;s own accounts to the platforms, for example via TikTok&#x27;s interfaces (Login Kit, Content Posting API). It is not available to third parties and does not access content or data of other users."
+         data-es="Para publicar, The Gesamtschau utiliza una herramienta propia (Upload-Gesamtschau). Solo conecta las cuentas propias de The Gesamtschau con las plataformas, por ejemplo a través de las interfaces de TikTok (Login Kit, Content Posting API). No está disponible para terceros y no accede a contenidos ni datos de otros usuarios."
+         data-pt="Para publicar, The Gesamtschau utiliza uma ferramenta própria (Upload-Gesamtschau). Liga apenas as contas próprias de The Gesamtschau às plataformas, por exemplo através das interfaces do TikTok (Login Kit, Content Posting API). Não está disponível para terceiros e não acede a conteúdos nem a dados de outros utilizadores."
+         data-fr="Pour publier, The Gesamtschau utilise son propre outil (Upload-Gesamtschau). Il relie uniquement les comptes de The Gesamtschau aux plateformes, par exemple via les interfaces de TikTok (Login Kit, Content Posting API). Il n&#x27;est pas mis à disposition de tiers et n&#x27;accède ni aux contenus ni aux données d&#x27;autres utilisateurs."
+         data-ru="Для публикации The Gesamtschau использует собственный инструмент (Upload-Gesamtschau). Он подключает к платформам только собственные аккаунты The Gesamtschau, например через интерфейсы TikTok (Login Kit, Content Posting API). Он недоступен третьим лицам и не получает доступа к материалам или данным других пользователей."></p>
+    </div>
+
+    <div class="block">
+      <p class="block-label"
+         data-de="Plattformen Dritter"
+         data-en="Third-party platforms"
+         data-es="Plataformas de terceros"
+         data-pt="Plataformas de terceiros"
+         data-fr="Plateformes tierces"
+         data-ru="Сторонние платформы"></p>
+      <p
+         data-de="Auf externen Plattformen gelten zusätzlich deren eigene Nutzungsbedingungen und Datenschutzbestimmungen, z. B. die Nutzungsbedingungen von TikTok."
+         data-en="On external platforms, their own terms of service and privacy policies apply in addition, e.g. TikTok&#x27;s Terms of Service."
+         data-es="En las plataformas externas se aplican además sus propios términos de servicio y políticas de privacidad, p. ej. los términos de servicio de TikTok."
+         data-pt="Nas plataformas externas aplicam-se adicionalmente os respetivos termos de serviço e políticas de privacidade, p. ex. os termos de serviço do TikTok."
+         data-fr="Sur les plateformes externes, leurs propres conditions d&#x27;utilisation et politiques de confidentialité s&#x27;appliquent en outre, p. ex. les conditions d&#x27;utilisation de TikTok."
+         data-ru="На внешних платформах дополнительно действуют их собственные условия использования и политики конфиденциальности, например условия использования TikTok."></p>
+    </div>
+
+    <div class="block">
+      <p class="block-label"
+         data-de="Haftung"
+         data-en="Liability"
+         data-es="Responsabilidad"
+         data-pt="Responsabilidade"
+         data-fr="Responsabilité"
+         data-ru="Ответственность"></p>
+      <p
+         data-de="Die Inhalte werden mit Sorgfalt erstellt. Für Richtigkeit, Vollständigkeit und Aktualität wird keine Gewähr übernommen. Für Inhalte verlinkter externer Seiten sind ausschließlich deren Betreiber verantwortlich."
+         data-en="The content is created with care. No guarantee is given for accuracy, completeness or timeliness. The operators of linked external sites are solely responsible for their content."
+         data-es="Los contenidos se elaboran con cuidado. No se garantiza su exactitud, integridad ni actualidad. Los operadores de los sitios externos enlazados son los únicos responsables de sus contenidos."
+         data-pt="Os conteúdos são elaborados com cuidado. Não se garante a sua exatidão, integridade ou atualidade. Os operadores dos sites externos ligados são os únicos responsáveis pelos respetivos conteúdos."
+         data-fr="Les contenus sont élaborés avec soin. Aucune garantie n&#x27;est donnée quant à leur exactitude, leur exhaustivité ou leur actualité. Les exploitants des sites externes liés sont seuls responsables de leurs contenus."
+         data-ru="Материалы создаются тщательно. Гарантии их точности, полноты и актуальности не предоставляются. За содержание внешних сайтов по ссылкам отвечают исключительно их операторы."></p>
+    </div>
+
+    <div class="block">
+      <p class="block-label"
+         data-de="Anwendbares Recht"
+         data-en="Governing law"
+         data-es="Ley aplicable"
+         data-pt="Lei aplicável"
+         data-fr="Droit applicable"
+         data-ru="Применимое право"></p>
+      <p
+         data-de="Es gilt das Recht der Bundesrepublik Deutschland. Stand: 1. Dezember 2026."
+         data-en="The law of the Federal Republic of Germany applies. Last updated: 1 December 2026."
+         data-es="Se aplica la legislación de la República Federal de Alemania. Última actualización: 1 de diciembre de 2026."
+         data-pt="Aplica-se a lei da República Federal da Alemanha. Última atualização: 1 de dezembro de 2026."
+         data-fr="Le droit de la République fédérale d&#x27;Allemagne s&#x27;applique. Dernière mise à jour : 1er décembre 2026."
+         data-ru="Применяется право Федеративной Республики Германия. Редакция от 1 декабря 2026 г."></p>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <a href="index.html">The Gesamtschau</a>
+      <span class="sep"> · </span>
+      <a href="impressum.html" data-de="Impressum" data-en="Imprint" data-es="Aviso legal" data-pt="Aviso legal" data-fr="Mentions légales" data-ru="Выходные данные">Impressum</a>
+      <span class="sep"> · </span>
+      <a href="privacy.html" data-de="Datenschutz" data-en="Privacy" data-es="Privacidad" data-pt="Privacidade" data-fr="Confidentialité" data-ru="Конфиденциальность">Datenschutz</a>
+    </footer>
+
+  </div>
+
+  <script>
+    const LANGS = ['de', 'en', 'es', 'pt', 'fr', 'ru'];
+
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.querySelectorAll(LANGS.map(l => '[data-' + l + ']').join(',')).forEach(el => {
+        const text = el.getAttribute('data-' + lang);
+        if (text !== null) el.textContent = text;
+      });
+      LANGS.forEach(l => {
+        document.getElementById('btn-' + l).classList.toggle('active', l === lang);
+      });
+      localStorage.setItem('gs-lang', lang);
+    }
+
+    const saved = localStorage.getItem('gs-lang') || 'de';
+    setLang(saved);
+  </script>
+</body>
+</html>
