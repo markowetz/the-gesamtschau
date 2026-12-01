@@ -63,6 +63,12 @@
     },
     "Facebook": {
      "en": "https://www.facebook.com/637436586112398/videos/1124783793653502/"
+    },
+    "Instagram": {
+     "en": "https://www.instagram.com/reel/DgbGq_bAVQe/"
+    },
+    "Threads": {
+     "en": "https://www.threads.com/@the_gesamtschau/post/DgbG2bPIAVJ"
     }
    }
   }
@@ -107,6 +113,22 @@
    "es": "https://www.facebook.com/637436586112398",
    "pt": "https://www.facebook.com/637436586112398",
    "ru": "https://www.facebook.com/637436586112398"
+  },
+  "Instagram": {
+   "de": "https://www.instagram.com/the_gesamtschau/",
+   "en": "https://www.instagram.com/the_gesamtschau/",
+   "fr": "https://www.instagram.com/the_gesamtschau/",
+   "es": "https://www.instagram.com/the_gesamtschau/",
+   "pt": "https://www.instagram.com/the_gesamtschau/",
+   "ru": "https://www.instagram.com/the_gesamtschau/"
+  },
+  "Threads": {
+   "de": "https://www.threads.com/@the_gesamtschau",
+   "en": "https://www.threads.com/@the_gesamtschau",
+   "fr": "https://www.threads.com/@the_gesamtschau",
+   "es": "https://www.threads.com/@the_gesamtschau",
+   "pt": "https://www.threads.com/@the_gesamtschau",
+   "ru": "https://www.threads.com/@the_gesamtschau"
   }
  }
 }
