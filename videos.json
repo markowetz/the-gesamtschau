@@ -2,6 +2,9 @@
  "videos": [
   {
    "id": "V12",
+   "thumb": "videos/V12.jpg",
+   "duration": 90.9,
+   "published": "2026-12-01T19:43:45",
    "title": {
     "de": "Bis zu welcher Größe kann sich eine Gruppe noch selbst organisieren?",
     "en": "Up to what size can a group still organize itself?",

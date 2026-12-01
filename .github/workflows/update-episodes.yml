@@ -23,13 +23,16 @@ jobs:
           TRANSISTOR_API_KEY: ${{ secrets.TRANSISTOR_API_KEY }}
         run: python3 update_episodes.py
 
+      - name: Update sitemap
+        run: python3 make_sitemap.py
+
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git diff --quiet && echo "No changes." || (
-            git add index.html &&
-            git commit -m "Update podcast episode IDs [skip ci]" &&
+            git add index.html sitemap.xml robots.txt &&
+            git commit -m "Update podcast episode IDs / sitemap [skip ci]" &&
             git push
           )
 

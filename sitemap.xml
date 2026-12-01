@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://the-gesamtschau.de/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V12.jpg</video:thumbnail_loc>
+      <video:title>Up to what size can a group still organize itself?</video:title>
+      <video:description>Surprisingly few people can organize themselves without rules: about seventeen. Beyond that limit – Dunbar's wall – it takes rules instead of eyes, and human history becomes a struggle against this wall.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v12-dunbar-wall/en-V12-dunbar-wall-mesh-rw.mp4</video:content_loc>
+      <video:duration>90</video:duration>
+      <video:publication_date>2026-12-01</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://the-gesamtschau.de/">Alex Markowetz</video:uploader>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/blog.html</loc>
+    <lastmod>2026-03-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/terms.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/privacy.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/impressum.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+</urlset>
