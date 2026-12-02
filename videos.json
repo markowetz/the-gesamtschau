@@ -75,11 +75,26 @@
     },
     "X (en)": {
      "en": "https://x.com/The_Gesamtschau/status/2128121176396316886"
+    },
+    "YouTube": {
+     "de": "https://www.youtube.com/shorts/ZTN3QzjwpYA",
+     "en": "https://www.youtube.com/shorts/KA56tH6rGf0",
+     "fr": "https://www.youtube.com/shorts/kJ2gg12UZ5w",
+     "es": "https://www.youtube.com/shorts/vl-g4VklLJY",
+     "pt": "https://www.youtube.com/shorts/pHEDv_KNawU"
     }
    }
   }
  ],
  "channels": {
+  "YouTube": {
+   "de": "https://www.youtube.com/channel/UCUu0BKHGJK93ophifp_sKbg",
+   "en": "https://www.youtube.com/channel/UCJyCRC2YXUf7kHUgD5fn7qQ",
+   "fr": "https://www.youtube.com/channel/UCvNKp58c4uj-P5wIbYleSGg",
+   "es": "https://www.youtube.com/channel/UCcjih5wywv_KKlVbRCL_iJQ",
+   "pt": "https://www.youtube.com/channel/UCgxCoGmBqwpS6HM3iNE2Rng",
+   "ru": "https://www.youtube.com/channel/UCtb8FZjI022UCQE7xyIrqsQ"
+  },
   "Bluesky": {
    "de": "https://bsky.app/profile/the-gesamtschau-de.bsky.social",
    "en": "https://bsky.app/profile/the-gesamtschau-en.bsky.social",
