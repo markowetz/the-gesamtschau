@@ -1,0 +1,92 @@
+/* Gemeinsame Grundgestaltung aller Seiten (Farben, Schrift, Kopfzeile, Sprachwahl, Fuß) – seit 2026-12-02.
+   Seitenspezifisches steht weiter im <style> der jeweiligen Seite. */
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0d0d0d;
+  --fg: #e8e8e8;
+  --yellow: #ffe600;
+  --green: #00ff99;
+  --dim: #666;
+  --border: #333;
+  --mono: "IBM Plex Mono", "Courier New", monospace;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--mono);
+  font-size: 14px;
+  line-height: 1.6;
+  padding: 0 1.5rem;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding-bottom: 4rem;
+}
+
+/* Top bar */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.75rem;
+  color: var(--dim);
+}
+
+.lang-bar { display: flex; gap: 0; }
+
+.lang-bar button {
+  background: none;
+  border: 1px solid var(--border);
+  cursor: pointer;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--dim);
+  padding: 0.2rem 0.6rem;
+  transition: background 0.1s, color 0.1s;
+}
+
+.lang-bar button + button { border-left: none; }
+
+.lang-bar button.active {
+  background: var(--yellow);
+  color: #000;
+  border-color: var(--yellow);
+}
+
+.lang-bar button:not(.active):hover {
+  color: var(--fg);
+  border-color: var(--fg);
+}
+
+/* Header */
+header {
+  padding: 3rem 0 2.5rem;
+  border-bottom: 2px solid var(--yellow);
+}
+
+/* Footer */
+footer {
+  padding-top: 2rem;
+  display: flex;
+  gap: 0.3rem;
+  align-items: center;
+  font-size: 0.72rem;
+  color: var(--dim);
+}
+
+footer a {
+  color: var(--dim);
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+footer a:hover { color: var(--fg); }
+
+footer .sep { color: var(--border); }
