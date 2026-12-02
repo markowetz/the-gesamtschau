@@ -72,6 +72,9 @@
     },
     "Threads": {
      "en": "https://www.threads.com/@the_gesamtschau/post/DgbG2bPIAVJ"
+    },
+    "X (en)": {
+     "en": "https://x.com/The_Gesamtschau/status/2128121176396316886"
     }
    }
   }
@@ -132,6 +135,14 @@
    "es": "https://www.threads.com/@the_gesamtschau",
    "pt": "https://www.threads.com/@the_gesamtschau",
    "ru": "https://www.threads.com/@the_gesamtschau"
+  },
+  "X (en)": {
+   "de": "https://x.com/The_Gesamtschau",
+   "en": "https://x.com/The_Gesamtschau",
+   "fr": "https://x.com/The_Gesamtschau",
+   "es": "https://x.com/The_Gesamtschau",
+   "pt": "https://x.com/The_Gesamtschau",
+   "ru": "https://x.com/The_Gesamtschau"
   }
  }
 }
