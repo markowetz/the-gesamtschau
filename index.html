@@ -268,6 +268,7 @@
     <!-- Social Media -->
     <section>
       <div class="platform-links">
+        <a id="youtube-link" href="https://www.youtube.com/channel/UCUu0BKHGJK93ophifp_sKbg" target="_blank" rel="noopener">YouTube</a>
         <a href="https://gesamtschau.medium.com" target="_blank" rel="noopener">Medium</a>
         <a href="https://substack.com/@thegesamtschau/" target="_blank" rel="noopener">Substack</a>
         <a href="https://dev.to/gesamtschau" target="_blank" rel="noopener">Dev.to</a>
@@ -484,6 +485,14 @@
       } catch(e) { /* no posts yet */ }
     }
 
+    const YOUTUBE_URLS = {   // ein Kanal je Sprache (seit 2026-12-02), wie in video-production tgfc/web.py
+      de: 'https://www.youtube.com/channel/UCUu0BKHGJK93ophifp_sKbg',
+      en: 'https://www.youtube.com/channel/UCJyCRC2YXUf7kHUgD5fn7qQ',
+      es: 'https://www.youtube.com/channel/UCcjih5wywv_KKlVbRCL_iJQ',
+      pt: 'https://www.youtube.com/channel/UCgxCoGmBqwpS6HM3iNE2Rng',
+      fr: 'https://www.youtube.com/channel/UCvNKp58c4uj-P5wIbYleSGg',
+      ru: 'https://www.youtube.com/channel/UCtb8FZjI022UCQE7xyIrqsQ',
+    };
     const SPOTIFY_URLS = {
       de: 'https://open.spotify.com/show/4psTvnCyofQGobrBVnlsoS',
       en: 'https://open.spotify.com/show/4b75h5NA9hf4TkVD1nj70S',
@@ -542,6 +551,8 @@
 
     window.onLangChange = lang => {      // nach js/lang.js: setLang() → Texte, Knöpfe, dann dies
       currentLang = lang;
+      const ytLink = document.getElementById('youtube-link');
+      if (ytLink) ytLink.href = YOUTUBE_URLS[lang];
       const rssLink = document.getElementById('rss-link');
       if (rssLink) rssLink.href = RSS_FEEDS[lang];
       const spotifyLink = document.getElementById('spotify-link');
