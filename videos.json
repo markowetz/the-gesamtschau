@@ -1,6 +1,92 @@
 {
  "videos": [
   {
+   "id": "V15",
+   "thumb": "videos/V15.jpg",
+   "duration": 105.4,
+   "published": "2026-12-03T01:49:50",
+   "title": {
+    "de": "Liegen die Schwächen einer Hierarchie an ihren Menschen oder an ihrer Form?",
+    "en": "Are the weaknesses of a hierarchy due to its people or to its form?",
+    "fr": "Les faiblesses d'une hiérarchie tiennent-elles à ses membres ou à sa forme ?",
+    "es": "¿Las debilidades de una jerarquía se deben a sus personas o a su forma?",
+    "pt": "As fraquezas de uma hierarquia vêm das suas pessoas ou da sua forma?",
+    "ru": "Слабости иерархии — от её людей или от её формы?"
+   },
+   "description": {
+    "de": "An ihrer Form: In Behörde und Konzern erzeugt die Hierarchie selbst das Gehaltsgefälle, siebt bei jeder Beförderung und schafft ein Feindbild nach außen. Die Digitalisierung erodiert Hierarchien und setzt Netze an ihre Stelle.",
+    "en": "To its form: in agencies and corporations alike, hierarchy itself creates the pay gap, filters at every promotion and builds an enemy image outside. Digitalization erodes hierarchies and puts networks in their place.",
+    "fr": "À sa forme : dans l'administration comme dans l'entreprise, la hiérarchie crée elle-même l'écart de salaires, trie à chaque promotion et fabrique une image de l'ennemi. Le numérique érode les hiérarchies et les remplace par des réseaux.",
+    "es": "A su forma: en la administración y en la empresa, la propia jerarquía crea la brecha salarial, filtra en cada ascenso y fabrica una imagen del enemigo. La digitalización erosiona las jerarquías y pone redes en su lugar.",
+    "pt": "Da sua forma: no órgão público e na empresa, a própria hierarquia cria a desigualdade salarial, filtra em cada promoção e fabrica uma imagem do inimigo. A digitalização erode as hierarquias e coloca redes no lugar delas.",
+    "ru": "От её формы: и в ведомстве, и в компании иерархия сама создаёт разрыв в зарплатах, отсеивает при каждом повышении и рождает образ врага. Цифровизация размывает иерархии и ставит на их место сети."
+   },
+   "mp4": {
+    "de": "https://archive.org/download/the-gesamtschau-v15-hierarchy/de-V15-hierarchie-mesh-rw.mp4",
+    "en": "https://archive.org/download/the-gesamtschau-v15-hierarchy/en-V15-hierarchy-mesh-rw.mp4",
+    "fr": "https://archive.org/download/the-gesamtschau-v15-hierarchy/fr-V15-hierarchie-mesh-rw.mp4",
+    "es": "https://archive.org/download/the-gesamtschau-v15-hierarchy/es-V15-jerarquia-mesh-rw.mp4",
+    "pt": "https://archive.org/download/the-gesamtschau-v15-hierarchy/pt-V15-hierarquia-mesh-rw.mp4",
+    "ru": "https://archive.org/download/the-gesamtschau-v15-hierarchy/ru-V15-ierarkhiya-mesh-rw.mp4"
+   },
+   "archive": "https://archive.org/details/the-gesamtschau-v15-hierarchy",
+   "license": "CC BY-ND 4.0",
+   "posts": {
+    "Bluesky": {
+     "de": "https://bsky.app/profile/the-gesamtschau-de.bsky.social/post/3n3py32cxl42y",
+     "en": "https://bsky.app/profile/the-gesamtschau-en.bsky.social/post/3n3py5l3ej22v",
+     "fr": "https://bsky.app/profile/the-gesamtschau-fr.bsky.social/post/3n3q3yjwbjp2r",
+     "es": "https://bsky.app/profile/the-gesamtschau-es.bsky.social/post/3n3pyrt7ap72t",
+     "pt": "https://bsky.app/profile/the-gesamtschau-pt.bsky.social/post/3n3pyuehrr32x",
+     "ru": "https://bsky.app/profile/the-gesamtschau-ru.bsky.social/post/3n3pywornz52j"
+    },
+    "Telegram": {
+     "de": "https://t.me/the_gesamtschau_de/6",
+     "en": "https://t.me/the_gesamtschau_en/5",
+     "fr": "https://t.me/the_gesamtschau_fr/5",
+     "es": "https://t.me/the_gesamtschau_es/5",
+     "pt": "https://t.me/the_gesamtschau_pt/5",
+     "ru": "https://t.me/the_gesamtschau_ru/5"
+    },
+    "Mastodon": {
+     "de": "https://mastodon.social/@The_Gesamtschau/117719538148309320",
+     "en": "https://mastodon.social/@the_gesamtschau_en/117719548827320904",
+     "fr": "https://mastodon.social/@the_gesamtschau_fr/117719552425454858",
+     "es": "https://mastodon.social/@the_gesamtschau_es/117719564538891450",
+     "pt": "https://mastodon.social/@the_gesamtschau_pt/117719580847747280",
+     "ru": "https://mastodon.social/@the_gesamtschau_ru/117719597077657732"
+    },
+    "PeerTube": {
+     "de": "https://clip.place/w/4zefip98Yzq6SSxSx1okRe",
+     "en": "https://clip.place/w/oYS254BgcqzXcj975ypLqx",
+     "fr": "https://clip.place/w/295Zhf5fwmnFARfNyoLMYV",
+     "es": "https://clip.place/w/ixY7mCCGJzv4cscNQbyBdR",
+     "pt": "https://clip.place/w/sRM7EwBqGyfB1ijjGq3ysE",
+     "ru": "https://clip.place/w/jB116yPVxb1jZL6oi3vwBj"
+    },
+    "Facebook": {
+     "en": "https://www.facebook.com/637436586112398/videos/1525386952745816/"
+    },
+    "Instagram": {
+     "en": "https://www.instagram.com/reel/Dgd6C2ruqjQ/"
+    },
+    "Threads": {
+     "en": "https://www.threads.com/@the_gesamtschau/post/Dgd6J79xoyo"
+    },
+    "X (en)": {
+     "en": "https://x.com/The_Gesamtschau/status/2128295031416950928"
+    },
+    "YouTube": {
+     "de": "https://www.youtube.com/shorts/4vnY5b1BZbE",
+     "en": "https://www.youtube.com/shorts/gO7frLzoYFI",
+     "fr": "https://www.youtube.com/shorts/chi7a2E4Z_c",
+     "es": "https://www.youtube.com/shorts/hpoG351VMw8",
+     "pt": "https://www.youtube.com/shorts/FFFicR8mjW4",
+     "ru": "https://www.youtube.com/shorts/kejflc-evRs"
+    }
+   }
+  },
+  {
    "id": "V14",
    "thumb": "videos/V14.jpg",
    "duration": 86.4,
