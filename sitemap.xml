@@ -2,16 +2,16 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://the-gesamtschau.de/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <video:video>
-      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V12.jpg</video:thumbnail_loc>
-      <video:title>Up to what size can a group still organize itself?</video:title>
-      <video:description>Surprisingly few people can organize themselves without rules: about seventeen. Beyond that limit – Dunbar's wall – it takes rules instead of eyes, and human history becomes a struggle against this wall.</video:description>
-      <video:content_loc>https://archive.org/download/the-gesamtschau-v12-dunbar-wall/en-V12-dunbar-wall-mesh-rw.mp4</video:content_loc>
-      <video:duration>90</video:duration>
-      <video:publication_date>2026-12-01</video:publication_date>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V14.jpg</video:thumbnail_loc>
+      <video:title>What remains of an institution whose task has become cheap?</video:title>
+      <video:description>Its form remains, while the task moves to whoever does it almost for free. This quiet disappearance is called erosion – and digitalization is making countless tasks cheap right now.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v14-erosion/en-V14-erosion-mesh-rw.mp4</video:content_loc>
+      <video:duration>86</video:duration>
+      <video:publication_date>2026-12-03</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:uploader info="https://the-gesamtschau.de/">Alex Markowetz</video:uploader>
     </video:video>

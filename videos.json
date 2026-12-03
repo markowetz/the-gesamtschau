@@ -1,6 +1,92 @@
 {
  "videos": [
   {
+   "id": "V14",
+   "thumb": "videos/V14.jpg",
+   "duration": 86.4,
+   "published": "2026-12-03T00:31:16",
+   "title": {
+    "de": "Was bleibt von einer Institution, deren Aufgabe billig geworden ist?",
+    "en": "What remains of an institution whose task has become cheap?",
+    "fr": "Que reste-t-il d'une institution dont la tâche est devenue bon marché ?",
+    "es": "¿Qué queda de una institución cuya tarea se ha vuelto barata?",
+    "pt": "O que resta de uma instituição cuja tarefa ficou barata?",
+    "ru": "Что остаётся от института, чья задача стала дешёвой?"
+   },
+   "description": {
+    "de": "Ihre Form bleibt, die Aufgabe wandert zu dem, der sie fast umsonst erledigt. Dieses leise Verschwinden heißt Erosion – und die Digitalisierung macht gerade unzählige Aufgaben billig.",
+    "en": "Its form remains, while the task moves to whoever does it almost for free. This quiet disappearance is called erosion – and digitalization is making countless tasks cheap right now.",
+    "fr": "Sa forme reste, tandis que la tâche part chez celui qui l'accomplit presque gratuitement. Cette disparition silencieuse s'appelle l'érosion – et le numérique rend en ce moment d'innombrables tâches bon marché.",
+    "es": "Queda su forma, mientras la tarea se va a quien la hace casi gratis. Esta desaparición silenciosa se llama erosión, y la digitalización está abaratando ahora mismo innumerables tareas.",
+    "pt": "Resta a sua forma, enquanto a tarefa vai para quem a faz quase de graça. Esse desaparecimento silencioso se chama erosão, e a digitalização está tornando inúmeras tarefas baratas agora mesmo.",
+    "ru": "Остаётся его форма, а задача уходит к тому, кто выполняет её почти бесплатно. Это тихое исчезновение называется эрозией, и цифровизация прямо сейчас удешевляет бесчисленные задачи."
+   },
+   "mp4": {
+    "de": "https://archive.org/download/the-gesamtschau-v14-erosion/de-V14-erosion-mesh-rw.mp4",
+    "en": "https://archive.org/download/the-gesamtschau-v14-erosion/en-V14-erosion-mesh-rw.mp4",
+    "fr": "https://archive.org/download/the-gesamtschau-v14-erosion/fr-V14-erosion-mesh-rw.mp4",
+    "es": "https://archive.org/download/the-gesamtschau-v14-erosion/es-V14-erosion-mesh-rw.mp4",
+    "pt": "https://archive.org/download/the-gesamtschau-v14-erosion/pt-V14-erosao-mesh-rw.mp4",
+    "ru": "https://archive.org/download/the-gesamtschau-v14-erosion/ru-V14-eroziya-mesh-rw.mp4"
+   },
+   "archive": "https://archive.org/details/the-gesamtschau-v14-erosion",
+   "license": "CC BY-ND 4.0",
+   "posts": {
+    "Bluesky": {
+     "de": "https://bsky.app/profile/the-gesamtschau-de.bsky.social/post/3n3pslip6vr2j",
+     "en": "https://bsky.app/profile/the-gesamtschau-en.bsky.social/post/3n3psoggjjm2y",
+     "fr": "https://bsky.app/profile/the-gesamtschau-fr.bsky.social/post/3n3psqv2yrk2i",
+     "es": "https://bsky.app/profile/the-gesamtschau-es.bsky.social/post/3n3pst5pzzy25",
+     "pt": "https://bsky.app/profile/the-gesamtschau-pt.bsky.social/post/3n3psvxoscp2u",
+     "ru": "https://bsky.app/profile/the-gesamtschau-ru.bsky.social/post/3n3pt2lyfij2m"
+    },
+    "Telegram": {
+     "de": "https://t.me/the_gesamtschau_de/5",
+     "en": "https://t.me/the_gesamtschau_en/4",
+     "fr": "https://t.me/the_gesamtschau_fr/4",
+     "es": "https://t.me/the_gesamtschau_es/4",
+     "pt": "https://t.me/the_gesamtschau_pt/4",
+     "ru": "https://t.me/the_gesamtschau_ru/4"
+    },
+    "Mastodon": {
+     "de": "https://mastodon.social/@The_Gesamtschau/117719411197654824",
+     "en": "https://mastodon.social/@the_gesamtschau_en/117719169539457531",
+     "fr": "https://mastodon.social/@the_gesamtschau_fr/117719412632613726",
+     "es": "https://mastodon.social/@the_gesamtschau_es/117719185730329019",
+     "pt": "https://mastodon.social/@the_gesamtschau_pt/117719414469864386",
+     "ru": "https://mastodon.social/@the_gesamtschau_ru/117719211046572252"
+    },
+    "PeerTube": {
+     "de": "https://clip.place/w/1neLQ8NieyF8TD1isuQxTN",
+     "en": "https://clip.place/w/vrw8Pabg1iVZzoKyvtnvKd",
+     "fr": "https://clip.place/w/ps6qg1nS3qYwaZHFsQpATM",
+     "es": "https://clip.place/w/h8nfykiDWj29d8CjDg7g97",
+     "pt": "https://clip.place/w/8AV7W1f4qwhFUV1EKSRQdH",
+     "ru": "https://clip.place/w/o3ZRbdtPVHKYsjaNARonXB"
+    },
+    "Facebook": {
+     "en": "https://www.facebook.com/637436586112398/videos/1765676558310571/"
+    },
+    "Instagram": {
+     "en": "https://www.instagram.com/reel/DgdwtReurlY/"
+    },
+    "Threads": {
+     "en": "https://www.threads.com/@the_gesamtschau/post/Dgdw11JSV9g"
+    },
+    "X (en)": {
+     "en": "https://x.com/The_Gesamtschau/status/2128274506804277667"
+    },
+    "YouTube": {
+     "de": "https://www.youtube.com/shorts/b7dqqWOfQbE",
+     "en": "https://www.youtube.com/shorts/2HPfT0AOqsk",
+     "fr": "https://www.youtube.com/shorts/wL7kma1__5Q",
+     "es": "https://www.youtube.com/shorts/e6mPB40WFpM",
+     "pt": "https://www.youtube.com/shorts/vJETjX2tTVU",
+     "ru": "https://www.youtube.com/shorts/zHqQCNgejGc"
+    }
+   }
+  },
+  {
    "id": "V12",
    "thumb": "videos/V12.jpg",
    "duration": 90.9,
@@ -81,7 +167,8 @@
      "en": "https://www.youtube.com/shorts/KA56tH6rGf0",
      "fr": "https://www.youtube.com/shorts/kJ2gg12UZ5w",
      "es": "https://www.youtube.com/shorts/vl-g4VklLJY",
-     "pt": "https://www.youtube.com/shorts/pHEDv_KNawU"
+     "pt": "https://www.youtube.com/shorts/pHEDv_KNawU",
+     "ru": "https://www.youtube.com/shorts/zS-e5a6G9qE"
     }
    }
   }
