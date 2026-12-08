@@ -221,11 +221,21 @@
      "ru": "https://t.me/the_gesamtschau_ru/6"
     },
     "Mastodon": {
+     "de": "https://mastodon.social/@The_Gesamtschau/117751412671648018",
      "en": "https://mastodon.social/@the_gesamtschau_en/117738170243400661",
-     "es": "https://mastodon.social/@the_gesamtschau_es/117738196196192136",
+     "fr": "https://mastodon.social/@the_gesamtschau_fr/117751417964227898",
+     "es": "https://mastodon.social/@the_gesamtschau_es/117751421406236246",
+     "pt": "https://mastodon.social/@the_gesamtschau_pt/117751419725075744",
      "ru": "https://mastodon.social/@the_gesamtschau_ru/117738222615806134"
     },
-    "PeerTube": {},
+    "PeerTube": {
+     "de": "https://clip.place/w/snGkdSs12SSSCi5FHfMLEH",
+     "en": "https://clip.place/w/kwewqRJKA714UPY2Bphmtm",
+     "fr": "https://clip.place/w/p8LeAbRKB77zxjKmiSadWf",
+     "es": "https://clip.place/w/2ajpcY125qC9HoZVDvu3VD",
+     "pt": "https://clip.place/w/bmUcs3TYEuhbAAazB9Cnva",
+     "ru": "https://clip.place/w/3bBPhg2J5zw5AT7f6aKZ7n"
+    },
     "Facebook": {
      "en": "https://www.facebook.com/637436586112398/videos/1027291417096387/"
     },
