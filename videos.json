@@ -83,7 +83,8 @@
      "es": "https://www.youtube.com/shorts/hpoG351VMw8",
      "pt": "https://www.youtube.com/shorts/FFFicR8mjW4",
      "ru": "https://www.youtube.com/shorts/HQ6eiN8XeKI"
-    }
+    },
+    "LinkedIn (en)": {}
    }
   },
   {
@@ -169,7 +170,8 @@
      "es": "https://www.youtube.com/shorts/e6mPB40WFpM",
      "pt": "https://www.youtube.com/shorts/vJETjX2tTVU",
      "ru": "https://www.youtube.com/shorts/zHqQCNgejGc"
-    }
+    },
+    "LinkedIn (en)": {}
    }
   },
   {
@@ -255,6 +257,9 @@
      "es": "https://www.youtube.com/shorts/geBy9c4-HsY",
      "pt": "https://www.youtube.com/shorts/WKnfGM9sjfI",
      "ru": "https://www.youtube.com/shorts/IP74wJJUBlA"
+    },
+    "LinkedIn (en)": {
+     "en": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537111881677701120/"
     }
    }
   },
@@ -341,7 +346,8 @@
      "es": "https://www.youtube.com/shorts/vl-g4VklLJY",
      "pt": "https://www.youtube.com/shorts/pHEDv_KNawU",
      "ru": "https://www.youtube.com/shorts/zS-e5a6G9qE"
-    }
+    },
+    "LinkedIn (en)": {}
    }
   }
  ],
@@ -417,6 +423,14 @@
    "es": "https://x.com/The_Gesamtschau",
    "pt": "https://x.com/The_Gesamtschau",
    "ru": "https://x.com/The_Gesamtschau"
+  },
+  "LinkedIn (en)": {
+   "de": "https://www.linkedin.com/company/the-gesamtschau/",
+   "en": "https://www.linkedin.com/company/the-gesamtschau/",
+   "fr": "https://www.linkedin.com/company/the-gesamtschau/",
+   "es": "https://www.linkedin.com/company/the-gesamtschau/",
+   "pt": "https://www.linkedin.com/company/the-gesamtschau/",
+   "ru": "https://www.linkedin.com/company/the-gesamtschau/"
   }
  }
 }
