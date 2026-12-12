@@ -437,6 +437,86 @@
    "es": "https://www.linkedin.com/company/the-gesamtschau/",
    "pt": "https://www.linkedin.com/company/the-gesamtschau/",
    "ru": "https://www.linkedin.com/company/the-gesamtschau/"
+  },
+  "YouTube 日本語": {
+   "de": "https://www.youtube.com/channel/UCV4gSCE18Na_1O-ONr7Ihjw",
+   "en": "https://www.youtube.com/channel/UCV4gSCE18Na_1O-ONr7Ihjw",
+   "fr": "https://www.youtube.com/channel/UCV4gSCE18Na_1O-ONr7Ihjw",
+   "es": "https://www.youtube.com/channel/UCV4gSCE18Na_1O-ONr7Ihjw",
+   "pt": "https://www.youtube.com/channel/UCV4gSCE18Na_1O-ONr7Ihjw",
+   "ru": "https://www.youtube.com/channel/UCV4gSCE18Na_1O-ONr7Ihjw"
+  },
+  "YouTube 한국어": {
+   "de": "https://www.youtube.com/channel/UCoaeDbe3Qiavb-zjxFO7HXQ",
+   "en": "https://www.youtube.com/channel/UCoaeDbe3Qiavb-zjxFO7HXQ",
+   "fr": "https://www.youtube.com/channel/UCoaeDbe3Qiavb-zjxFO7HXQ",
+   "es": "https://www.youtube.com/channel/UCoaeDbe3Qiavb-zjxFO7HXQ",
+   "pt": "https://www.youtube.com/channel/UCoaeDbe3Qiavb-zjxFO7HXQ",
+   "ru": "https://www.youtube.com/channel/UCoaeDbe3Qiavb-zjxFO7HXQ"
+  },
+  "YouTube 简体中文": {
+   "de": "https://www.youtube.com/channel/UC4nSJGtocJB8ru6vJ0xA0dA",
+   "en": "https://www.youtube.com/channel/UC4nSJGtocJB8ru6vJ0xA0dA",
+   "fr": "https://www.youtube.com/channel/UC4nSJGtocJB8ru6vJ0xA0dA",
+   "es": "https://www.youtube.com/channel/UC4nSJGtocJB8ru6vJ0xA0dA",
+   "pt": "https://www.youtube.com/channel/UC4nSJGtocJB8ru6vJ0xA0dA",
+   "ru": "https://www.youtube.com/channel/UC4nSJGtocJB8ru6vJ0xA0dA"
+  },
+  "YouTube 台灣華語": {
+   "de": "https://www.youtube.com/channel/UCbMsOIzJTGsWVwV9rVuvfXw",
+   "en": "https://www.youtube.com/channel/UCbMsOIzJTGsWVwV9rVuvfXw",
+   "fr": "https://www.youtube.com/channel/UCbMsOIzJTGsWVwV9rVuvfXw",
+   "es": "https://www.youtube.com/channel/UCbMsOIzJTGsWVwV9rVuvfXw",
+   "pt": "https://www.youtube.com/channel/UCbMsOIzJTGsWVwV9rVuvfXw",
+   "ru": "https://www.youtube.com/channel/UCbMsOIzJTGsWVwV9rVuvfXw"
+  },
+  "YouTube 粵語": {
+   "de": "https://www.youtube.com/channel/UCl7_NE16Oj8DD8ZagHrIqZA",
+   "en": "https://www.youtube.com/channel/UCl7_NE16Oj8DD8ZagHrIqZA",
+   "fr": "https://www.youtube.com/channel/UCl7_NE16Oj8DD8ZagHrIqZA",
+   "es": "https://www.youtube.com/channel/UCl7_NE16Oj8DD8ZagHrIqZA",
+   "pt": "https://www.youtube.com/channel/UCl7_NE16Oj8DD8ZagHrIqZA",
+   "ru": "https://www.youtube.com/channel/UCl7_NE16Oj8DD8ZagHrIqZA"
+  },
+  "YouTube Türkçe": {
+   "de": "https://www.youtube.com/channel/UC6TZKTS6a6xvehbfbWWfeYw",
+   "en": "https://www.youtube.com/channel/UC6TZKTS6a6xvehbfbWWfeYw",
+   "fr": "https://www.youtube.com/channel/UC6TZKTS6a6xvehbfbWWfeYw",
+   "es": "https://www.youtube.com/channel/UC6TZKTS6a6xvehbfbWWfeYw",
+   "pt": "https://www.youtube.com/channel/UC6TZKTS6a6xvehbfbWWfeYw",
+   "ru": "https://www.youtube.com/channel/UC6TZKTS6a6xvehbfbWWfeYw"
+  },
+  "YouTube Bahasa Indonesia": {
+   "de": "https://www.youtube.com/channel/UCkjWWYfYJkFXhSv_YHx4hNQ",
+   "en": "https://www.youtube.com/channel/UCkjWWYfYJkFXhSv_YHx4hNQ",
+   "fr": "https://www.youtube.com/channel/UCkjWWYfYJkFXhSv_YHx4hNQ",
+   "es": "https://www.youtube.com/channel/UCkjWWYfYJkFXhSv_YHx4hNQ",
+   "pt": "https://www.youtube.com/channel/UCkjWWYfYJkFXhSv_YHx4hNQ",
+   "ru": "https://www.youtube.com/channel/UCkjWWYfYJkFXhSv_YHx4hNQ"
+  },
+  "YouTube हिन्दी": {
+   "de": "https://www.youtube.com/channel/UC74gLqj_OXRslY2Lf2MNs3g",
+   "en": "https://www.youtube.com/channel/UC74gLqj_OXRslY2Lf2MNs3g",
+   "fr": "https://www.youtube.com/channel/UC74gLqj_OXRslY2Lf2MNs3g",
+   "es": "https://www.youtube.com/channel/UC74gLqj_OXRslY2Lf2MNs3g",
+   "pt": "https://www.youtube.com/channel/UC74gLqj_OXRslY2Lf2MNs3g",
+   "ru": "https://www.youtube.com/channel/UC74gLqj_OXRslY2Lf2MNs3g"
+  },
+  "YouTube العربية": {
+   "de": "https://www.youtube.com/channel/UCpxiWgCDJfy1zAHULgo3fMw",
+   "en": "https://www.youtube.com/channel/UCpxiWgCDJfy1zAHULgo3fMw",
+   "fr": "https://www.youtube.com/channel/UCpxiWgCDJfy1zAHULgo3fMw",
+   "es": "https://www.youtube.com/channel/UCpxiWgCDJfy1zAHULgo3fMw",
+   "pt": "https://www.youtube.com/channel/UCpxiWgCDJfy1zAHULgo3fMw",
+   "ru": "https://www.youtube.com/channel/UCpxiWgCDJfy1zAHULgo3fMw"
+  },
+  "YouTube فارسی": {
+   "de": "https://www.youtube.com/channel/UCfrGCBVw7s0XP1SW5tEZskw",
+   "en": "https://www.youtube.com/channel/UCfrGCBVw7s0XP1SW5tEZskw",
+   "fr": "https://www.youtube.com/channel/UCfrGCBVw7s0XP1SW5tEZskw",
+   "es": "https://www.youtube.com/channel/UCfrGCBVw7s0XP1SW5tEZskw",
+   "pt": "https://www.youtube.com/channel/UCfrGCBVw7s0XP1SW5tEZskw",
+   "ru": "https://www.youtube.com/channel/UCfrGCBVw7s0XP1SW5tEZskw"
   }
  }
 }
