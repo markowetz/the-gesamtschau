@@ -1,6 +1,130 @@
 {
  "videos": [
   {
+   "id": "V20",
+   "thumb": "videos/V20.jpg",
+   "duration": 150.4,
+   "published": "2026-12-13T09:20:03",
+   "title": {
+    "de": "Ist das Plattformmonopol der Preis der Digitalisierung?",
+    "en": "Is platform monopoly the price of digitalization?",
+    "fr": "Le monopole des plateformes est-il le prix de la numérisation ?",
+    "es": "¿Es el monopolio de las plataformas el precio de la digitalización?",
+    "pt": "O monopólio das plataformas é o preço da digitalização?",
+    "ru": "Монополия платформ — это цена цифровизации?",
+    "ja": "プラットフォーム独占は、デジタル化の代償なのでしょうか？",
+    "ko": "플랫폼 독점은 디지털화의 대가일까요?",
+    "zh-hans": "平台垄断，是数字化的代价吗？",
+    "zh-hant": "平台壟斷，是數位化的代價嗎？",
+    "yue": "平台壟斷，係咪數碼化嘅代價？",
+    "tr": "Platform tekeli dijitalleşmenin bedeli mi?",
+    "id": "Apakah monopoli platform adalah harga dari digitalisasi?",
+    "hi": "क्या प्लेटफ़ॉर्म का एकाधिकार डिजिटलीकरण की क़ीमत है?",
+    "ar": "هل احتكار المنصات هو ثمن الرقمنة؟",
+    "fa": "آیا انحصار پلتفرم‌ها بهای دیجیتالی‌شدن است؟"
+   },
+   "description": {
+    "de": "Wenn jede Firma mit jeder handeln will, wächst der Integrationsaufwand mit N². Die Plattform senkt ihn auf N, setzt sich aber als Macht in die Mitte; Interoperabilität, also genormte Geschäftsprozesse, senkt ihn ebenso auf N und lässt jeden direkt mit jedem handeln.",
+    "en": "If every company wants to trade with every other, the integration effort grows with N². A platform cuts it to N but becomes a power in the middle; interoperability, meaning standardized business processes, also cuts it to N and lets everyone trade directly with everyone.",
+    "fr": "Si chaque entreprise veut commercer avec toutes les autres, l'effort d'intégration croît en N². Une plateforme le réduit à N mais devient un pouvoir au centre ; l'interopérabilité, c'est-à-dire des processus d'affaires normalisés, le réduit aussi à N et laisse chacun traiter directement avec chacun.",
+    "es": "Si cada empresa quiere comerciar con todas las demás, el esfuerzo de integración crece con N². Una plataforma lo reduce a N, pero se convierte en un poder en el centro; la interoperabilidad, es decir, procesos de negocio normalizados, también lo reduce a N y permite que todos negocien directamente con todos.",
+    "pt": "Se cada empresa quer negociar com todas as outras, o esforço de integração cresce com N². Uma plataforma o reduz a N, mas vira um poder no centro; a interoperabilidade, ou seja, processos de negócio padronizados, também o reduz a N e deixa todos negociarem diretamente com todos.",
+    "ru": "Если каждая фирма хочет торговать с каждой, затраты на интеграцию растут как N². Платформа снижает их до N, но становится властью в центре; интероперабельность, то есть стандартизированные бизнес-процессы, тоже снижает их до N и позволяет всем торговать напрямую друг с другом.",
+    "ja": "すべての会社がほかのすべての会社と取引しようとすると、接続の手間はN²で増えます。プラットフォームはそれをNに下げますが真ん中の権力になり、取引そのものを標準化する相互運用性も手間をNに下げながら、誰もが誰とでも直接取引できるようにします。",
+    "ko": "모든 회사가 다른 모든 회사와 거래하려 하면 연결 부담은 N²으로 늘어납니다. 플랫폼은 이를 N으로 줄이지만 한가운데의 권력이 되고, 거래 과정 자체를 표준화하는 상호운용성은 부담을 똑같이 N으로 줄이면서 모두가 모두와 직접 거래하게 합니다.",
+    "zh-hans": "如果每家公司都想和其他每家公司做生意，对接的工作量会按N²增长。平台把它降到N，却成了中间的一股权力；互操作性把生意流程本身标准化，同样降到N，又让每家公司都能直接和其他公司交易。",
+    "zh-hant": "如果每家公司都想和其他每家公司做生意，串接的工作量會按N²成長。平台把它降到N，卻成了中間的一股權力；互通性把生意流程本身標準化，同樣降到N，又讓每家公司都能直接和其他公司交易。",
+    "yue": "如果每間公司都想同其他每間公司做生意，對接嘅工作量會以N²增長。平台將佢減到N，但係變成中間嘅一股權力；互通性將生意流程本身標準化，一樣減到N，仲令每間公司都可以直接同其他公司交易。",
+    "tr": "Her şirket diğer her şirketle ticaret yapmak isterse bağlantı zahmeti N² ile büyür. Bir platform bunu N'ye indirir ama ortada bir güç haline gelir; birlikte çalışabilirlik, yani standartlaştırılmış iş süreçleri, de N'ye indirir ve herkesin herkesle doğrudan ticaret yapmasını sağlar.",
+    "id": "Jika setiap perusahaan ingin berdagang dengan semua perusahaan lain, upaya integrasinya tumbuh dengan N². Platform menurunkannya ke N tetapi menjadi kekuatan di tengah; interoperabilitas, yaitu proses bisnis yang distandarkan, juga menurunkannya ke N dan membiarkan semua berdagang langsung dengan semua.",
+    "hi": "अगर हर कंपनी हर दूसरी कंपनी से कारोबार करना चाहे, तो जोड़ने की मेहनत N² के साथ बढ़ती है। प्लेटफ़ॉर्म इसे N तक घटाता है, पर बीच में एक ताक़त बन जाता है; इंटरऑपरेबिलिटी, यानी मानक बनी कारोबारी प्रक्रियाएँ, भी इसे N तक घटाती है और सबको सबसे सीधे कारोबार करने देती है।",
+    "ar": "إذا أرادت كل شركة أن تتاجر مع كل الشركات الأخرى، ينمو جهد الربط مع N². المنصة تخفضه إلى N لكنها تصبح قوة في الوسط؛ أما قابلية التشغيل البيني، أي توحيد العمليات التجارية، فتخفضه أيضًا إلى N وتتيح للجميع التعامل المباشر مع الجميع.",
+    "fa": "اگر هر شرکت بخواهد با همه شرکت‌های دیگر داد و ستد کند، زحمت اتصال با N² رشد می‌کند. پلتفرم آن را به N می‌رساند اما به قدرتی در وسط بدل می‌شود؛ تعامل‌پذیری، یعنی استاندارد کردن فرایندهای کسب‌وکار، هم آن را به N می‌رساند و به همه اجازه می‌دهد مستقیم با همه داد و ستد کنند."
+   },
+   "youtube": {
+    "de": "Cq1SCguTw3M",
+    "en": "Z872CVOAEO8",
+    "fr": "rIRw7DiVs90",
+    "es": "Fdt4N0Qyjw8",
+    "pt": "mKyIy2kL4GU",
+    "ru": "LTjrVRC1v4Q",
+    "ja": "XkQFm2uhdkQ",
+    "ko": "buVWqepoNXo",
+    "zh-hans": "sRzq3f1QGqc",
+    "zh-hant": "njn9PAD3oOg",
+    "yue": "Iif6IGJMJ_s",
+    "tr": "p2QFAvLXwfE",
+    "id": "p49g3MCgPGw",
+    "hi": "G7WPD7odU_c",
+    "ar": "4Y1_Qm6eCKA",
+    "fa": "OcjLj9i1ZTM"
+   },
+   "mp4": {
+    "de": "https://archive.org/download/the-gesamtschau-v20-interoperability/de-V20-interoperabilitaet-mesh-rw.mp4",
+    "en": "https://archive.org/download/the-gesamtschau-v20-interoperability/en-V20-interoperability-mesh-rw.mp4",
+    "fr": "https://archive.org/download/the-gesamtschau-v20-interoperability/fr-V20-interoperabilite-mesh-rw.mp4",
+    "es": "https://archive.org/download/the-gesamtschau-v20-interoperability/es-V20-interoperabilidad-mesh-rw.mp4",
+    "pt": "https://archive.org/download/the-gesamtschau-v20-interoperability/pt-V20-interoperabilidade-mesh-rw.mp4",
+    "ru": "https://archive.org/download/the-gesamtschau-v20-interoperability/ru-V20-interoperabelnost-mesh-rw.mp4"
+   },
+   "archive": "https://archive.org/details/the-gesamtschau-v20-interoperability",
+   "license": "CC BY-ND 4.0",
+   "posts": {
+    "Bluesky": {
+     "de": "https://bsky.app/profile/the-gesamtschau-de.bsky.social/post/3n4ju7f7wtf2v",
+     "en": "https://bsky.app/profile/the-gesamtschau-en.bsky.social/post/3n4judlxdad2s",
+     "fr": "https://bsky.app/profile/the-gesamtschau-fr.bsky.social/post/3n4jui7n34x2w",
+     "es": "https://bsky.app/profile/the-gesamtschau-es.bsky.social/post/3n4jumivmwi2q",
+     "pt": "https://bsky.app/profile/the-gesamtschau-pt.bsky.social/post/3n4juricpdg2o",
+     "ru": "https://bsky.app/profile/the-gesamtschau-ru.bsky.social/post/3n4juwi7de32t"
+    },
+    "Telegram": {
+     "de": "https://t.me/the_gesamtschau_de/9",
+     "en": "https://t.me/the_gesamtschau_en/8",
+     "fr": "https://t.me/the_gesamtschau_fr/9",
+     "es": "https://t.me/the_gesamtschau_es/9",
+     "ru": "https://t.me/the_gesamtschau_ru/9"
+    },
+    "Mastodon": {
+     "de": "https://mastodon.social/@The_Gesamtschau/117777902229694343",
+     "en": "https://mastodon.social/@the_gesamtschau_en/117777907151277178",
+     "fr": "https://mastodon.social/@the_gesamtschau_fr/117777912085422556",
+     "es": "https://mastodon.social/@the_gesamtschau_es/117777920455205904",
+     "pt": "https://mastodon.social/@the_gesamtschau_pt/117777932272770835",
+     "ru": "https://mastodon.social/@the_gesamtschau_ru/117777943451853597"
+    },
+    "PeerTube": {
+     "de": "https://clip.place/w/9ZyNaTNRpEQAvnNEW9pHhY",
+     "en": "https://clip.place/w/rkmfcC2tETe7MBvSA7Ay7v",
+     "fr": "https://clip.place/w/9MGHwQeABN3E2P8QXGG2Sf",
+     "es": "https://clip.place/w/wzxieKmr44V7TDYU8duHey",
+     "pt": "https://clip.place/w/roXEY3UTWGVFTggn5L2Jti",
+     "ru": "https://clip.place/w/44rw832pdSGSRoKpP31pQp"
+    },
+    "Facebook": {
+     "en": "https://www.facebook.com/637436586112398/videos/1668764181408254/"
+    },
+    "Instagram": {
+     "en": "https://www.instagram.com/reel/Dg45ZBYtTyl/"
+    },
+    "Threads": {
+     "en": "https://www.threads.com/@the_gesamtschau/post/Dg45llXJexR"
+    },
+    "X (en)": {},
+    "YouTube": {
+     "de": "https://www.youtube.com/shorts/Cq1SCguTw3M",
+     "en": "https://www.youtube.com/shorts/Z872CVOAEO8",
+     "fr": "https://www.youtube.com/shorts/rIRw7DiVs90",
+     "es": "https://www.youtube.com/shorts/Fdt4N0Qyjw8",
+     "pt": "https://www.youtube.com/shorts/mKyIy2kL4GU",
+     "ru": "https://www.youtube.com/shorts/LTjrVRC1v4Q"
+    },
+    "LinkedIn (en)": {
+     "en": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537857067693309952/"
+    }
+   }
+  },
+  {
    "id": "V15",
    "thumb": "videos/V15.jpg",
    "duration": 106.0,
@@ -11,7 +135,17 @@
     "fr": "Les faiblesses d'une hiérarchie tiennent-elles à ses membres ou à sa forme ?",
     "es": "¿Las debilidades de una jerarquía se deben a sus personas o a su forma?",
     "pt": "As fraquezas de uma hierarquia vêm das suas pessoas ou da sua forma?",
-    "ru": "Слабости иерархии — от её людей или от её формы?"
+    "ru": "Слабости иерархии — от её людей или от её формы?",
+    "ja": "ヒエラルキーの弱点は、そこにいる人のせいでしょうか、それとも、その形のせいでしょうか？",
+    "ko": "위계의 약점은 그 안의 사람 때문일까요, 아니면 그 형태 때문일까요?",
+    "zh-hans": "一个等级制度的弱点，是出在它的人身上，还是出在它的形式上？",
+    "zh-hant": "一個階層組織的弱點，是出在人身上，還是出在它的形式上？",
+    "yue": "等級制度嘅弱點，係出喺佢啲人身上，定係出喺佢嘅形式？",
+    "tr": "Bir hiyerarşinin zaafları insanlarından mı kaynaklanır, yoksa biçiminden mi?",
+    "id": "Apakah kelemahan sebuah hierarki berasal dari orang-orangnya atau dari bentuknya?",
+    "hi": "किसी पदानुक्रम की कमज़ोरियाँ उसके लोगों की वजह से हैं, या उसके ढाँचे की वजह से?",
+    "ar": "هل تعود نقاط ضعف التسلسل الهرمي إلى أفراده أم إلى شكله؟",
+    "fa": "ضعف‌های یک سلسله‌مراتب از آدم‌هایش است یا از شکلش؟"
    },
    "description": {
     "de": "An ihrer Form: In Behörde und Konzern erzeugt die Hierarchie selbst das Gehaltsgefälle, siebt bei jeder Beförderung und schafft ein Feindbild nach außen. Die Digitalisierung erodiert Hierarchien und setzt Netze an ihre Stelle.",
@@ -19,7 +153,35 @@
     "fr": "À sa forme : dans l'administration comme dans l'entreprise, la hiérarchie crée elle-même l'écart de salaires, trie à chaque promotion et fabrique une image de l'ennemi. Le numérique érode les hiérarchies et les remplace par des réseaux.",
     "es": "A su forma: en la administración y en la empresa, la propia jerarquía crea la brecha salarial, filtra en cada ascenso y fabrica una imagen del enemigo. La digitalización erosiona las jerarquías y pone redes en su lugar.",
     "pt": "Da sua forma: no órgão público e na empresa, a própria hierarquia cria a desigualdade salarial, filtra em cada promoção e fabrica uma imagem do inimigo. A digitalização erode as hierarquias e coloca redes no lugar delas.",
-    "ru": "От её формы: и в ведомстве, и в компании иерархия сама создаёт разрыв в зарплатах, отсеивает при каждом повышении и рождает образ врага. Цифровизация размывает иерархии и ставит на их место сети."
+    "ru": "От её формы: и в ведомстве, и в компании иерархия сама создаёт разрыв в зарплатах, отсеивает при каждом повышении и рождает образ врага. Цифровизация размывает иерархии и ставит на их место сети.",
+    "ja": "形のせいです。役所でも大企業でも、ヒエラルキーそのものが収入の格差を生み、昇進のたびにふるいにかけ、外側に敵のイメージをつくります。デジタル化はヒエラルキーを侵食し、その代わりにネットワークを置きます。",
+    "ko": "형태 때문입니다. 정부 기관에서도 대기업에서도 위계 자체가 소득 격차를 만들고, 승진할 때마다 걸러 내며, 바깥에 적의 이미지를 세웁니다. 디지털화는 위계를 침식하고 그 자리에 네트워크를 놓습니다.",
+    "zh-hans": "出在它的形式上：无论是政府机关还是大企业，正是等级制度本身造成了收入差距，在每一次晋升中进行筛选，并在外部树立敌人形象。数字化正在侵蚀等级制度，让网络取而代之。",
+    "zh-hant": "出在形式上：無論是政府機關還是大企業，階層本身就製造了收入差距，在每次升遷時進行篩選，並在外面樹立假想敵。數位化正在侵蝕階層，並以網路取而代之。",
+    "yue": "出喺佢嘅形式：無論政府部門定大企業，等級制度本身就製造收入差距、喺每次升職時篩選，仲喺外面建立敵人形象。數碼化正喺度侵蝕等級制度，用網絡取代佢哋。",
+    "tr": "Biçiminden: Devlet dairelerinde de şirketlerde de gelir uçurumunu hiyerarşinin kendisi yaratır, her terfide süzgeçten geçirir ve dışarıda bir düşman imajı kurar. Dijitalleşme hiyerarşileri aşındırıyor ve yerlerine ağlar koyuyor.",
+    "id": "Dari bentuknya: di instansi maupun korporasi, hierarki itu sendiri yang menciptakan kesenjangan pendapatan, menyaring pada setiap promosi, dan membangun citra musuh di luar. Digitalisasi mengikis hierarki dan menggantinya dengan jaringan.",
+    "hi": "ढाँचे की वजह से: सरकारी विभागों और कॉरपोरेशनों में एक जैसा, पदानुक्रम ख़ुद आमदनी की खाई बनाता है, हर पदोन्नति पर छानता है और बाहर दुश्मन की छवि गढ़ता है। डिजिटलीकरण पदानुक्रमों का क्षरण करता है और उनकी जगह नेटवर्क लाता है।",
+    "ar": "إلى شكله: في الهيئات الحكومية كما في الشركات، يصنع التسلسل الهرمي نفسه فجوة الدخل، ويصفي عند كل ترقية، ويبني صورة عدو في الخارج. والرقمنة تحدث تآكلًا في التسلسلات الهرمية وتضع الشبكات مكانها.",
+    "fa": "از شکلش: چه در اداره‌ها و چه در شرکت‌ها، خود سلسله‌مراتب شکاف درآمد را می‌سازد، در هر ترفیع غربال می‌کند و بیرون از خود تصویر دشمن می‌سازد. دیجیتالی‌شدن سلسله‌مراتب‌ها را فرسوده می‌کند و شبکه‌ها را به جایشان می‌نشاند."
+   },
+   "youtube": {
+    "de": "4vnY5b1BZbE",
+    "en": "gO7frLzoYFI",
+    "fr": "chi7a2E4Z_c",
+    "es": "hpoG351VMw8",
+    "pt": "FFFicR8mjW4",
+    "ru": "HQ6eiN8XeKI",
+    "ja": "-j2HB20i21c",
+    "ko": "iAbSHzjU2FQ",
+    "zh-hans": "FONeurFsaFo",
+    "zh-hant": "l-dpB53YDyQ",
+    "yue": "oBO3d7x8hsQ",
+    "tr": "MRYkPk-vD48",
+    "id": "YyU042U9uAw",
+    "hi": "eq2se5_-3Hc",
+    "ar": "vjgXaczIF2A",
+    "fa": "OKBarTQh_CI"
    },
    "mp4": {
     "de": "https://archive.org/download/the-gesamtschau-v15-hierarchy/de-V15-hierarchie-mesh-rw.mp4",
@@ -100,7 +262,17 @@
     "fr": "Que reste-t-il d'une institution dont la tâche est devenue bon marché ?",
     "es": "¿Qué queda de una institución cuya tarea se ha vuelto barata?",
     "pt": "O que resta de uma instituição cuja tarefa ficou barata?",
-    "ru": "Что остаётся от института, чья задача стала дешёвой?"
+    "ru": "Что остаётся от института, чья задача стала дешёвой?",
+    "ja": "役割が安くなってしまった機関には、何が残るのでしょうか？",
+    "ko": "할 일이 값싸진 기관에는 무엇이 남을까요?",
+    "zh-hans": "一个机构的任务变得廉价之后，还剩下什么？",
+    "zh-hant": "一個機構的任務變便宜之後，還剩下什麼？",
+    "yue": "一個機構嘅任務變得便宜之後，仲會剩低啲咩？",
+    "tr": "Görevi ucuzlamış bir kurumdan geriye ne kalır?",
+    "id": "Apa yang tersisa dari sebuah lembaga yang tugasnya telah menjadi murah?",
+    "hi": "उस संस्था का क्या बचता है, जिसका काम सस्ता हो गया है?",
+    "ar": "ماذا يبقى من مؤسسة أصبحت مهمتها رخيصة؟",
+    "fa": "از نهادی که کارش ارزان شده، چه باقی می‌ماند؟"
    },
    "description": {
     "de": "Ihre Form bleibt, die Aufgabe wandert zu dem, der sie fast umsonst erledigt. Dieses leise Verschwinden heißt Erosion – und die Digitalisierung macht gerade unzählige Aufgaben billig.",
@@ -108,7 +280,35 @@
     "fr": "Sa forme reste, tandis que la tâche part chez celui qui l'accomplit presque gratuitement. Cette disparition silencieuse s'appelle l'érosion – et le numérique rend en ce moment d'innombrables tâches bon marché.",
     "es": "Queda su forma, mientras la tarea se va a quien la hace casi gratis. Esta desaparición silenciosa se llama erosión, y la digitalización está abaratando ahora mismo innumerables tareas.",
     "pt": "Resta a sua forma, enquanto a tarefa vai para quem a faz quase de graça. Esse desaparecimento silencioso se chama erosão, e a digitalização está tornando inúmeras tarefas baratas agora mesmo.",
-    "ru": "Остаётся его форма, а задача уходит к тому, кто выполняет её почти бесплатно. Это тихое исчезновение называется эрозией, и цифровизация прямо сейчас удешевляет бесчисленные задачи."
+    "ru": "Остаётся его форма, а задача уходит к тому, кто выполняет её почти бесплатно. Это тихое исчезновение называется эрозией, и цифровизация прямо сейчас удешевляет бесчисленные задачи.",
+    "ja": "形は残り、役割はそれをほとんどただでこなす者へ移っていきます。この静かな消滅は侵食と呼ばれます。そしてデジタル化は今まさに、無数の役割を安くしています。",
+    "ko": "형태는 남고, 할 일은 그것을 거의 공짜로 해내는 쪽으로 옮겨 갑니다. 이 조용한 사라짐을 침식이라고 부르며, 디지털화는 지금 수많은 일을 값싸게 만들고 있습니다.",
+    "zh-hans": "它的形式还在，任务却转移到几乎免费完成它的人那里。这种悄无声息的消失叫做侵蚀——而数字化正在让无数任务变得廉价。",
+    "zh-hant": "它的形式留了下來，任務則轉移到幾乎免費就能完成它的人手上。這種無聲的消失叫做侵蝕——而數位化此刻正讓無數任務變得便宜。",
+    "yue": "佢嘅形式會留低，而任務就搬去幾乎免費做到嘅人嗰度。呢種靜靜雞嘅消失叫做侵蝕——而數碼化而家正將無數嘅任務變得便宜。",
+    "tr": "Biçimi kalır, görev ise onu neredeyse bedavaya yapana geçer. Bu sessiz kayboluşa erozyon denir ve dijitalleşme şu anda sayısız görevi ucuzlatıyor.",
+    "id": "Bentuknya tetap ada, sementara tugasnya berpindah kepada siapa pun yang mengerjakannya hampir gratis. Lenyapnya yang diam-diam ini disebut erosi, dan digitalisasi saat ini sedang membuat tak terhitung banyaknya tugas menjadi murah.",
+    "hi": "उसका ढाँचा बचा रहता है, जबकि काम उसके पास चला जाता है, जो उसे लगभग मुफ़्त में करता है। इस चुपचाप ग़ायब होने को क्षरण कहते हैं – और डिजिटलीकरण अभी अनगिनत कामों को सस्ता बना रहा है।",
+    "ar": "يبقى شكلها، أما المهمة فتنتقل إلى من يؤديها شبه مجانًا. هذا الاختفاء الصامت يسمى التآكل، والرقمنة تجعل الآن عددًا لا يحصى من المهام رخيصًا.",
+    "fa": "شکلش باقی می‌ماند، اما کار به سراغ کسی می‌رود که آن را تقریباً رایگان انجام می‌دهد. این ناپدیدشدن بی‌صدا فرسایش نام دارد، و دیجیتالی‌شدن همین حالا کارهای بی‌شماری را ارزان می‌کند."
+   },
+   "youtube": {
+    "de": "b7dqqWOfQbE",
+    "en": "2HPfT0AOqsk",
+    "fr": "wL7kma1__5Q",
+    "es": "e6mPB40WFpM",
+    "pt": "vJETjX2tTVU",
+    "ru": "zHqQCNgejGc",
+    "ja": "5_2hGwzS-Y0",
+    "ko": "eNhPQ__y_9k",
+    "zh-hans": "BtmJWf_WeSc",
+    "zh-hant": "N2BXz_-yAiM",
+    "yue": "VmGroSmdcC0",
+    "tr": "uxK4PQDdu1s",
+    "id": "hk3-_GVjlqQ",
+    "hi": "d_imWAT82dg",
+    "ar": "2HI_6gywim8",
+    "fa": "IZ7WyUpd0sU"
    },
    "mp4": {
     "de": "https://archive.org/download/the-gesamtschau-v14-erosion/de-V14-erosion-mesh-rw.mp4",
@@ -189,7 +389,17 @@
     "fr": "Qu'ont en commun l'argent et un programme informatique ?",
     "es": "¿Qué tienen en común el dinero y un programa informático?",
     "pt": "O que o dinheiro e um programa de computador têm em comum?",
-    "ru": "Что общего у денег и компьютерной программы?"
+    "ru": "Что общего у денег и компьютерной программы?",
+    "ja": "お金とコンピュータープログラムには、どんな共通点があるのでしょうか？",
+    "ko": "돈과 컴퓨터 프로그램의 공통점은 무엇일까요?",
+    "zh-hans": "金钱和计算机程序有什么共同点？",
+    "zh-hant": "金錢和電腦程式有什麼共同點？",
+    "yue": "錢同電腦程式有咩共通點？",
+    "tr": "Para ile bir bilgisayar programının ortak noktası nedir?",
+    "id": "Apa kesamaan antara uang dan program komputer?",
+    "hi": "पैसे और कंप्यूटर प्रोग्राम में क्या समानता है?",
+    "ar": "ما الذي يجمع بين المال وبرنامج الحاسوب؟",
+    "fa": "پول و یک برنامه رایانه‌ای چه وجه مشترکی دارند؟"
    },
    "description": {
     "de": "Beide sind Algorithmen: Wie die Schlange beim Bäcker koordiniert Geld viele Menschen mit einem festen Verfahren – ein Preis pro Ware statt einer halben Million Tauschkurse, um den Preis, dass alle Information über ein Produkt hinter einer Zahl verschwindet. Bisher läuft dieses Programm auf Köpfen; die Digitalisierung liefert neue Hardware für wirksamere Algorithmen.",
@@ -197,7 +407,35 @@
     "fr": "Tous deux sont des algorithmes : comme la file chez le boulanger, l'argent coordonne beaucoup de gens par une procédure fixe – un prix par bien au lieu d'un demi-million de taux, au prix de faire disparaître toute l'information sur un produit derrière un seul nombre. Jusqu'ici ce programme tourne sur des têtes ; le numérique fournit un nouveau matériel pour des algorithmes plus efficaces.",
     "es": "Ambos son algoritmos: como la cola en la panadería, el dinero coordina a mucha gente con un procedimiento fijo – un precio por mercancía en lugar de medio millón de tipos de cambio, a costa de que toda la información sobre un producto desaparezca detrás de un solo número. Hasta ahora este programa funciona con cabezas; la digitalización ofrece un nuevo hardware para algoritmos más eficaces.",
     "pt": "Ambos são algoritmos: como a fila na padaria, o dinheiro coordena muitas pessoas com um procedimento fixo – um preço por produto em vez de meio milhão de taxas de troca, ao custo de toda a informação sobre um produto desaparecer atrás de um único número. Até agora esse programa roda em cabeças; a digitalização oferece um novo hardware para algoritmos mais eficazes.",
-    "ru": "И то и другое — алгоритмы: как очередь в булочной, деньги координируют множество людей твёрдой процедурой — одна цена на товар вместо полумиллиона обменных курсов, ценой того, что вся информация о продукте исчезает за одним числом. Пока эта программа работает на головах; цифровизация даёт новое железо для более эффективных алгоритмов."
+    "ru": "И то и другое — алгоритмы: как очередь в булочной, деньги координируют множество людей твёрдой процедурой — одна цена на товар вместо полумиллиона обменных курсов, ценой того, что вся информация о продукте исчезает за одним числом. Пока эта программа работает на головах; цифровизация даёт новое железо для более эффективных алгоритмов.",
+    "ja": "どちらもアルゴリズムです。パン屋の行列のように、お金は決まった手順で多くの人を調整します。五十万の交換レートの代わりに品物ひとつに価格ひとつで済みますが、その代償として、製品についてのあらゆる情報がたったひとつの数字の向こうに消えてしまいます。このプログラムはこれまで人の頭の上で動いてきましたが、デジタル化は、より効果的なアルゴリズムのための新しいハードウェアをもたらします。",
+    "ko": "둘 다 알고리즘입니다. 빵집 앞의 줄처럼 돈은 정해진 절차로 많은 사람을 조율합니다. 오십만 개의 교환 비율 대신 상품마다 가격 하나면 되지만, 그 대가로 상품에 관한 모든 정보가 숫자 하나 뒤로 사라집니다. 지금까지 이 프로그램은 사람의 머리 위에서 돌아갔고, 디지털화는 더 효과적인 알고리즘을 위한 새로운 하드웨어를 내놓습니다.",
+    "zh-hans": "两者都是算法：就像面包店门口的排队，金钱用一个固定程序协调许多人——每种商品一个价格，而不是五十万个兑换比率，代价是关于产品的所有信息都消失在一个数字背后。到目前为止，这个程序运行在人的头脑上；数字化为更有效的算法带来了新的硬件。",
+    "zh-hant": "兩者都是演算法：就像麵包店門口的排隊，金錢用一套固定程序協調許多人——每種商品一個價格，而不是五十萬個兌換比率，代價是關於產品的所有資訊都消失在一個數字背後。到目前為止，這個程式在人的腦袋上執行；數位化則為更有效的演算法帶來了新的硬體。",
+    "yue": "兩樣都係演算法：好似麵包舖門口排隊咁，錢用一個固定程序協調好多人——每樣貨品一個價，而唔係五十萬個兌換率，代價係產品嘅所有資訊都消失喺一個數字後面。到而家為止，呢個程式喺人腦上面行；數碼化帶嚟新嘅硬件，可以行更有效嘅演算法。",
+    "tr": "İkisi de birer algoritmadır: Fırındaki sıra gibi para da birçok insanı sabit bir yöntemle koordine eder; yarım milyon değişim oranı yerine mal başına tek bir fiyat, ama bir ürün hakkındaki tüm bilgiler tek bir sayının arkasında kaybolur. Bu program şimdiye kadar kafalarda çalıştı; dijitalleşme daha etkili algoritmalar için yeni donanım sağlıyor.",
+    "id": "Keduanya adalah algoritma: seperti antrean di toko roti, uang mengoordinasi banyak orang dengan prosedur tetap; satu harga per barang alih-alih setengah juta nilai tukar, dengan harga bahwa semua informasi tentang sebuah produk lenyap di balik satu angka. Sejauh ini program ini berjalan di atas kepala; digitalisasi menghadirkan perangkat keras baru untuk algoritma yang lebih efektif.",
+    "hi": "दोनों एल्गोरिदम हैं: बेकरी की क़तार की तरह पैसा एक तय तरीक़े से बहुत से लोगों का समन्वय करता है – पाँच लाख विनिमय दरों की जगह हर चीज़ की एक क़ीमत, इस क़ीमत पर कि किसी उत्पाद की सारी जानकारी एक अकेली संख्या के पीछे ग़ायब हो जाती है। अब तक यह प्रोग्राम दिमाग़ों पर चलता है; डिजिटलीकरण कहीं बेहतर एल्गोरिदम के लिए नया हार्डवेयर दे रहा है।",
+    "ar": "كلاهما خوارزمية: مثل الطابور أمام المخبز، ينسق المال بين كثير من الناس بإجراء ثابت، سعر واحد لكل سلعة بدل نصف مليون سعر صرف، والثمن أن كل المعلومات عن المنتج تختفي خلف رقم واحد. حتى الآن يعمل هذا البرنامج على الرؤوس، والرقمنة توفر عتادًا جديدًا لخوارزميات أكثر فعالية.",
+    "fa": "هر دو الگوریتم‌اند: پول هم مثل صف نانوایی، بسیاری از آدم‌ها را با روشی ثابت هماهنگ می‌کند؛ یک قیمت برای هر کالا به جای نیم میلیون نرخ مبادله، به این بها که همه اطلاعات یک محصول پشت یک عدد ناپدید می‌شود. این برنامه تاکنون روی ذهن‌ها اجرا شده است؛ دیجیتالی‌شدن سخت‌افزار تازه‌ای برای الگوریتم‌های مؤثرتر می‌آورد."
+   },
+   "youtube": {
+    "de": "G5ZCVOXKAbY",
+    "en": "rjY4luuAvV4",
+    "fr": "oN-ji7dKPF4",
+    "es": "geBy9c4-HsY",
+    "pt": "WKnfGM9sjfI",
+    "ru": "IP74wJJUBlA",
+    "ja": "-dGSdbw7h8o",
+    "ko": "RB-j1MD1Cks",
+    "zh-hans": "0dvwQYIJLQY",
+    "zh-hant": "53jfyy8x4-w",
+    "yue": "fK1Cnsih81w",
+    "tr": "Uhe5q2m0Z64",
+    "id": "BiiSjRIoUJ0",
+    "hi": "jkdX-yjEzoc",
+    "ar": "xuZon4nRQQ4",
+    "fa": "93Si6ozUk7U"
    },
    "mp4": {
     "de": "https://archive.org/download/the-gesamtschau-v13-money-algorithm/de-V13-geld-algorithmus-mesh-rw.mp4",
@@ -278,7 +516,17 @@
     "fr": "Jusqu'à quelle taille un groupe peut-il encore s'organiser lui-même ?",
     "es": "¿Hasta qué tamaño puede un grupo organizarse por sí mismo?",
     "pt": "Até que tamanho um grupo ainda consegue se organizar sozinho?",
-    "ru": "До какого размера группа ещё может организовываться сама?"
+    "ru": "До какого размера группа ещё может организовываться сама?",
+    "ja": "集団は、どれくらいの大きさまで自分たちで組織できるのでしょうか？",
+    "ko": "집단은 어느 규모까지 스스로 조직될 수 있을까요?",
+    "zh-hans": "一个群体最多能有多大，还能自己组织起来？",
+    "zh-hant": "一個群體最多能有多大，還能自己組織起來？",
+    "yue": "一個群體最大可以去到幾大，仲可以自己組織自己？",
+    "tr": "Bir grup, kendini en fazla ne büyüklükte örgütleyebilir?",
+    "id": "Sampai sebesar apa sebuah kelompok masih bisa mengorganisasi dirinya sendiri?",
+    "hi": "कोई समूह कितना बड़ा होकर भी ख़ुद को संगठित कर सकता है?",
+    "ar": "إلى أي حجم يمكن لمجموعة أن تنظم نفسها بنفسها؟",
+    "fa": "یک گروه تا چه اندازه‌ای هنوز می‌تواند خودش را سازمان دهد؟"
    },
    "description": {
     "de": "Ohne Regeln organisieren sich erstaunlich wenige Menschen: etwa siebzehn. Jenseits dieser Grenze – Dunbars Schallmauer – braucht es Regeln statt Blicke, und die Geschichte der Menschheit wird zu einem Kampf gegen diese Mauer.",
@@ -286,7 +534,35 @@
     "fr": "Sans règles, étonnamment peu de personnes s'organisent elles-mêmes : environ dix-sept. Au-delà de cette limite – le mur de Dunbar – il faut des règles plutôt que des regards, et l'histoire de l'humanité devient une lutte contre ce mur.",
     "es": "Sin reglas, sorprendentemente pocas personas se organizan solas: unas diecisiete. Más allá de ese límite – el muro de Dunbar – hacen falta reglas en lugar de miradas, y la historia de la humanidad se convierte en una lucha contra este muro.",
     "pt": "Sem regras, surpreendentemente poucas pessoas se organizam sozinhas: cerca de dezessete. Além desse limite – o muro de Dunbar – são necessárias regras em vez de olhares, e a história da humanidade se torna uma luta contra esse muro.",
-    "ru": "Без правил самостоятельно организуются удивительно немногие: около семнадцати человек. За этой границей – стеной Данбара – нужны правила вместо взглядов, и история человечества становится борьбой с этой стеной."
+    "ru": "Без правил самостоятельно организуются удивительно немногие: около семнадцати человек. За этой границей – стеной Данбара – нужны правила вместо взглядов, и история человечества становится борьбой с этой стеной.",
+    "ja": "ルールなしで自分たちを組織できる人数は、驚くほど少なく、およそ十七人です。その限界、ダンバーの壁を超えると、視線の代わりにルールが必要になり、人類の歴史はこの壁との闘いになります。",
+    "ko": "규칙 없이 스스로 조직되는 사람은 놀라울 만큼 적습니다. 약 열일곱 명입니다. 이 한계, 던바의 벽 너머에서는 시선 대신 규칙이 필요하고, 인류의 역사는 이 벽과의 싸움이 됩니다.",
+    "zh-hans": "不靠规则就能自己组织起来的人，少得惊人：大约十七个。超过这道界限——邓巴之墙——就需要规则，而不是目光；人类的历史，就是一场与这堵墙的斗争。",
+    "zh-hant": "能在沒有規則的情況下自我組織的人，少得驚人：大約十七個。超過這道界限——鄧巴之牆——就需要規則而不是目光，人類的歷史也成了一場與這道牆的抗爭。",
+    "yue": "冇規則嘅情況下，能夠自己組織自己嘅人少得驚人：大約只有十七個。超過呢個界限，即係鄧巴之牆，就要靠規則而唔係靠目光；人類嘅歷史，就係一場同呢幅牆嘅鬥爭。",
+    "tr": "Kurallar olmadan kendini örgütleyebilen insan sayısı şaşırtıcı derecede azdır: yaklaşık on yedi. Bu sınırın, yani Dunbar duvarının ötesinde gözler yerine kurallar gerekir ve insanlık tarihi bu duvara karşı bir mücadeleye dönüşür.",
+    "id": "Jumlah orang yang bisa mengorganisasi dirinya tanpa aturan ternyata sangat sedikit: sekitar tujuh belas. Di balik batas itu, tembok Dunbar, yang dibutuhkan adalah aturan, bukan mata, dan sejarah manusia menjadi perjuangan melawan tembok ini.",
+    "hi": "नियमों के बिना हैरानी की बात है कि बहुत कम लोग ख़ुद को संगठित कर पाते हैं: लगभग सत्रह। इस सीमा, डनबर की दीवार, के पार आँखों की जगह नियम चाहिए, और मानव इतिहास इसी दीवार से एक संघर्ष बन जाता है।",
+    "ar": "عدد من يستطيعون تنظيم أنفسهم بلا قواعد صغير على نحو مدهش: نحو سبعة عشر شخصًا. وبعد هذا الحد، أي جدار دنبار، لا بد من قواعد بدل العيون، ويصبح تاريخ البشرية صراعًا مع هذا الجدار.",
+    "fa": "شمار آدم‌هایی که می‌توانند بدون قاعده خودشان را سازمان دهند، به‌طرز شگفت‌آوری کم است: حدود هفده نفر. فراتر از این مرز، یعنی دیوار دانبار، به جای چشم‌ها قاعده لازم است و تاریخ بشر به نبردی با این دیوار بدل می‌شود."
+   },
+   "youtube": {
+    "de": "ZTN3QzjwpYA",
+    "en": "KA56tH6rGf0",
+    "fr": "kJ2gg12UZ5w",
+    "es": "vl-g4VklLJY",
+    "pt": "pHEDv_KNawU",
+    "ru": "zS-e5a6G9qE",
+    "ja": "U2bWLK-eqmg",
+    "ko": "PjlK9bFbJ7k",
+    "zh-hans": "FHJ2hcgCkNg",
+    "zh-hant": "I0Zop3gN03k",
+    "yue": "CfGq9fsLX_0",
+    "tr": "VxHC5O_xoZU",
+    "id": "Yr3FF8-g9EI",
+    "hi": "vOeCOeL4M5Q",
+    "ar": "jnqh7sSqeOE",
+    "fa": "pVdh2FI6wjo"
    },
    "mp4": {
     "de": "https://archive.org/download/the-gesamtschau-v12-dunbar-wall/de-V12-schallmauer-mesh-rw.mp4",
@@ -364,7 +640,18 @@
    "fr": "https://www.youtube.com/channel/UCvNKp58c4uj-P5wIbYleSGg",
    "es": "https://www.youtube.com/channel/UCcjih5wywv_KKlVbRCL_iJQ",
    "pt": "https://www.youtube.com/channel/UCgxCoGmBqwpS6HM3iNE2Rng",
-   "ru": "https://www.youtube.com/channel/UCtb8FZjI022UCQE7xyIrqsQ"
+   "ru": "https://www.youtube.com/channel/UCtb8FZjI022UCQE7xyIrqsQ",
+   "ja": "https://www.youtube.com/channel/UCV4gSCE18Na_1O-ONr7Ihjw",
+   "ko": "https://www.youtube.com/channel/UCoaeDbe3Qiavb-zjxFO7HXQ",
+   "zh-hans": "https://www.youtube.com/channel/UC4nSJGtocJB8ru6vJ0xA0dA",
+   "zh-hant": "https://www.youtube.com/channel/UCbMsOIzJTGsWVwV9rVuvfXw",
+   "yue": "https://www.youtube.com/channel/UCl7_NE16Oj8DD8ZagHrIqZA",
+   "tr": "https://www.youtube.com/channel/UC6TZKTS6a6xvehbfbWWfeYw",
+   "id": "https://www.youtube.com/channel/UCkjWWYfYJkFXhSv_YHx4hNQ",
+   "hi": "https://www.youtube.com/channel/UC74gLqj_OXRslY2Lf2MNs3g",
+   "ar": "https://www.youtube.com/channel/UCpxiWgCDJfy1zAHULgo3fMw",
+   "fa": "https://www.youtube.com/channel/UCfrGCBVw7s0XP1SW5tEZskw",
+   "sq": "https://www.youtube.com/channel/UCoFjVETxXbqMbo1offHwLoA"
   },
   "Bluesky": {
    "de": "https://bsky.app/profile/the-gesamtschau-de.bsky.social",
@@ -518,5 +805,18 @@
    "pt": "https://www.youtube.com/channel/UCfrGCBVw7s0XP1SW5tEZskw",
    "ru": "https://www.youtube.com/channel/UCfrGCBVw7s0XP1SW5tEZskw"
   }
- }
+ },
+ "youtube_only": [
+  "ja",
+  "ko",
+  "zh-hans",
+  "zh-hant",
+  "yue",
+  "tr",
+  "id",
+  "hi",
+  "ar",
+  "fa",
+  "sq"
+ ]
 }
