@@ -10,7 +10,7 @@
   <link rel="apple-touch-icon" href="favicon-180.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;700&family=IBM+Plex+Sans+Devanagari:wght@400;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/site.css" />
   <link rel="stylesheet" href="css/page.css" />
   <style>
@@ -46,39 +46,43 @@
   <div class="container">
     <div class="topbar">
       <a class="site-id" href="index.html">THE-GESAMTSCHAU.DE</a>
-      <div class="lang-bar">
-        <button id="btn-de" onclick="setLang('de')">DE</button>
-        <button id="btn-en" onclick="setLang('en')">EN</button>
-        <button id="btn-es" onclick="setLang('es')">ES</button>
-        <button id="btn-pt" onclick="setLang('pt')">PT</button>
-        <button id="btn-fr" onclick="setLang('fr')">FR</button>
-        <button id="btn-ru" onclick="setLang('ru')">RU</button>
-      </div>
+      <div class="lang-bar"><!-- Ausklappmenü baut js/lang.js --></div>
     </div>
     <header>
-      <h1><span data-de="Konto verbunden" data-en="Account connected" data-es="Cuenta conectada" data-pt="Conta ligada" data-fr="Compte connecté" data-ru="Аккаунт подключён"></span></h1>
+      <h1><span data-de="Konto verbunden" data-en="Account connected" data-es="Cuenta conectada" data-pt="Conta ligada" data-fr="Compte connecté" data-ru="Аккаунт подключён" data-ja="アカウント接続済み" data-ko="계정 연결됨" data-zh-hans="账户已连接" data-zh-hant="帳號已連結" data-yue="帳戶已連結" data-tr="Hesap bağlandı" data-fa="حساب متصل شد" data-hi="खाता जुड़ा हुआ है" data-id="Akun terhubung" data-ar="الحساب مرتبط" data-sq="Llogaria e lidhur"></span></h1>
     </header>
     <div class="block" id="ok" style="display:none">
-      <p class="block-label" data-de="Upload-Gesamtschau · Autorisierungscode" data-en="Upload-Gesamtschau · authorization code" data-es="Upload-Gesamtschau · código de autorización" data-pt="Upload-Gesamtschau · código de autorização" data-fr="Upload-Gesamtschau · code d'autorisation" data-ru="Upload-Gesamtschau · код авторизации"></p>
+      <p class="block-label" data-de="Upload-Gesamtschau · Autorisierungscode" data-en="Upload-Gesamtschau · authorization code" data-es="Upload-Gesamtschau · código de autorización" data-pt="Upload-Gesamtschau · código de autorização" data-fr="Upload-Gesamtschau · code d'autorisation" data-ru="Upload-Gesamtschau · код авторизации" data-ja="Upload-Gesamtschau · 認証コード" data-ko="Upload-Gesamtschau · 인증 코드" data-zh-hans="Upload-Gesamtschau · 授权码" data-zh-hant="Upload-Gesamtschau · 授權碼" data-yue="Upload-Gesamtschau · 授權碼" data-tr="Upload-Gesamtschau · yetkilendirme kodu" data-fa="Upload-Gesamtschau · کد مجوز" data-hi="Upload-Gesamtschau · प्राधिकरण कोड" data-id="Upload-Gesamtschau · kode otorisasi" data-ar="Upload-Gesamtschau · رمز التفويض" data-sq="Upload-Gesamtschau · kodi i autorizimit"></p>
       <p data-de="Die Anmeldung war erfolgreich. Den Code kopieren und in das Veröffentlichungswerkzeug einfügen. Er ist nur wenige Minuten gültig."
          data-en="Sign-in successful. Copy the code and paste it into the publishing tool. It is valid for a few minutes only."
          data-es="Inicio de sesión correcto. Copie el código y péguelo en la herramienta de publicación. Solo es válido unos minutos."
          data-pt="Início de sessão concluído. Copie o código e cole-o na ferramenta de publicação. É válido apenas alguns minutos."
          data-fr="Connexion réussie. Copiez le code et collez-le dans l'outil de publication. Il n'est valable que quelques minutes."
-         data-ru="Вход выполнен. Скопируйте код и вставьте его в инструмент публикации. Он действителен лишь несколько минут."></p>
+         data-ru="Вход выполнен. Скопируйте код и вставьте его в инструмент публикации. Он действителен лишь несколько минут."
+         data-ja="サインインに成功した。コードをコピーして投稿ツールに貼り付けること。有効期間は数分間のみ。"
+         data-ko="로그인에 성공했습니다. 코드를 복사하여 게시 도구에 붙여넣으십시오. 코드는 몇 분간만 유효합니다."
+         data-zh-hans="登录成功。请复制该代码并粘贴至发布工具。代码仅在数分钟内有效。"
+         data-zh-hant="登入成功。請複製此代碼並貼入發布工具。此代碼僅在數分鐘內有效。"
+         data-yue="登入成功。請複製此驗證碼並貼入發布工具，有效期僅數分鐘。"
+         data-tr="Oturum açma başarılı. Kodu kopyalayıp yayın aracına yapıştırın. Yalnızca birkaç dakika geçerlidir."
+         data-fa="ورود موفق بود. کد را کپی کرده و در ابزار انتشار وارد کنید. این کد تنها چند دقیقه معتبر است."
+         data-hi="साइन-इन सफल रहा। कोड को कॉपी करें और प्रकाशन उपकरण में पेस्ट करें। यह केवल कुछ मिनटों के लिए वैध है।"
+         data-id="Masuk berhasil. Salin kode ini dan tempelkan ke dalam alat penerbitan. Kode hanya berlaku beberapa menit."
+         data-ar="تمّ تسجيل الدخول بنجاح. انسخ الرمز والصقه في أداة النشر. صلاحيته بضع دقائق فحسب."
+         data-sq="Hyrja ishte e suksesshme. Kopjoni kodin dhe ngjiteni në mjetin e botimit. Ai është i vlefshëm vetëm për disa minuta."></p>
       <p class="code" id="code"></p>
-      <button onclick="navigator.clipboard.writeText(document.getElementById('code').textContent)" data-de="Kopieren" data-en="Copy" data-es="Copiar" data-pt="Copiar" data-fr="Copier" data-ru="Копировать"></button>
+      <button onclick="navigator.clipboard.writeText(document.getElementById('code').textContent)" data-de="Kopieren" data-en="Copy" data-es="Copiar" data-pt="Copiar" data-fr="Copier" data-ru="Копировать" data-ja="コピー" data-ko="복사" data-zh-hans="复制" data-zh-hant="複製" data-yue="複製" data-tr="Kopyala" data-fa="کپی" data-hi="कॉपी करें" data-id="Salin" data-ar="نسخ" data-sq="Kopjo"></button>
     </div>
     <div class="block" id="fail" style="display:none">
-      <p class="err" data-de="Die Anmeldung wurde abgebrochen oder ist fehlgeschlagen:" data-en="Sign-in was cancelled or failed:" data-es="El inicio de sesión se canceló o falló:" data-pt="O início de sessão foi cancelado ou falhou:" data-fr="La connexion a été annulée ou a échoué :" data-ru="Вход отменён или не удался:"></p>
+      <p class="err" data-de="Die Anmeldung wurde abgebrochen oder ist fehlgeschlagen:" data-en="Sign-in was cancelled or failed:" data-es="El inicio de sesión se canceló o falló:" data-pt="O início de sessão foi cancelado ou falhou:" data-fr="La connexion a été annulée ou a échoué :" data-ru="Вход отменён или не удался:" data-ja="サインインがキャンセルされたか、失敗した：" data-ko="로그인이 취소되었거나 실패했습니다:" data-zh-hans="登录已取消或失败：" data-zh-hant="登入已取消或失敗：" data-yue="登入已取消或失敗：" data-tr="Oturum açma iptal edildi veya başarısız oldu:" data-fa="ورود لغو شد یا با خطا مواجه شد:" data-hi="साइन-इन रद्द कर दिया गया या विफल रहा:" data-id="Masuk dibatalkan atau gagal:" data-ar="جرى إلغاء تسجيل الدخول أو فشل:" data-sq="Hyrja u anulua ose dështoi:"></p>
       <p class="code" id="error"></p>
     </div>
     <footer>
       <a href="index.html">The Gesamtschau</a>
       <span class="sep"> · </span>
-      <a href="terms.html" data-de="Nutzungsbedingungen" data-en="Terms" data-es="Términos" data-pt="Termos" data-fr="Conditions" data-ru="Условия">Nutzungsbedingungen</a>
+      <a href="terms.html" data-de="Nutzungsbedingungen" data-en="Terms" data-es="Términos" data-pt="Termos" data-fr="Conditions" data-ru="Условия" data-ja="利用規約" data-ko="이용 약관" data-zh-hans="使用条款" data-zh-hant="使用條款" data-yue="使用條款" data-tr="Kullanım Koşulları" data-fa="شرایط استفاده" data-hi="नियम एवं शर्तें" data-id="Ketentuan Penggunaan" data-ar="شروط الاستخدام" data-sq="Kushtet e përdorimit">Nutzungsbedingungen</a>
       <span class="sep"> · </span>
-      <a href="privacy.html" data-de="Datenschutz" data-en="Privacy" data-es="Privacidad" data-pt="Privacidade" data-fr="Confidentialité" data-ru="Конфиденциальность">Datenschutz</a>
+      <a href="privacy.html" data-de="Datenschutz" data-en="Privacy" data-es="Privacidad" data-pt="Privacidade" data-fr="Confidentialité" data-ru="Конфиденциальность" data-ja="プライバシー" data-ko="개인정보 보호" data-zh-hans="隐私政策" data-zh-hant="隱私權" data-yue="私隱政策" data-tr="Gizlilik" data-fa="حریم خصوصی" data-hi="गोपनीयता" data-id="Privasi" data-ar="الخصوصية" data-sq="Privatësia">Datenschutz</a>
     </footer>
   </div>
   <script src="js/lang.js"></script>

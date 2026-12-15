@@ -5,6 +5,8 @@ and updates the data-episode-* attributes in index.html."""
 import os
 import re
 import json
+import time
+import urllib.error
 import urllib.request
 
 API_KEY = os.environ['TRANSISTOR_API_KEY']
@@ -16,6 +18,9 @@ SHOWS = {
     'pt': '75730',
     'fr': '75731',
     'ru': '75734',
+    # 10 neue Shows (2026-12-13; podcast-production gs_common NEW_LANGS)
+    'ja': '86826', 'ko': '86836', 'zh-hans': '86829', 'zh-hant': '86827', 'yue': '86830',
+    'tr': '86833', 'fa': '86835', 'hi': '86831', 'id': '86834', 'ar': '86832',
 }
 
 episode_ids = {}
@@ -25,8 +30,16 @@ for lang, show_id in SHOWS.items():
         f'?show_id={show_id}&status=published&order=desc&pagination[per]=1'
     )
     req = urllib.request.Request(url, headers={'x-api-key': API_KEY})
-    with urllib.request.urlopen(req) as resp:
-        data = json.loads(resp.read())
+    for attempt in range(6):          # Transistor: höchstens 10 Anfragen je 10 s → bei 429 warten
+        try:
+            with urllib.request.urlopen(req) as resp:
+                data = json.loads(resp.read())
+            break
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or attempt == 5:
+                raise
+            time.sleep(10)
+    time.sleep(1.1)
     if not data.get('data'):
         print(f'{lang}: no published episodes yet, skipping')
         continue
@@ -47,6 +60,8 @@ with open('index.html', 'r', encoding='utf-8') as f:
     content = f.read()
 
 for lang, ep_id in episode_ids.items():
+    if f'data-episode-{lang}="' not in content:      # neue Sprache: Attribut anlegen
+        content = content.replace('data-episode-ru="', f'data-episode-{lang}="" data-episode-ru="', 1)
     content = re.sub(
         rf'data-episode-{lang}="[^"]*"',
         f'data-episode-{lang}="{ep_id}"',

@@ -10,7 +10,7 @@
   <link rel="apple-touch-icon" href="favicon-180.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;700&family=IBM+Plex+Sans+Devanagari:wght@400;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/site.css" />
   <link rel="stylesheet" href="css/page.css" />
   <style>
@@ -48,14 +48,7 @@
     <!-- Top bar -->
     <div class="topbar">
       <a class="site-id" href="index.html">THE-GESAMTSCHAU.DE</a>
-      <div class="lang-bar">
-        <button id="btn-de" onclick="setLang('de')">DE</button>
-        <button id="btn-en" onclick="setLang('en')">EN</button>
-        <button id="btn-es" onclick="setLang('es')">ES</button>
-        <button id="btn-pt" onclick="setLang('pt')">PT</button>
-        <button id="btn-fr" onclick="setLang('fr')">FR</button>
-        <button id="btn-ru" onclick="setLang('ru')">RU</button>
-      </div>
+      <div class="lang-bar"><!-- Ausklappmenü baut js/lang.js --></div>
     </div>
 
     <!-- Header -->
@@ -66,7 +59,18 @@
               data-es="Aviso legal"
               data-pt="Aviso legal"
               data-fr="Mentions légales"
-              data-ru="Выходные данные"></span>
+              data-ru="Выходные данные"
+              data-ja="インプリント"
+              data-ko="임프린트"
+              data-zh-hans="版权信息"
+              data-zh-hant="版權聲明"
+              data-yue="版權聲明"
+              data-tr="Künye"
+              data-fa="اطلاعات قانونی"
+              data-hi="इम्प्रिंट"
+              data-id="Imprint"
+              data-ar="بيانات النشر"
+              data-sq="Të dhënat ligjore"></span>
       </h1>
     </header>
 
@@ -86,14 +90,36 @@
          data-es="Registro"
          data-pt="Registo"
          data-fr="Enregistrement"
-         data-ru="Регистрация"></p>
+         data-ru="Регистрация"
+         data-ja="登記"
+         data-ko="등록"
+         data-zh-hans="注册信息"
+         data-zh-hant="登記"
+         data-yue="登記"
+         data-tr="Tescil"
+         data-fa="ثبت"
+         data-hi="पंजीकरण"
+         data-id="Pendaftaran"
+         data-ar="التسجيل"
+         data-sq="Regjistrimi"></p>
       <p>
         <span data-de="Registergericht: AG Bonn"
               data-en="Registration Court: AG Bonn"
               data-es="Tribunal de registro: AG Bonn"
               data-pt="Tribunal de registo: AG Bonn"
               data-fr="Tribunal d'enregistrement: AG Bonn"
-              data-ru="Регистрационный суд: AG Bonn"></span>
+              data-ru="Регистрационный суд: AG Bonn"
+              data-ja="登記裁判所：AG Bonn"
+              data-ko="등록 법원: AG Bonn"
+              data-zh-hans="登记法院：AG Bonn"
+              data-zh-hant="登記法院：AG Bonn"
+              data-yue="登記法院：AG Bonn"
+              data-tr="Tescil Mahkemesi: AG Bonn"
+              data-fa="دادگاه ثبت: AG Bonn"
+              data-hi="पंजीकरण न्यायालय: AG Bonn"
+              data-id="Pengadilan Pendaftaran: AG Bonn"
+              data-ar="محكمة التسجيل: AG Bonn"
+              data-sq="Gjykata e regjistrimit: AG Bonn"></span>
       </p>
       <p>
         <span data-de="Registernummer: HRB23234"
@@ -101,7 +127,18 @@
               data-es="Número de registro: HRB23234"
               data-pt="Número de registo: HRB23234"
               data-fr="Numéro d'enregistrement: HRB23234"
-              data-ru="Регистрационный номер: HRB23234"></span>
+              data-ru="Регистрационный номер: HRB23234"
+              data-ja="登記番号：HRB23234"
+              data-ko="등록 번호: HRB23234"
+              data-zh-hans="登记编号：HRB23234"
+              data-zh-hant="登記號碼：HRB23234"
+              data-yue="登記號碼：HRB23234"
+              data-tr="Tescil Numarası: HRB23234"
+              data-fa="شماره ثبت: HRB23234"
+              data-hi="पंजीकरण संख्या: HRB23234"
+              data-id="Nomor Pendaftaran: HRB23234"
+              data-ar="رقم التسجيل: HRB23234"
+              data-sq="Numri i regjistrimit: HRB23234"></span>
       </p>
       <p>
         <span data-de="Umsatzsteuer-Identifikationsnummer: DE318430297"
@@ -109,7 +146,18 @@
               data-es="Número de identificación fiscal: DE318430297"
               data-pt="Número de identificação fiscal: DE318430297"
               data-fr="Numéro d'identification TVA: DE318430297"
-              data-ru="Идентификационный номер плательщика НДС: DE318430297"></span>
+              data-ru="Идентификационный номер плательщика НДС: DE318430297"
+              data-ja="付加価値税識別番号：DE318430297"
+              data-ko="부가가치세 식별 번호: DE318430297"
+              data-zh-hans="增值税识别号：DE318430297"
+              data-zh-hant="增值稅識別號碼：DE318430297"
+              data-yue="增值稅識別號碼：DE318430297"
+              data-tr="KDV Kimlik Numarası: DE318430297"
+              data-fa="شماره شناسه مالیات بر ارزش افزوده: DE318430297"
+              data-hi="वैट पहचान संख्या: DE318430297"
+              data-id="Nomor Identifikasi PPN: DE318430297"
+              data-ar="رقم تعريف ضريبة القيمة المضافة: DE318430297"
+              data-sq="Numri i identifikimit të TVSH-së: DE318430297"></span>
       </p>
     </div>
 
@@ -121,7 +169,18 @@
          data-es="Director ejecutivo &amp; Responsable de los contenidos periodístico-editoriales"
          data-pt="Diretor executivo &amp; Responsável pelos conteúdos jornalístico-editoriais"
          data-fr="Directeur général &amp; Responsable des contenus journalistiques et éditoriaux"
-         data-ru="Генеральный директор &amp; Ответственный за журналистско-редакционный контент"></p>
+         data-ru="Генеральный директор &amp; Ответственный за журналистско-редакционный контент"
+         data-ja="代表取締役・ジャーナリズム／編集コンテンツ責任者"
+         data-ko="대표이사 &amp; 언론·편집 콘텐츠 책임자"
+         data-zh-hans="执行董事及新闻编辑内容负责人"
+         data-zh-hant="執行董事暨新聞編輯內容負責人"
+         data-yue="執行董事及新聞編輯內容負責人"
+         data-tr="Genel Müdür &amp; Gazetecilik-Editoryal İçeriklerden Sorumlu"
+         data-fa="مدیرعامل و مسئول محتوای روزنامه‌نگارانه-تحریریه‌ای"
+         data-hi="कार्यकारी निदेशक एवं पत्रकारिता-संपादकीय सामग्री के लिए उत्तरदायी"
+         data-id="Direktur Eksekutif &amp; Penanggung Jawab Konten Jurnalistik-Editorial"
+         data-ar="المدير التنفيذي والمسؤول عن المحتوى الصحفي والتحريري"
+         data-sq="Drejtor ekzekutiv &amp; Përgjegjës për përmbajtjet gazetaresko-redaktuese"></p>
       <p>Alexander Markowetz</p>
       <a href="mailto:kontakt@markowetz.de">kontakt@markowetz.de</a>
     </div>
@@ -136,9 +195,20 @@
          data-es="Privacidad"
          data-pt="Privacidade"
          data-fr="Confidentialité"
-         data-ru="Конфиденциальность">Datenschutz</a>
+         data-ru="Конфиденциальность"
+         data-ja="プライバシー"
+         data-ko="개인정보 보호"
+         data-zh-hans="隐私政策"
+         data-zh-hant="隱私權"
+         data-yue="私隱政策"
+         data-tr="Gizlilik"
+         data-fa="حریم خصوصی"
+         data-hi="गोपनीयता"
+         data-id="Privasi"
+         data-ar="الخصوصية"
+         data-sq="Privatësia">Datenschutz</a>
       <span class="sep"> · </span>
-      <a href="terms.html" data-de="Nutzungsbedingungen" data-en="Terms" data-es="Términos" data-pt="Termos" data-fr="Conditions" data-ru="Условия">Nutzungsbedingungen</a>
+      <a href="terms.html" data-de="Nutzungsbedingungen" data-en="Terms" data-es="Términos" data-pt="Termos" data-fr="Conditions" data-ru="Условия" data-ja="利用規約" data-ko="이용 약관" data-zh-hans="使用条款" data-zh-hant="使用條款" data-yue="使用條款" data-tr="Kullanım Koşulları" data-fa="شرایط استفاده" data-hi="नियम एवं शर्तें" data-id="Ketentuan Penggunaan" data-ar="شروط الاستخدام" data-sq="Kushtet e përdorimit">Nutzungsbedingungen</a>
     </footer>
 
   </div>

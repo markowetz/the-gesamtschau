@@ -17,7 +17,7 @@
   <link rel="apple-touch-icon" href="favicon-180.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;700&family=IBM+Plex+Sans+Devanagari:wght@400;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/site.css" />
   <style>
 
@@ -88,14 +88,7 @@
 
     <div class="topbar">
       <span class="site-id">THE-GESAMTSCHAU.DE</span>
-      <div class="lang-bar">
-        <button id="btn-de" onclick="setLang('de')">DE</button>
-        <button id="btn-en" onclick="setLang('en')">EN</button>
-        <button id="btn-es" onclick="setLang('es')">ES</button>
-        <button id="btn-pt" onclick="setLang('pt')">PT</button>
-        <button id="btn-fr" onclick="setLang('fr')">FR</button>
-        <button id="btn-ru" onclick="setLang('ru')">RU</button>
-      </div>
+      <div class="lang-bar"><!-- Ausklappmenü baut js/lang.js --></div>
     </div>
 
     <header>
@@ -105,25 +98,47 @@
           data-es="NOTICIAS ANTERIORES"
           data-pt="NOTÍCIAS ANTERIORES"
           data-fr="ACTUALITÉS PRÉCÉDENTES"
-          data-ru="ПРЕДЫДУЩИЕ НОВОСТИ">ÄLTERE NACHRICHTEN</h1>
+          data-ru="ПРЕДЫДУЩИЕ НОВОСТИ"
+          data-ja="古いニュース"
+          data-ko="이전 소식"
+          data-zh-hans="往期动态"
+          data-zh-hant="較早的消息"
+          data-yue="較早消息"
+          data-tr="ESKİ HABERLER"
+          data-fa="اخبار قدیمی‌تر"
+          data-hi="पुरानी खबरें"
+          data-id="BERITA LAMA"
+          data-ar="أخبار أقدم"
+          data-sq="LAJME MË TË VJETRA">ÄLTERE NACHRICHTEN</h1>
       <a class="back-link" href="index.html">
         <span data-de="← Zurück zur Startseite"
               data-en="← Back to home"
               data-es="← Volver al inicio"
               data-pt="← Voltar ao início"
               data-fr="← Retour à l'accueil"
-              data-ru="← На главную"></span>
+              data-ru="← На главную"
+              data-ja="← ホームに戻る"
+              data-ko="← 홈으로 돌아가기"
+              data-zh-hans="← 返回首页"
+              data-zh-hant="← 返回首頁"
+              data-yue="← 返回主頁"
+              data-tr="← Ana sayfaya dön"
+              data-fa="← بازگشت به صفحه اصلی"
+              data-hi="← होम पर वापस"
+              data-id="← Kembali ke beranda"
+              data-ar="← العودة إلى الرئيسية"
+              data-sq="← Kthehu në faqen kryesore"></span>
       </a>
     </header>
 
     <div id="posts-container"></div>
 
     <footer>
-      <a href="impressum.html" data-de="Impressum" data-en="Imprint" data-es="Aviso legal" data-pt="Aviso legal" data-fr="Mentions légales" data-ru="Выходные данные"></a>
+      <a href="impressum.html" data-de="Impressum" data-en="Imprint" data-es="Aviso legal" data-pt="Aviso legal" data-fr="Mentions légales" data-ru="Выходные данные" data-ja="インプリント" data-ko="임프린트" data-zh-hans="版权信息" data-zh-hant="版權聲明" data-yue="版權聲明" data-tr="Künye" data-fa="اطلاعات قانونی" data-hi="इम्प्रिंट" data-id="Imprint" data-ar="بيانات النشر" data-sq="Të dhënat ligjore"></a>
       <span class="sep"> · </span>
-      <a href="privacy.html" data-de="Datenschutz" data-en="Privacy" data-es="Privacidad" data-pt="Privacidade" data-fr="Confidentialité" data-ru="Конфиденциальность"></a>
+      <a href="privacy.html" data-de="Datenschutz" data-en="Privacy" data-es="Privacidad" data-pt="Privacidade" data-fr="Confidentialité" data-ru="Конфиденциальность" data-ja="プライバシー" data-ko="개인정보 보호" data-zh-hans="隐私政策" data-zh-hant="隱私權" data-yue="私隱政策" data-tr="Gizlilik" data-fa="حریم خصوصی" data-hi="गोपनीयता" data-id="Privasi" data-ar="الخصوصية" data-sq="Privatësia"></a>
       <span class="sep"> · </span>
-      <a href="terms.html" data-de="Nutzungsbedingungen" data-en="Terms" data-es="Términos" data-pt="Termos" data-fr="Conditions" data-ru="Условия">Nutzungsbedingungen</a>
+      <a href="terms.html" data-de="Nutzungsbedingungen" data-en="Terms" data-es="Términos" data-pt="Termos" data-fr="Conditions" data-ru="Условия" data-ja="利用規約" data-ko="이용 약관" data-zh-hans="使用条款" data-zh-hant="使用條款" data-yue="使用條款" data-tr="Kullanım Koşulları" data-fa="شرایط استفاده" data-hi="नियम एवं शर्तें" data-id="Ketentuan Penggunaan" data-ar="شروط الاستخدام" data-sq="Kushtet e përdorimit">Nutzungsbedingungen</a>
     </footer>
 
   </div>
