@@ -88,6 +88,8 @@
     /* Videos (seit 2026-12-01, Daten aus videos.json) */
     .video-wrap { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: flex-start; margin-top: 0.5rem; }
     .video-col { width: 100%; max-width: 320px; }
+    .video-text { font-size: 13px; margin: 0.5rem 0; }
+    .video-text a { color: var(--yellow); }
     .video-wrap video, .video-wrap iframe { width: 100%; aspect-ratio: 9 / 16; background: #000; border: 1px solid var(--border); }
     /* Platform links */
     .platform-links {
@@ -283,6 +285,7 @@
         <div class="video-col">
           <video id="video-player" controls preload="metadata" playsinline></video>
           <iframe id="video-frame" style="display:none" title="YouTube" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>
+          <p id="video-text" class="video-text" style="display:none"><a id="video-text-link"></a> · <a id="video-all-link"></a></p>
           <div id="video-channels" class="platform-links"></div>
         </div>
       </div>
@@ -684,6 +687,15 @@
         if (player.getAttribute('src') !== src) player.setAttribute('src', src);
         player.style.display = ''; frame.style.display = 'none'; frame.removeAttribute('src');
       }
+      // Text zum Video + Alle Videos (seit 2026-12-15, Seiten aus tgfc.videopage)
+      const page = (v.page || {})[lang];
+      const vt = document.getElementById('video-text');
+      if (page && VIDEOS.labels) {
+        const L = VIDEOS.labels[lang] || VIDEOS.labels.en;
+        const tl = document.getElementById('video-text-link'), al = document.getElementById('video-all-link');
+        tl.href = page; tl.textContent = L.read; al.href = 'video/' + lang + '.html'; al.textContent = L.all;
+        vt.style.display = '';
+      } else { vt.style.display = 'none'; }
       const box = document.getElementById('video-channels');
       box.innerHTML = '';
       const add = (href, text) => {

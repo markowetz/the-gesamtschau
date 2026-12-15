@@ -21,7 +21,8 @@
     "id": "Apakah monopoli platform adalah harga dari digitalisasi?",
     "hi": "क्या प्लेटफ़ॉर्म का एकाधिकार डिजिटलीकरण की क़ीमत है?",
     "ar": "هل احتكار المنصات هو ثمن الرقمنة؟",
-    "fa": "آیا انحصار پلتفرم‌ها بهای دیجیتالی‌شدن است؟"
+    "fa": "آیا انحصار پلتفرم‌ها بهای دیجیتالی‌شدن است؟",
+    "sq": "A është monopoli i platformës çmimi i dixhitalizimit?"
    },
    "description": {
     "de": "Wenn jede Firma mit jeder handeln will, wächst der Integrationsaufwand mit N². Die Plattform senkt ihn auf N, setzt sich aber als Macht in die Mitte; Interoperabilität, also genormte Geschäftsprozesse, senkt ihn ebenso auf N und lässt jeden direkt mit jedem handeln.",
@@ -39,7 +40,8 @@
     "id": "Jika setiap perusahaan ingin berdagang dengan semua perusahaan lain, upaya integrasinya tumbuh dengan N². Platform menurunkannya ke N tetapi menjadi kekuatan di tengah; interoperabilitas, yaitu proses bisnis yang distandarkan, juga menurunkannya ke N dan membiarkan semua berdagang langsung dengan semua.",
     "hi": "अगर हर कंपनी हर दूसरी कंपनी से कारोबार करना चाहे, तो जोड़ने की मेहनत N² के साथ बढ़ती है। प्लेटफ़ॉर्म इसे N तक घटाता है, पर बीच में एक ताक़त बन जाता है; इंटरऑपरेबिलिटी, यानी मानक बनी कारोबारी प्रक्रियाएँ, भी इसे N तक घटाती है और सबको सबसे सीधे कारोबार करने देती है।",
     "ar": "إذا أرادت كل شركة أن تتاجر مع كل الشركات الأخرى، ينمو جهد الربط مع N². المنصة تخفضه إلى N لكنها تصبح قوة في الوسط؛ أما قابلية التشغيل البيني، أي توحيد العمليات التجارية، فتخفضه أيضًا إلى N وتتيح للجميع التعامل المباشر مع الجميع.",
-    "fa": "اگر هر شرکت بخواهد با همه شرکت‌های دیگر داد و ستد کند، زحمت اتصال با N² رشد می‌کند. پلتفرم آن را به N می‌رساند اما به قدرتی در وسط بدل می‌شود؛ تعامل‌پذیری، یعنی استاندارد کردن فرایندهای کسب‌وکار، هم آن را به N می‌رساند و به همه اجازه می‌دهد مستقیم با همه داد و ستد کنند."
+    "fa": "اگر هر شرکت بخواهد با همه شرکت‌های دیگر داد و ستد کند، زحمت اتصال با N² رشد می‌کند. پلتفرم آن را به N می‌رساند اما به قدرتی در وسط بدل می‌شود؛ تعامل‌پذیری، یعنی استاندارد کردن فرایندهای کسب‌وکار، هم آن را به N می‌رساند و به همه اجازه می‌دهد مستقیم با همه داد و ستد کنند.",
+    "sq": "Nëse çdo firmë dëshiron të tregtojë me çdo firmë tjetër, kostoja e lidhjes rritet me N². Një platformë e ul këtë në N, por bëhet një fuqi në mes; interoperabiliteti, domethënë procese biznesi të standardizuara, e ul gjithashtu në N dhe i lejon të gjithë të tregtojnë drejtpërdrejt me të gjithë."
    },
    "youtube": {
     "de": "Cq1SCguTw3M",
@@ -57,7 +59,8 @@
     "id": "p49g3MCgPGw",
     "hi": "G7WPD7odU_c",
     "ar": "4Y1_Qm6eCKA",
-    "fa": "OcjLj9i1ZTM"
+    "fa": "OcjLj9i1ZTM",
+    "sq": "Bm55NxZY8JM"
    },
    "mp4": {
     "de": "https://archive.org/download/the-gesamtschau-v20-interoperability/de-V20-interoperabilitaet-mesh-rw.mp4",
@@ -83,6 +86,7 @@
      "en": "https://t.me/the_gesamtschau_en/8",
      "fr": "https://t.me/the_gesamtschau_fr/9",
      "es": "https://t.me/the_gesamtschau_es/9",
+     "pt": "https://t.me/the_gesamtschau_pt/9",
      "ru": "https://t.me/the_gesamtschau_ru/9"
     },
     "Mastodon": {
@@ -122,6 +126,25 @@
     "LinkedIn (en)": {
      "en": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537857067693309952/"
     }
+   },
+   "page": {
+    "de": "video/V20-interoperabilitaet/de.html",
+    "en": "video/V20-interoperability/en.html",
+    "fr": "video/V20-interoperabilite/fr.html",
+    "es": "video/V20-interoperabilidad/es.html",
+    "pt": "video/V20-interoperabilidade/pt.html",
+    "ru": "video/V20-interoperabelnost/ru.html",
+    "zh-hans": "video/V20-interoperability/zh-hans.html",
+    "ko": "video/V20-interoperability/ko.html",
+    "ja": "video/V20-interoperability/ja.html",
+    "zh-hant": "video/V20-interoperability/zh-hant.html",
+    "yue": "video/V20-interoperability/yue.html",
+    "tr": "video/V20-interoperability/tr.html",
+    "fa": "video/V20-interoperability/fa.html",
+    "hi": "video/V20-interoperability/hi.html",
+    "id": "video/V20-interoperability/id.html",
+    "ar": "video/V20-interoperability/ar.html",
+    "sq": "video/V20-interoperability/sq.html"
    }
   },
   {
@@ -145,7 +168,8 @@
     "id": "Apakah kelemahan sebuah hierarki berasal dari orang-orangnya atau dari bentuknya?",
     "hi": "किसी पदानुक्रम की कमज़ोरियाँ उसके लोगों की वजह से हैं, या उसके ढाँचे की वजह से?",
     "ar": "هل تعود نقاط ضعف التسلسل الهرمي إلى أفراده أم إلى شكله؟",
-    "fa": "ضعف‌های یک سلسله‌مراتب از آدم‌هایش است یا از شکلش؟"
+    "fa": "ضعف‌های یک سلسله‌مراتب از آدم‌هایش است یا از شکلش؟",
+    "sq": "Dobësitë e një hierarkie vijnë nga njerëzit e saj apo nga forma e saj?"
    },
    "description": {
     "de": "An ihrer Form: In Behörde und Konzern erzeugt die Hierarchie selbst das Gehaltsgefälle, siebt bei jeder Beförderung und schafft ein Feindbild nach außen. Die Digitalisierung erodiert Hierarchien und setzt Netze an ihre Stelle.",
@@ -163,7 +187,8 @@
     "id": "Dari bentuknya: di instansi maupun korporasi, hierarki itu sendiri yang menciptakan kesenjangan pendapatan, menyaring pada setiap promosi, dan membangun citra musuh di luar. Digitalisasi mengikis hierarki dan menggantinya dengan jaringan.",
     "hi": "ढाँचे की वजह से: सरकारी विभागों और कॉरपोरेशनों में एक जैसा, पदानुक्रम ख़ुद आमदनी की खाई बनाता है, हर पदोन्नति पर छानता है और बाहर दुश्मन की छवि गढ़ता है। डिजिटलीकरण पदानुक्रमों का क्षरण करता है और उनकी जगह नेटवर्क लाता है।",
     "ar": "إلى شكله: في الهيئات الحكومية كما في الشركات، يصنع التسلسل الهرمي نفسه فجوة الدخل، ويصفي عند كل ترقية، ويبني صورة عدو في الخارج. والرقمنة تحدث تآكلًا في التسلسلات الهرمية وتضع الشبكات مكانها.",
-    "fa": "از شکلش: چه در اداره‌ها و چه در شرکت‌ها، خود سلسله‌مراتب شکاف درآمد را می‌سازد، در هر ترفیع غربال می‌کند و بیرون از خود تصویر دشمن می‌سازد. دیجیتالی‌شدن سلسله‌مراتب‌ها را فرسوده می‌کند و شبکه‌ها را به جایشان می‌نشاند."
+    "fa": "از شکلش: چه در اداره‌ها و چه در شرکت‌ها، خود سلسله‌مراتب شکاف درآمد را می‌سازد، در هر ترفیع غربال می‌کند و بیرون از خود تصویر دشمن می‌سازد. دیجیتالی‌شدن سلسله‌مراتب‌ها را فرسوده می‌کند و شبکه‌ها را به جایشان می‌نشاند.",
+    "sq": "Nga forma: Në institucione shtetërore ashtu si në korporata, vetë hierarkia krijon hendekun e të ardhurave, sitan në çdo promovim dhe ndërton një imazh armiku jashtë. Dixhitalizimi erodон hierarkitë dhe vendos rrjete në vendin e tyre."
    },
    "youtube": {
     "de": "4vnY5b1BZbE",
@@ -181,7 +206,8 @@
     "id": "YyU042U9uAw",
     "hi": "eq2se5_-3Hc",
     "ar": "vjgXaczIF2A",
-    "fa": "OKBarTQh_CI"
+    "fa": "OKBarTQh_CI",
+    "sq": "schkgKPizFU"
    },
    "mp4": {
     "de": "https://archive.org/download/the-gesamtschau-v15-hierarchy/de-V15-hierarchie-mesh-rw.mp4",
@@ -249,6 +275,25 @@
     "LinkedIn (en)": {
      "en": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537121002397507584/"
     }
+   },
+   "page": {
+    "de": "video/V15-hierarchie/de.html",
+    "en": "video/V15-hierarchy/en.html",
+    "fr": "video/V15-hierarchie/fr.html",
+    "es": "video/V15-jerarquia/es.html",
+    "pt": "video/V15-hierarquia/pt.html",
+    "ru": "video/V15-ierarkhiya/ru.html",
+    "zh-hans": "video/V15-hierarchy/zh-hans.html",
+    "ko": "video/V15-hierarchy/ko.html",
+    "ja": "video/V15-hierarchy/ja.html",
+    "zh-hant": "video/V15-hierarchy/zh-hant.html",
+    "yue": "video/V15-hierarchy/yue.html",
+    "hi": "video/V15-hierarchy/hi.html",
+    "tr": "video/V15-hierarchy/tr.html",
+    "id": "video/V15-hierarchy/id.html",
+    "fa": "video/V15-hierarchy/fa.html",
+    "ar": "video/V15-hierarchy/ar.html",
+    "sq": "video/V15-hierarchy/sq.html"
    }
   },
   {
@@ -272,7 +317,8 @@
     "id": "Apa yang tersisa dari sebuah lembaga yang tugasnya telah menjadi murah?",
     "hi": "उस संस्था का क्या बचता है, जिसका काम सस्ता हो गया है?",
     "ar": "ماذا يبقى من مؤسسة أصبحت مهمتها رخيصة؟",
-    "fa": "از نهادی که کارش ارزان شده، چه باقی می‌ماند؟"
+    "fa": "از نهادی که کارش ارزان شده، چه باقی می‌ماند؟",
+    "sq": "Çfarë mbetet nga një institucion kur detyra e tij është bërë e lirë?"
    },
    "description": {
     "de": "Ihre Form bleibt, die Aufgabe wandert zu dem, der sie fast umsonst erledigt. Dieses leise Verschwinden heißt Erosion – und die Digitalisierung macht gerade unzählige Aufgaben billig.",
@@ -290,7 +336,8 @@
     "id": "Bentuknya tetap ada, sementara tugasnya berpindah kepada siapa pun yang mengerjakannya hampir gratis. Lenyapnya yang diam-diam ini disebut erosi, dan digitalisasi saat ini sedang membuat tak terhitung banyaknya tugas menjadi murah.",
     "hi": "उसका ढाँचा बचा रहता है, जबकि काम उसके पास चला जाता है, जो उसे लगभग मुफ़्त में करता है। इस चुपचाप ग़ायब होने को क्षरण कहते हैं – और डिजिटलीकरण अभी अनगिनत कामों को सस्ता बना रहा है।",
     "ar": "يبقى شكلها، أما المهمة فتنتقل إلى من يؤديها شبه مجانًا. هذا الاختفاء الصامت يسمى التآكل، والرقمنة تجعل الآن عددًا لا يحصى من المهام رخيصًا.",
-    "fa": "شکلش باقی می‌ماند، اما کار به سراغ کسی می‌رود که آن را تقریباً رایگان انجام می‌دهد. این ناپدیدشدن بی‌صدا فرسایش نام دارد، و دیجیتالی‌شدن همین حالا کارهای بی‌شماری را ارزان می‌کند."
+    "fa": "شکلش باقی می‌ماند، اما کار به سراغ کسی می‌رود که آن را تقریباً رایگان انجام می‌دهد. این ناپدیدشدن بی‌صدا فرسایش نام دارد، و دیجیتالی‌شدن همین حالا کارهای بی‌شماری را ارزان می‌کند.",
+    "sq": "Mbetet forma e tij, ndërsa detyra kalon tek ai që e kryen pothuajse falas. Kjo zhdukje e heshtur quhet erozion dhe dixhitalizimi po i bën tani të lira detyra të panumërta."
    },
    "youtube": {
     "de": "b7dqqWOfQbE",
@@ -308,7 +355,8 @@
     "id": "hk3-_GVjlqQ",
     "hi": "d_imWAT82dg",
     "ar": "2HI_6gywim8",
-    "fa": "IZ7WyUpd0sU"
+    "fa": "IZ7WyUpd0sU",
+    "sq": "0RHaV135T_k"
    },
    "mp4": {
     "de": "https://archive.org/download/the-gesamtschau-v14-erosion/de-V14-erosion-mesh-rw.mp4",
@@ -376,6 +424,25 @@
     "LinkedIn (en)": {
      "en": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537119766700785664/"
     }
+   },
+   "page": {
+    "de": "video/V14-erosion/de.html",
+    "en": "video/V14-erosion/en.html",
+    "fr": "video/V14-erosion/fr.html",
+    "es": "video/V14-erosion/es.html",
+    "pt": "video/V14-erosao/pt.html",
+    "ru": "video/V14-eroziya/ru.html",
+    "zh-hans": "video/V14-erosion/zh-hans.html",
+    "ko": "video/V14-erosion/ko.html",
+    "ja": "video/V14-erosion/ja.html",
+    "zh-hant": "video/V14-erosion/zh-hant.html",
+    "yue": "video/V14-erosion/yue.html",
+    "hi": "video/V14-erosion/hi.html",
+    "tr": "video/V14-erosion/tr.html",
+    "id": "video/V14-erosion/id.html",
+    "fa": "video/V14-erosion/fa.html",
+    "ar": "video/V14-erosion/ar.html",
+    "sq": "video/V14-erosion/sq.html"
    }
   },
   {
@@ -399,7 +466,8 @@
     "id": "Apa kesamaan antara uang dan program komputer?",
     "hi": "पैसे और कंप्यूटर प्रोग्राम में क्या समानता है?",
     "ar": "ما الذي يجمع بين المال وبرنامج الحاسوب؟",
-    "fa": "پول و یک برنامه رایانه‌ای چه وجه مشترکی دارند؟"
+    "fa": "پول و یک برنامه رایانه‌ای چه وجه مشترکی دارند؟",
+    "sq": "Çfarë kanë të përbashkët paraja dhe një program kompjuterik?"
    },
    "description": {
     "de": "Beide sind Algorithmen: Wie die Schlange beim Bäcker koordiniert Geld viele Menschen mit einem festen Verfahren – ein Preis pro Ware statt einer halben Million Tauschkurse, um den Preis, dass alle Information über ein Produkt hinter einer Zahl verschwindet. Bisher läuft dieses Programm auf Köpfen; die Digitalisierung liefert neue Hardware für wirksamere Algorithmen.",
@@ -417,7 +485,8 @@
     "id": "Keduanya adalah algoritma: seperti antrean di toko roti, uang mengoordinasi banyak orang dengan prosedur tetap; satu harga per barang alih-alih setengah juta nilai tukar, dengan harga bahwa semua informasi tentang sebuah produk lenyap di balik satu angka. Sejauh ini program ini berjalan di atas kepala; digitalisasi menghadirkan perangkat keras baru untuk algoritma yang lebih efektif.",
     "hi": "दोनों एल्गोरिदम हैं: बेकरी की क़तार की तरह पैसा एक तय तरीक़े से बहुत से लोगों का समन्वय करता है – पाँच लाख विनिमय दरों की जगह हर चीज़ की एक क़ीमत, इस क़ीमत पर कि किसी उत्पाद की सारी जानकारी एक अकेली संख्या के पीछे ग़ायब हो जाती है। अब तक यह प्रोग्राम दिमाग़ों पर चलता है; डिजिटलीकरण कहीं बेहतर एल्गोरिदम के लिए नया हार्डवेयर दे रहा है।",
     "ar": "كلاهما خوارزمية: مثل الطابور أمام المخبز، ينسق المال بين كثير من الناس بإجراء ثابت، سعر واحد لكل سلعة بدل نصف مليون سعر صرف، والثمن أن كل المعلومات عن المنتج تختفي خلف رقم واحد. حتى الآن يعمل هذا البرنامج على الرؤوس، والرقمنة توفر عتادًا جديدًا لخوارزميات أكثر فعالية.",
-    "fa": "هر دو الگوریتم‌اند: پول هم مثل صف نانوایی، بسیاری از آدم‌ها را با روشی ثابت هماهنگ می‌کند؛ یک قیمت برای هر کالا به جای نیم میلیون نرخ مبادله، به این بها که همه اطلاعات یک محصول پشت یک عدد ناپدید می‌شود. این برنامه تاکنون روی ذهن‌ها اجرا شده است؛ دیجیتالی‌شدن سخت‌افزار تازه‌ای برای الگوریتم‌های مؤثرتر می‌آورد."
+    "fa": "هر دو الگوریتم‌اند: پول هم مثل صف نانوایی، بسیاری از آدم‌ها را با روشی ثابت هماهنگ می‌کند؛ یک قیمت برای هر کالا به جای نیم میلیون نرخ مبادله، به این بها که همه اطلاعات یک محصول پشت یک عدد ناپدید می‌شود. این برنامه تاکنون روی ذهن‌ها اجرا شده است؛ دیجیتالی‌شدن سخت‌افزار تازه‌ای برای الگوریتم‌های مؤثرتر می‌آورد.",
+    "sq": "Të dyja janë algoritëm: si radha te furra e bukës, edhe paraja koordinon shumë njerëz me një procedurë të caktuar; në vend të gjysmë milioni kursesh shkëmbimi, një çmim i vetëm për çdo mall – por të gjitha informacionet për një produkt zhduken pas një numri të vetëm. Ky program deri tani ka ekzekutuar në koka; dixhitalizimi ofron harduer të ri për algoritëm shumë më efektivë."
    },
    "youtube": {
     "de": "G5ZCVOXKAbY",
@@ -435,7 +504,8 @@
     "id": "BiiSjRIoUJ0",
     "hi": "jkdX-yjEzoc",
     "ar": "xuZon4nRQQ4",
-    "fa": "93Si6ozUk7U"
+    "fa": "93Si6ozUk7U",
+    "sq": "k52yALAqdfo"
    },
    "mp4": {
     "de": "https://archive.org/download/the-gesamtschau-v13-money-algorithm/de-V13-geld-algorithmus-mesh-rw.mp4",
@@ -503,6 +573,25 @@
     "LinkedIn (en)": {
      "en": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537111881677701120/"
     }
+   },
+   "page": {
+    "de": "video/V13-geld-algorithmus/de.html",
+    "en": "video/V13-money-algorithm/en.html",
+    "fr": "video/V13-argent-algorithme/fr.html",
+    "es": "video/V13-dinero-algoritmo/es.html",
+    "pt": "video/V13-dinheiro-algoritmo/pt.html",
+    "ru": "video/V13-dengi-algoritm/ru.html",
+    "zh-hans": "video/V13-money-algorithm/zh-hans.html",
+    "ko": "video/V13-money-algorithm/ko.html",
+    "ja": "video/V13-money-algorithm/ja.html",
+    "zh-hant": "video/V13-money-algorithm/zh-hant.html",
+    "yue": "video/V13-money-algorithm/yue.html",
+    "hi": "video/V13-money-algorithm/hi.html",
+    "tr": "video/V13-money-algorithm/tr.html",
+    "id": "video/V13-money-algorithm/id.html",
+    "fa": "video/V13-money-algorithm/fa.html",
+    "ar": "video/V13-money-algorithm/ar.html",
+    "sq": "video/V13-money-algorithm/sq.html"
    }
   },
   {
@@ -526,7 +615,8 @@
     "id": "Sampai sebesar apa sebuah kelompok masih bisa mengorganisasi dirinya sendiri?",
     "hi": "कोई समूह कितना बड़ा होकर भी ख़ुद को संगठित कर सकता है?",
     "ar": "إلى أي حجم يمكن لمجموعة أن تنظم نفسها بنفسها؟",
-    "fa": "یک گروه تا چه اندازه‌ای هنوز می‌تواند خودش را سازمان دهد؟"
+    "fa": "یک گروه تا چه اندازه‌ای هنوز می‌تواند خودش را سازمان دهد؟",
+    "sq": "Deri në çfarë madhësie mund të organizohet vetë një grup?"
    },
    "description": {
     "de": "Ohne Regeln organisieren sich erstaunlich wenige Menschen: etwa siebzehn. Jenseits dieser Grenze – Dunbars Schallmauer – braucht es Regeln statt Blicke, und die Geschichte der Menschheit wird zu einem Kampf gegen diese Mauer.",
@@ -544,7 +634,8 @@
     "id": "Jumlah orang yang bisa mengorganisasi dirinya tanpa aturan ternyata sangat sedikit: sekitar tujuh belas. Di balik batas itu, tembok Dunbar, yang dibutuhkan adalah aturan, bukan mata, dan sejarah manusia menjadi perjuangan melawan tembok ini.",
     "hi": "नियमों के बिना हैरानी की बात है कि बहुत कम लोग ख़ुद को संगठित कर पाते हैं: लगभग सत्रह। इस सीमा, डनबर की दीवार, के पार आँखों की जगह नियम चाहिए, और मानव इतिहास इसी दीवार से एक संघर्ष बन जाता है।",
     "ar": "عدد من يستطيعون تنظيم أنفسهم بلا قواعد صغير على نحو مدهش: نحو سبعة عشر شخصًا. وبعد هذا الحد، أي جدار دنبار، لا بد من قواعد بدل العيون، ويصبح تاريخ البشرية صراعًا مع هذا الجدار.",
-    "fa": "شمار آدم‌هایی که می‌توانند بدون قاعده خودشان را سازمان دهند، به‌طرز شگفت‌آوری کم است: حدود هفده نفر. فراتر از این مرز، یعنی دیوار دانبار، به جای چشم‌ها قاعده لازم است و تاریخ بشر به نبردی با این دیوار بدل می‌شود."
+    "fa": "شمار آدم‌هایی که می‌توانند بدون قاعده خودشان را سازمان دهند، به‌طرز شگفت‌آوری کم است: حدود هفده نفر. فراتر از این مرز، یعنی دیوار دانبار، به جای چشم‌ها قاعده لازم است و تاریخ بشر به نبردی با این دیوار بدل می‌شود.",
+    "sq": "Numri i njerëzve që mund të organizohen vetë pa rregulla është befasishëm i vogël: rreth shtatëmbëdhjetë. Përtej kësaj kufije — murit të Dunbarit — duhen rregulla në vend të syve, dhe historia e njerëzimit shndërrohet në një luftë kundër këtij muri."
    },
    "youtube": {
     "de": "ZTN3QzjwpYA",
@@ -562,7 +653,8 @@
     "id": "Yr3FF8-g9EI",
     "hi": "vOeCOeL4M5Q",
     "ar": "jnqh7sSqeOE",
-    "fa": "pVdh2FI6wjo"
+    "fa": "pVdh2FI6wjo",
+    "sq": "qq-yACOF3MQ"
    },
    "mp4": {
     "de": "https://archive.org/download/the-gesamtschau-v12-dunbar-wall/de-V12-schallmauer-mesh-rw.mp4",
@@ -630,6 +722,25 @@
     "LinkedIn (en)": {
      "en": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537119203162587136/"
     }
+   },
+   "page": {
+    "de": "video/V12-schallmauer/de.html",
+    "en": "video/V12-dunbar-wall/en.html",
+    "fr": "video/V12-mur-de-dunbar/fr.html",
+    "es": "video/V12-muro-de-dunbar/es.html",
+    "pt": "video/V12-muro-de-dunbar/pt.html",
+    "ru": "video/V12-stena-danbara/ru.html",
+    "zh-hans": "video/V12-dunbar-wall/zh-hans.html",
+    "ko": "video/V12-dunbar-wall/ko.html",
+    "ja": "video/V12-dunbar-wall/ja.html",
+    "zh-hant": "video/V12-dunbar-wall/zh-hant.html",
+    "yue": "video/V12-dunbar-wall/yue.html",
+    "hi": "video/V12-dunbar-wall/hi.html",
+    "tr": "video/V12-dunbar-wall/tr.html",
+    "id": "video/V12-dunbar-wall/id.html",
+    "fa": "video/V12-dunbar-wall/fa.html",
+    "ar": "video/V12-dunbar-wall/ar.html",
+    "sq": "video/V12-dunbar-wall/sq.html"
    }
   }
  ],
@@ -829,5 +940,75 @@
   "ar",
   "fa",
   "sq"
- ]
+ ],
+ "labels": {
+  "de": {
+   "read": "Text zum Video",
+   "all": "Alle Videos"
+  },
+  "en": {
+   "read": "Read the transcript",
+   "all": "All videos"
+  },
+  "fr": {
+   "read": "Lire la transcription",
+   "all": "Toutes les vidéos"
+  },
+  "es": {
+   "read": "Leer la transcripción",
+   "all": "Todos los vídeos"
+  },
+  "pt": {
+   "read": "Ler a transcrição",
+   "all": "Todos os vídeos"
+  },
+  "ru": {
+   "read": "Текст видео",
+   "all": "Все видео"
+  },
+  "zh-hans": {
+   "read": "阅读文字稿",
+   "all": "全部视频"
+  },
+  "zh-hant": {
+   "read": "閱讀逐字稿",
+   "all": "全部影片"
+  },
+  "yue": {
+   "read": "睇文字稿",
+   "all": "全部影片"
+  },
+  "ja": {
+   "read": "文字起こしを読む",
+   "all": "すべての動画"
+  },
+  "ko": {
+   "read": "대본 읽기",
+   "all": "모든 동영상"
+  },
+  "tr": {
+   "read": "Metni oku",
+   "all": "Tüm videolar"
+  },
+  "fa": {
+   "read": "خواندن متن",
+   "all": "همهٔ ویدیوها"
+  },
+  "hi": {
+   "read": "प्रतिलेख पढ़ें",
+   "all": "सभी वीडियो"
+  },
+  "id": {
+   "read": "Baca transkrip",
+   "all": "Semua video"
+  },
+  "ar": {
+   "read": "اقرأ النص",
+   "all": "كل الفيديوهات"
+  },
+  "sq": {
+   "read": "Lexo transkriptin",
+   "all": "Të gjitha videot"
+  }
+ }
 }
