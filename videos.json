@@ -1,6 +1,143 @@
 {
  "videos": [
   {
+   "id": "V21",
+   "thumb": "videos/V21.jpg",
+   "duration": 130.1,
+   "published": "2026-12-20T09:08:24",
+   "title": {
+    "de": "Wie klein darf die Gruppe sein, die einen digitalen Wirtschaftsraum gründet?",
+    "en": "How small can the group be that founds a digital economic space?",
+    "fr": "Quelle taille minimale pour le groupe qui fonde un espace économique numérique ?",
+    "es": "¿Cuán pequeño puede ser el grupo que funda un espacio económico digital?",
+    "pt": "Quão pequeno pode ser o grupo que funda um espaço econômico digital?",
+    "ru": "Насколько маленькой может быть группа, которая основывает цифровое экономическое пространство?",
+    "ja": "デジタル経済圏を立ち上げるグループは、どこまで小さくてよいのでしょうか？",
+    "ko": "디지털 경제 공간을 세우는 그룹은 얼마나 작아도 될까요?",
+    "zh-hans": "创建一个数字经济空间的群体，最小可以小到什么程度？",
+    "zh-hant": "建立一個數位經濟空間的群體，最小可以小到什麼程度？",
+    "yue": "要建立一個數碼經濟空間，創始嘅群體可以細到幾細？",
+    "tr": "Dijital bir ekonomik alanı kuran grup ne kadar küçük olabilir?",
+    "id": "Seberapa kecil kelompok yang bisa mendirikan sebuah ruang ekonomi digital?",
+    "hi": "किसी डिजिटल आर्थिक क्षेत्र की नींव रखने वाला समूह कितना छोटा हो सकता है?",
+    "ar": "ما أصغر حجم ممكن للمجموعة التي تؤسس فضاءً اقتصاديًا رقميًا؟",
+    "fa": "گروهی که یک فضای اقتصادی دیجیتال را بنیان می‌گذارد، چقدر می‌تواند کوچک باشد؟",
+    "sq": "Sa i vogël mund të jetë grupi që themelon një hapësirë ekonomike dixhitale?"
+   },
+   "description": {
+    "de": "Ein Standard braucht eine Gemeinschaft, die die Widersprüche des späteren Marktes schon in sich trägt: drei Stufen der Wertschöpfungskette, je drei konkurrierende Anbieter, aus mindestens drei Ländern. Diese Minimal Viable Community (Begriff von Alex Markowetz) braucht faire Regeln, weil keiner herrschen kann, und wird so zum Kristallisationspunkt eines digitalen Wirtschaftsraums.",
+    "en": "A standard needs a community that already carries the contradictions of the future market: three stages of the value chain, three competing suppliers each, from at least three countries. This Minimal Viable Community (a term coined by Alex Markowetz) needs fair rules because no one can rule, and so becomes the crystallization point of a digital economic space.",
+    "fr": "Une norme a besoin d'une communauté qui porte déjà les contradictions du futur marché : trois étages de la chaîne de valeur, trois fournisseurs concurrents à chacun, venant d'au moins trois pays. Cette Minimal Viable Community (terme d'Alex Markowetz) a besoin de règles équitables, car personne ne peut dominer, et devient ainsi le point de cristallisation d'un espace économique numérique.",
+    "es": "Un estándar necesita una comunidad que ya contenga las contradicciones del futuro mercado: tres eslabones de la cadena de valor, tres proveedores que compiten en cada uno, de al menos tres países. Esta Minimal Viable Community (término de Alex Markowetz) necesita reglas justas porque nadie puede mandar, y así se convierte en el punto de cristalización de un espacio económico digital.",
+    "pt": "Um padrão precisa de uma comunidade que já carregue as contradições do futuro mercado: três elos da cadeia de valor, três fornecedores concorrentes em cada um, de pelo menos três países. Essa Minimal Viable Community (termo de Alex Markowetz) precisa de regras justas porque ninguém pode mandar, e assim vira o ponto de cristalização de um espaço econômico digital.",
+    "ru": "Стандарту нужно сообщество, которое уже несёт в себе противоречия будущего рынка: три звена цепочки создания стоимости, по три конкурирующих поставщика на каждом, как минимум из трёх стран. Этой Minimal Viable Community (термин Алекса Марковеца) нужны честные правила, потому что никто не может господствовать, и так она становится точкой кристаллизации цифрового экономического пространства.",
+    "ja": "標準には、のちの市場の矛盾をすでに内に抱えた共同体が必要です。バリューチェーンの三つの段階、それぞれに競合する三社、少なくとも三か国から。このMinimal Viable Community（Alex Markowetzの用語）は、誰も支配できないからこそ公正なルールを必要とし、デジタル経済圏の結晶の核になります。",
+    "ko": "표준에는 훗날 시장의 모순을 이미 품고 있는 공동체가 필요합니다. 가치 사슬의 세 단계, 단계마다 경쟁하는 공급자 셋, 최소 세 나라. 이 Minimal Viable Community(Alex Markowetz의 용어)는 아무도 지배할 수 없기에 공정한 규칙이 필요하고, 그렇게 디지털 경제 공간의 결정핵이 됩니다.",
+    "zh-hans": "一个标准需要一个共同体，它本身就已经包含了未来市场的种种矛盾：价值链的三个环节，每个环节三家相互竞争的供应商，至少来自三个国家。这个Minimal Viable Community（Alex Markowetz提出的概念）因为谁都无法支配别人而需要公平的规则，于是成为一个数字经济空间的结晶核。",
+    "zh-hant": "一個標準需要一個共同體，它本身就已經包含了未來市場的種種矛盾：價值鏈的三個環節，每個環節三家相互競爭的供應商，至少來自三個國家。這個Minimal Viable Community（Alex Markowetz提出的概念）因為誰都無法支配別人而需要公平的規則，於是成為一個數位經濟空間的結晶核。",
+    "yue": "一個標準需要一個共同體，佢本身已經包含咗將來市場嘅種種矛盾：價值鏈三個環節，每個環節三間互相競爭嘅供應商，至少嚟自三個國家。呢個Minimal Viable Community（Alex Markowetz提出嘅概念）因為冇人可以支配其他人，所以需要公平嘅規則，於是成為一個數碼經濟空間嘅結晶核。",
+    "tr": "Bir standart, gelecekteki piyasanın çelişkilerini daha baştan kendinde taşıyan bir topluluğa ihtiyaç duyar: değer zincirinin üç basamağı, her birinde rekabet eden üç tedarikçi, en az üç ülkeden. Bu Minimal Viable Community (Alex Markowetz'in kavramı), kimse hükmedemediği için adil kurallara ihtiyaç duyar ve böylece dijital bir ekonomik alanın kristalleşme noktası olur.",
+    "id": "Sebuah standar membutuhkan komunitas yang sejak awal sudah memuat kontradiksi pasar masa depan: tiga tahap rantai nilai, tiga pemasok yang saling bersaing di setiap tahap, dari setidaknya tiga negara. Minimal Viable Community ini (istilah dari Alex Markowetz) membutuhkan aturan yang adil karena tak seorang pun bisa berkuasa, dan dengan begitu menjadi titik kristalisasi sebuah ruang ekonomi digital.",
+    "hi": "एक मानक को ऐसा समुदाय चाहिए जो भविष्य के बाज़ार के विरोधाभासों को शुरू से अपने भीतर रखे: मूल्य शृंखला के तीन चरण, हर चरण पर तीन होड़ करते आपूर्तिकर्ता, कम से कम तीन देशों से। इस Minimal Viable Community (Alex Markowetz का शब्द) को निष्पक्ष नियम चाहिए, क्योंकि कोई हावी नहीं हो सकता, और इसी तरह यह एक डिजिटल आर्थिक क्षेत्र का क्रिस्टलीकरण बिंदु बन जाती है।",
+    "ar": "يحتاج المعيار إلى مجتمع يحمل منذ البداية تناقضات السوق المقبلة: ثلاث حلقات من سلسلة القيمة، وفي كل حلقة ثلاثة موردين متنافسين، من ثلاثة بلدان على الأقل. وتحتاج هذه الـ Minimal Viable Community (مصطلح صاغه Alex Markowetz) إلى قواعد عادلة لأن أحدًا لا يستطيع الهيمنة، فتصبح بذلك نقطة التبلور لفضاء اقتصادي رقمي.",
+    "fa": "یک استاندارد به جامعه‌ای نیاز دارد که تناقض‌های بازار آینده را از همان آغاز در خود داشته باشد: سه حلقه از زنجیره ارزش، در هر حلقه سه تأمین‌کننده رقیب، از دست‌کم سه کشور. این Minimal Viable Community (اصطلاحی از Alex Markowetz) چون هیچ‌کس نمی‌تواند فرمان براند به قواعد منصفانه نیاز دارد، و همین‌گونه به نقطه تبلور یک فضای اقتصادی دیجیتال بدل می‌شود.",
+    "sq": "Një standard ka nevojë për një komunitet që mbart brenda vetes kundërthëniet e tregut të ardhshëm: tre nivele të zinxhirit të vlerës, tre furnizues konkurrentë në secilën, nga të paktën tre vende. Kjo Minimal Viable Community (koncepti i Alex Markowetz) ka nevojë për rregulla të drejta sepse askush nuk mund të sundojë, dhe kështu bëhet pika e kristalizimit e një hapësire ekonomike dixhitale."
+   },
+   "youtube": {
+    "de": "6Puw0UvQPG4",
+    "en": "F-PVAp-Rlp8",
+    "fr": "7Jm_HTZrIq8",
+    "es": "zGmHCaeIpcM",
+    "pt": "YAX3kyhY-lU",
+    "ru": "Yj9TkaL-GIg",
+    "ja": "oTr0BGhFMjY",
+    "ko": "8qgsvTgk8_I",
+    "zh-hans": "RULR-ukp2ZQ",
+    "zh-hant": "uwXazB_L0uQ",
+    "yue": "EZ199te-fxE",
+    "tr": "FxhtscoK59Q",
+    "id": "CHKA4x7ZLB4",
+    "hi": "bUDUtU5FFLA",
+    "ar": "IqV9C1rBXRs",
+    "fa": "iDDLDEmtnSM",
+    "sq": "376dPqOLeuY"
+   },
+   "mp4": {
+    "de": "https://archive.org/download/the-gesamtschau-v21-minimal-viable-community/de-V21-minimal-viable-community-mesh-rw.mp4",
+    "en": "https://archive.org/download/the-gesamtschau-v21-minimal-viable-community/en-V21-minimal-viable-community-mesh-rw.mp4",
+    "fr": "https://archive.org/download/the-gesamtschau-v21-minimal-viable-community/fr-V21-minimal-viable-community-mesh-rw.mp4",
+    "es": "https://archive.org/download/the-gesamtschau-v21-minimal-viable-community/es-V21-minimal-viable-community-mesh-rw.mp4",
+    "pt": "https://archive.org/download/the-gesamtschau-v21-minimal-viable-community/pt-V21-minimal-viable-community-mesh-rw.mp4",
+    "ru": "https://archive.org/download/the-gesamtschau-v21-minimal-viable-community/ru-V21-minimal-viable-community-mesh-rw.mp4"
+   },
+   "archive": "https://archive.org/details/the-gesamtschau-v21-minimal-viable-community",
+   "license": "CC BY-ND 4.0",
+   "posts": {
+    "Bluesky": {
+     "de": "https://bsky.app/profile/the-gesamtschau-de.bsky.social/post/3n53hixueds2h",
+     "en": "https://bsky.app/profile/the-gesamtschau-en.bsky.social/post/3n53hnc5odo2c",
+     "fr": "https://bsky.app/profile/the-gesamtschau-fr.bsky.social/post/3n53hr7ztbs26",
+     "es": "https://bsky.app/profile/the-gesamtschau-es.bsky.social/post/3n53hvxs34o22",
+     "pt": "https://bsky.app/profile/the-gesamtschau-pt.bsky.social/post/3n53i2buxlt2e",
+     "ru": "https://bsky.app/profile/the-gesamtschau-ru.bsky.social/post/3n53i6xtvrd27"
+    },
+    "Telegram": {
+     "de": "https://t.me/the_gesamtschau_de/11",
+     "en": "https://t.me/the_gesamtschau_en/10",
+     "fr": "https://t.me/the_gesamtschau_fr/11",
+     "es": "https://t.me/the_gesamtschau_es/11",
+     "pt": "https://t.me/the_gesamtschau_pt/11",
+     "ru": "https://t.me/the_gesamtschau_ru/11"
+    },
+    "Mastodon": {
+     "ru": "https://mastodon.social/@the_gesamtschau_ru/117817599326756490"
+    },
+    "PeerTube": {},
+    "Facebook": {
+     "en": "https://www.facebook.com/637436586112398/videos/1190638270087967/"
+    },
+    "Instagram": {
+     "en": "https://www.instagram.com/reel/DhKekJTODuD/"
+    },
+    "Threads": {
+     "en": "https://www.threads.com/@the_gesamtschau/post/DhKesn4h5IL"
+    },
+    "X (en)": {
+     "en": "https://x.com/The_Gesamtschau/status/2134568033540538473"
+    },
+    "YouTube": {
+     "de": "https://www.youtube.com/shorts/6Puw0UvQPG4",
+     "en": "https://www.youtube.com/shorts/F-PVAp-Rlp8",
+     "fr": "https://www.youtube.com/shorts/7Jm_HTZrIq8",
+     "es": "https://www.youtube.com/shorts/zGmHCaeIpcM",
+     "pt": "https://www.youtube.com/shorts/YAX3kyhY-lU",
+     "ru": "https://www.youtube.com/shorts/Yj9TkaL-GIg"
+    },
+    "LinkedIn (en)": {
+     "en": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540332190275002368/"
+    }
+   },
+   "page": {
+    "de": "video/V21-minimal-viable-community/de.html",
+    "en": "video/V21-minimal-viable-community/en.html",
+    "fr": "video/V21-minimal-viable-community/fr.html",
+    "es": "video/V21-minimal-viable-community/es.html",
+    "pt": "video/V21-minimal-viable-community/pt.html",
+    "ru": "video/V21-minimal-viable-community/ru.html",
+    "zh-hans": "video/V21-minimal-viable-community/zh-hans.html",
+    "ko": "video/V21-minimal-viable-community/ko.html",
+    "ja": "video/V21-minimal-viable-community/ja.html",
+    "zh-hant": "video/V21-minimal-viable-community/zh-hant.html",
+    "yue": "video/V21-minimal-viable-community/yue.html",
+    "tr": "video/V21-minimal-viable-community/tr.html",
+    "fa": "video/V21-minimal-viable-community/fa.html",
+    "hi": "video/V21-minimal-viable-community/hi.html",
+    "id": "video/V21-minimal-viable-community/id.html",
+    "ar": "video/V21-minimal-viable-community/ar.html",
+    "sq": "video/V21-minimal-viable-community/sq.html"
+   }
+  },
+  {
    "id": "V20",
    "thumb": "videos/V20.jpg",
    "duration": 150.4,

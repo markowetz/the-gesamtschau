@@ -2,16 +2,16 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://the-gesamtschau.de/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <video:video>
-      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V20.jpg</video:thumbnail_loc>
-      <video:title>Is platform monopoly the price of digitalization?</video:title>
-      <video:description>If every company wants to trade with every other, the integration effort grows with N². A platform cuts it to N but becomes a power in the middle; interoperability, meaning standardized business processes, also cuts it to N and lets everyone trade directly with everyone.</video:description>
-      <video:content_loc>https://archive.org/download/the-gesamtschau-v20-interoperability/en-V20-interoperability-mesh-rw.mp4</video:content_loc>
-      <video:duration>150</video:duration>
-      <video:publication_date>2026-12-13</video:publication_date>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V21.jpg</video:thumbnail_loc>
+      <video:title>How small can the group be that founds a digital economic space?</video:title>
+      <video:description>A standard needs a community that already carries the contradictions of the future market: three stages of the value chain, three competing suppliers each, from at least three countries. This Minimal Viable Community (a term coined by Alex Markowetz) needs fair rules because no one can rule, and so becomes the crystallization point of a digital economic space.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v21-minimal-viable-community/en-V21-minimal-viable-community-mesh-rw.mp4</video:content_loc>
+      <video:duration>130</video:duration>
+      <video:publication_date>2026-12-20</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:uploader info="https://the-gesamtschau.de/">Alex Markowetz</video:uploader>
     </video:video>
@@ -410,6 +410,533 @@
     <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/id.html" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/ar.html" />
     <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/sq.html" />
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V21-minimal-viable-community/de.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V21.jpg</video:thumbnail_loc>
+      <video:title>Wie klein darf die Gruppe sein, die einen digitalen Wirtschaftsraum gründet?</video:title>
+      <video:description>Ein Standard braucht eine Gemeinschaft, die die Widersprüche des späteren Marktes schon in sich trägt: drei Stufen der Wertschöpfungskette, je drei konkurrierende Anbieter, aus mindestens drei Ländern. Diese Minimal Viable Community (Begriff von Alex Markowetz) braucht faire Regeln, weil keiner herrschen kann, und wird so zum Kristallisationspunkt eines digitalen Wirtschaftsraums.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v21-minimal-viable-community/de-V21-minimal-viable-community-mesh-rw.mp4</video:content_loc>
+      <video:duration>135</video:duration>
+      <video:publication_date>2026-12-20</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V21-minimal-viable-community/en.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V21.jpg</video:thumbnail_loc>
+      <video:title>How small can the group be that founds a digital economic space?</video:title>
+      <video:description>A standard needs a community that already carries the contradictions of the future market: three stages of the value chain, three competing suppliers each, from at least three countries. This Minimal Viable Community (a term coined by Alex Markowetz) needs fair rules because no one can rule, and so becomes the crystallization point of a digital economic space.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v21-minimal-viable-community/en-V21-minimal-viable-community-mesh-rw.mp4</video:content_loc>
+      <video:duration>130</video:duration>
+      <video:publication_date>2026-12-20</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V21-minimal-viable-community/fr.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V21.jpg</video:thumbnail_loc>
+      <video:title>Quelle taille minimale pour le groupe qui fonde un espace économique numérique ?</video:title>
+      <video:description>Une norme a besoin d'une communauté qui porte déjà les contradictions du futur marché : trois étages de la chaîne de valeur, trois fournisseurs concurrents à chacun, venant d'au moins trois pays. Cette Minimal Viable Community (terme d'Alex Markowetz) a besoin de règles équitables, car personne ne peut dominer, et devient ainsi le point de cristallisation d'un espace économique numérique.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v21-minimal-viable-community/fr-V21-minimal-viable-community-mesh-rw.mp4</video:content_loc>
+      <video:duration>128</video:duration>
+      <video:publication_date>2026-12-20</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V21-minimal-viable-community/es.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V21.jpg</video:thumbnail_loc>
+      <video:title>¿Cuán pequeño puede ser el grupo que funda un espacio económico digital?</video:title>
+      <video:description>Un estándar necesita una comunidad que ya contenga las contradicciones del futuro mercado: tres eslabones de la cadena de valor, tres proveedores que compiten en cada uno, de al menos tres países. Esta Minimal Viable Community (término de Alex Markowetz) necesita reglas justas porque nadie puede mandar, y así se convierte en el punto de cristalización de un espacio económico digital.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v21-minimal-viable-community/es-V21-minimal-viable-community-mesh-rw.mp4</video:content_loc>
+      <video:duration>142</video:duration>
+      <video:publication_date>2026-12-20</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V21-minimal-viable-community/pt.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V21.jpg</video:thumbnail_loc>
+      <video:title>Quão pequeno pode ser o grupo que funda um espaço econômico digital?</video:title>
+      <video:description>Um padrão precisa de uma comunidade que já carregue as contradições do futuro mercado: três elos da cadeia de valor, três fornecedores concorrentes em cada um, de pelo menos três países. Essa Minimal Viable Community (termo de Alex Markowetz) precisa de regras justas porque ninguém pode mandar, e assim vira o ponto de cristalização de um espaço econômico digital.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v21-minimal-viable-community/pt-V21-minimal-viable-community-mesh-rw.mp4</video:content_loc>
+      <video:duration>139</video:duration>
+      <video:publication_date>2026-12-20</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V21-minimal-viable-community/ru.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V21.jpg</video:thumbnail_loc>
+      <video:title>Насколько маленькой может быть группа, которая основывает цифровое экономическое пространство?</video:title>
+      <video:description>Стандарту нужно сообщество, которое уже несёт в себе противоречия будущего рынка: три звена цепочки создания стоимости, по три конкурирующих поставщика на каждом, как минимум из трёх стран. Этой Minimal Viable Community (термин Алекса Марковеца) нужны честные правила, потому что никто не может господствовать, и так она становится точкой кристаллизации цифрового экономического пространства.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v21-minimal-viable-community/ru-V21-minimal-viable-community-mesh-rw.mp4</video:content_loc>
+      <video:duration>147</video:duration>
+      <video:publication_date>2026-12-20</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hans.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V21.jpg</video:thumbnail_loc>
+      <video:title>创建一个数字经济空间的群体，最小可以小到什么程度？</video:title>
+      <video:description>一个标准需要一个共同体，它本身就已经包含了未来市场的种种矛盾：价值链的三个环节，每个环节三家相互竞争的供应商，至少来自三个国家。这个Minimal Viable Community（Alex Markowetz提出的概念）因为谁都无法支配别人而需要公平的规则，于是成为一个数字经济空间的结晶核。</video:description>
+      <video:player_loc>https://www.youtube.com/embed/RULR-ukp2ZQ</video:player_loc>
+      <video:duration>148</video:duration>
+      <video:publication_date>2026-12-20</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V21-minimal-viable-community/ko.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V21.jpg</video:thumbnail_loc>
+      <video:title>디지털 경제 공간을 세우는 그룹은 얼마나 작아도 될까요?</video:title>
+      <video:description>표준에는 훗날 시장의 모순을 이미 품고 있는 공동체가 필요합니다. 가치 사슬의 세 단계, 단계마다 경쟁하는 공급자 셋, 최소 세 나라. 이 Minimal Viable Community(Alex Markowetz의 용어)는 아무도 지배할 수 없기에 공정한 규칙이 필요하고, 그렇게 디지털 경제 공간의 결정핵이 됩니다.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/8qgsvTgk8_I</video:player_loc>
+      <video:duration>153</video:duration>
+      <video:publication_date>2026-12-20</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V21-minimal-viable-community/ja.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V21.jpg</video:thumbnail_loc>
+      <video:title>デジタル経済圏を立ち上げるグループは、どこまで小さくてよいのでしょうか？</video:title>
+      <video:description>標準には、のちの市場の矛盾をすでに内に抱えた共同体が必要です。バリューチェーンの三つの段階、それぞれに競合する三社、少なくとも三か国から。このMinimal Viable Community（Alex Markowetzの用語）は、誰も支配できないからこそ公正なルールを必要とし、デジタル経済圏の結晶の核になります。</video:description>
+      <video:player_loc>https://www.youtube.com/embed/oTr0BGhFMjY</video:player_loc>
+      <video:duration>168</video:duration>
+      <video:publication_date>2026-12-20</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hant.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V21.jpg</video:thumbnail_loc>
+      <video:title>建立一個數位經濟空間的群體，最小可以小到什麼程度？</video:title>
+      <video:description>一個標準需要一個共同體，它本身就已經包含了未來市場的種種矛盾：價值鏈的三個環節，每個環節三家相互競爭的供應商，至少來自三個國家。這個Minimal Viable Community（Alex Markowetz提出的概念）因為誰都無法支配別人而需要公平的規則，於是成為一個數位經濟空間的結晶核。</video:description>
+      <video:player_loc>https://www.youtube.com/embed/uwXazB_L0uQ</video:player_loc>
+      <video:duration>143</video:duration>
+      <video:publication_date>2026-12-20</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V21-minimal-viable-community/yue.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V21.jpg</video:thumbnail_loc>
+      <video:title>要建立一個數碼經濟空間，創始嘅群體可以細到幾細？</video:title>
+      <video:description>一個標準需要一個共同體，佢本身已經包含咗將來市場嘅種種矛盾：價值鏈三個環節，每個環節三間互相競爭嘅供應商，至少嚟自三個國家。呢個Minimal Viable Community（Alex Markowetz提出嘅概念）因為冇人可以支配其他人，所以需要公平嘅規則，於是成為一個數碼經濟空間嘅結晶核。</video:description>
+      <video:player_loc>https://www.youtube.com/embed/EZ199te-fxE</video:player_loc>
+      <video:duration>159</video:duration>
+      <video:publication_date>2026-12-20</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V21-minimal-viable-community/tr.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V21.jpg</video:thumbnail_loc>
+      <video:title>Dijital bir ekonomik alanı kuran grup ne kadar küçük olabilir?</video:title>
+      <video:description>Bir standart, gelecekteki piyasanın çelişkilerini daha baştan kendinde taşıyan bir topluluğa ihtiyaç duyar: değer zincirinin üç basamağı, her birinde rekabet eden üç tedarikçi, en az üç ülkeden. Bu Minimal Viable Community (Alex Markowetz'in kavramı), kimse hükmedemediği için adil kurallara ihtiyaç duyar ve böylece dijital bir ekonomik alanın kristalleşme noktası olur.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/FxhtscoK59Q</video:player_loc>
+      <video:duration>134</video:duration>
+      <video:publication_date>2026-12-20</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V21-minimal-viable-community/fa.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V21.jpg</video:thumbnail_loc>
+      <video:title>گروهی که یک فضای اقتصادی دیجیتال را بنیان می‌گذارد، چقدر می‌تواند کوچک باشد؟</video:title>
+      <video:description>یک استاندارد به جامعه‌ای نیاز دارد که تناقض‌های بازار آینده را از همان آغاز در خود داشته باشد: سه حلقه از زنجیره ارزش، در هر حلقه سه تأمین‌کننده رقیب، از دست‌کم سه کشور. این Minimal Viable Community (اصطلاحی از Alex Markowetz) چون هیچ‌کس نمی‌تواند فرمان براند به قواعد منصفانه نیاز دارد، و همین‌گونه به نقطه تبلور یک فضای اقتصادی دیجیتال بدل می‌شود.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/iDDLDEmtnSM</video:player_loc>
+      <video:duration>167</video:duration>
+      <video:publication_date>2026-12-20</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V21-minimal-viable-community/hi.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V21.jpg</video:thumbnail_loc>
+      <video:title>किसी डिजिटल आर्थिक क्षेत्र की नींव रखने वाला समूह कितना छोटा हो सकता है?</video:title>
+      <video:description>एक मानक को ऐसा समुदाय चाहिए जो भविष्य के बाज़ार के विरोधाभासों को शुरू से अपने भीतर रखे: मूल्य शृंखला के तीन चरण, हर चरण पर तीन होड़ करते आपूर्तिकर्ता, कम से कम तीन देशों से। इस Minimal Viable Community (Alex Markowetz का शब्द) को निष्पक्ष नियम चाहिए, क्योंकि कोई हावी नहीं हो सकता, और इसी तरह यह एक डिजिटल आर्थिक क्षेत्र का क्रिस्टलीकरण बिंदु बन जाती है।</video:description>
+      <video:player_loc>https://www.youtube.com/embed/bUDUtU5FFLA</video:player_loc>
+      <video:duration>155</video:duration>
+      <video:publication_date>2026-12-20</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V21-minimal-viable-community/id.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V21.jpg</video:thumbnail_loc>
+      <video:title>Seberapa kecil kelompok yang bisa mendirikan sebuah ruang ekonomi digital?</video:title>
+      <video:description>Sebuah standar membutuhkan komunitas yang sejak awal sudah memuat kontradiksi pasar masa depan: tiga tahap rantai nilai, tiga pemasok yang saling bersaing di setiap tahap, dari setidaknya tiga negara. Minimal Viable Community ini (istilah dari Alex Markowetz) membutuhkan aturan yang adil karena tak seorang pun bisa berkuasa, dan dengan begitu menjadi titik kristalisasi sebuah ruang ekonomi digital.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/CHKA4x7ZLB4</video:player_loc>
+      <video:duration>157</video:duration>
+      <video:publication_date>2026-12-20</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V21-minimal-viable-community/ar.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V21.jpg</video:thumbnail_loc>
+      <video:title>ما أصغر حجم ممكن للمجموعة التي تؤسس فضاءً اقتصاديًا رقميًا؟</video:title>
+      <video:description>يحتاج المعيار إلى مجتمع يحمل منذ البداية تناقضات السوق المقبلة: ثلاث حلقات من سلسلة القيمة، وفي كل حلقة ثلاثة موردين متنافسين، من ثلاثة بلدان على الأقل. وتحتاج هذه الـ Minimal Viable Community (مصطلح صاغه Alex Markowetz) إلى قواعد عادلة لأن أحدًا لا يستطيع الهيمنة، فتصبح بذلك نقطة التبلور لفضاء اقتصادي رقمي.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/IqV9C1rBXRs</video:player_loc>
+      <video:duration>167</video:duration>
+      <video:publication_date>2026-12-20</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V21-minimal-viable-community/sq.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V21-minimal-viable-community/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V21.jpg</video:thumbnail_loc>
+      <video:title>Sa i vogël mund të jetë grupi që themelon një hapësirë ekonomike dixhitale?</video:title>
+      <video:description>Një standard ka nevojë për një komunitet që mbart brenda vetes kundërthëniet e tregut të ardhshëm: tre nivele të zinxhirit të vlerës, tre furnizues konkurrentë në secilën, nga të paktën tre vende. Kjo Minimal Viable Community (koncepti i Alex Markowetz) ka nevojë për rregulla të drejta sepse askush nuk mund të sundojë, dhe kështu bëhet pika e kristalizimit e një hapësire ekonomike dixhitale.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/376dPqOLeuY</video:player_loc>
+      <video:duration>134</video:duration>
+      <video:publication_date>2026-12-20</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
   <url>
     <loc>https://the-gesamtschau.de/video/V20-interoperabilitaet/de.html</loc>
