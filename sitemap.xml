@@ -1466,12 +1466,732 @@
     </video:video>
   </url>
   <url>
-    <loc>https://the-gesamtschau.de/video/V16-decision-horizon/zh-hans.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <loc>https://the-gesamtschau.de/video/V17-selektionseffekt/de.html</loc>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V17-selektionseffekt/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V17-selection-effect/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V17-effet-selection/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V17-efecto-seleccion/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V17-efeito-selecao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V17-effekt-otbora/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V17-selection-effect/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V17-selection-effect/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V17-selection-effect/yue.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V17-selection-effect/hi.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V17-selection-effect/tr.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V17-selection-effect/id.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V17-selection-effect/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V17-selection-effect/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V17-selection-effect/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V17.jpg</video:thumbnail_loc>
+      <video:title>Warum scheitern kluge Menschen seit Jahrzehnten an denselben Problemen?</video:title>
+      <video:description>Zweihundert Jahre lang koordinierte sich die Menschheit mit Geld und Bürokratie – und löste damit alles, was sich so lösen lässt: Brot, Schulen, Kanalisation. Übrig bleiben Probleme wie die Klimakrise, an denen beide Werkzeuge scheitern, und damit die Frage nach neuen Werkzeugen.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v17-selection-effect/de-V17-selektionseffekt-mesh-rw.mp4</video:content_loc>
+      <video:duration>79</video:duration>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V17-selection-effect/en.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V17-selektionseffekt/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V17-selection-effect/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V17-effet-selection/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V17-efecto-seleccion/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V17-efeito-selecao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V17-effekt-otbora/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V17-selection-effect/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V17-selection-effect/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V17-selection-effect/yue.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V17-selection-effect/hi.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V17-selection-effect/tr.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V17-selection-effect/id.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V17-selection-effect/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V17-selection-effect/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V17-selection-effect/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V17.jpg</video:thumbnail_loc>
+      <video:title>Why have smart people been failing at the same problems for decades?</video:title>
+      <video:description>For two hundred years, humanity coordinated itself with money and bureaucracy – and solved everything these two tools can solve: bread, schools, sewers. What remains are problems like the climate crisis, where both tools fail – and with them the question of new tools.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v17-selection-effect/en-V17-selection-effect-mesh-rw.mp4</video:content_loc>
+      <video:duration>88</video:duration>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V17-effet-selection/fr.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V17-selektionseffekt/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V17-selection-effect/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V17-effet-selection/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V17-efecto-seleccion/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V17-efeito-selecao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V17-effekt-otbora/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V17-selection-effect/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V17-selection-effect/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V17-selection-effect/yue.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V17-selection-effect/hi.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V17-selection-effect/tr.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V17-selection-effect/id.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V17-selection-effect/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V17-selection-effect/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V17-selection-effect/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V17.jpg</video:thumbnail_loc>
+      <video:title>Pourquoi des gens intelligents échouent-ils depuis des décennies face aux mêmes problèmes ?</video:title>
+      <video:description>Pendant deux cents ans, l'humanité s'est coordonnée avec l'argent et la bureaucratie – et a résolu tout ce que ces deux outils savent résoudre : le pain, les écoles, les égouts. Restent des problèmes comme la crise climatique, face auxquels les deux échouent – et avec eux la question de nouveaux outils.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v17-selection-effect/fr-V17-effet-selection-mesh-rw.mp4</video:content_loc>
+      <video:duration>83</video:duration>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V17-efecto-seleccion/es.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V17-selektionseffekt/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V17-selection-effect/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V17-effet-selection/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V17-efecto-seleccion/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V17-efeito-selecao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V17-effekt-otbora/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V17-selection-effect/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V17-selection-effect/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V17-selection-effect/yue.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V17-selection-effect/hi.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V17-selection-effect/tr.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V17-selection-effect/id.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V17-selection-effect/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V17-selection-effect/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V17-selection-effect/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V17.jpg</video:thumbnail_loc>
+      <video:title>¿Por qué personas inteligentes llevan décadas fracasando ante los mismos problemas?</video:title>
+      <video:description>Durante doscientos años, la humanidad se coordinó con el dinero y la burocracia, y resolvió todo lo que esas dos herramientas pueden resolver: el pan, las escuelas, las alcantarillas. Quedan problemas como la crisis climática, ante los que ambas fracasan, y con ellos la pregunta por herramientas nuevas.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v17-selection-effect/es-V17-efecto-seleccion-mesh-rw.mp4</video:content_loc>
+      <video:duration>96</video:duration>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V17-efeito-selecao/pt.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V17-selektionseffekt/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V17-selection-effect/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V17-effet-selection/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V17-efecto-seleccion/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V17-efeito-selecao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V17-effekt-otbora/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V17-selection-effect/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V17-selection-effect/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V17-selection-effect/yue.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V17-selection-effect/hi.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V17-selection-effect/tr.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V17-selection-effect/id.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V17-selection-effect/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V17-selection-effect/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V17-selection-effect/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V17.jpg</video:thumbnail_loc>
+      <video:title>Por que pessoas inteligentes fracassam há décadas diante dos mesmos problemas?</video:title>
+      <video:description>Durante duzentos anos, a humanidade se coordenou com o dinheiro e a burocracia – e resolveu tudo o que essas duas ferramentas conseguem resolver: o pão, as escolas, os esgotos. Sobram problemas como a crise climática, diante dos quais as duas fracassam – e com eles a pergunta por novas ferramentas.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v17-selection-effect/pt-V17-efeito-selecao-mesh-rw.mp4</video:content_loc>
+      <video:duration>94</video:duration>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V17-effekt-otbora/ru.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V17-selektionseffekt/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V17-selection-effect/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V17-effet-selection/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V17-efecto-seleccion/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V17-efeito-selecao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V17-effekt-otbora/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V17-selection-effect/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V17-selection-effect/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V17-selection-effect/yue.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V17-selection-effect/hi.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V17-selection-effect/tr.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V17-selection-effect/id.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V17-selection-effect/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V17-selection-effect/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V17-selection-effect/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V17.jpg</video:thumbnail_loc>
+      <video:title>Почему умные люди десятилетиями не могут решить одни и те же проблемы?</video:title>
+      <video:description>Двести лет человечество координировалось с помощью денег и бюрократии – и решило всё, что поддаётся этим двум инструментам: хлеб, школы, канализацию. Остаются проблемы вроде климатического кризиса, перед которыми оба бессильны, – а вместе с ними вопрос о новых инструментах.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v17-selection-effect/ru-V17-effekt-otbora-mesh-rw.mp4</video:content_loc>
+      <video:duration>94</video:duration>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V17-selection-effect/zh-hans.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V17-selektionseffekt/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V17-selection-effect/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V17-effet-selection/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V17-efecto-seleccion/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V17-efeito-selecao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V17-effekt-otbora/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V17-selection-effect/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V17-selection-effect/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V17-selection-effect/yue.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V17-selection-effect/hi.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V17-selection-effect/tr.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V17-selection-effect/id.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V17-selection-effect/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V17-selection-effect/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V17-selection-effect/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V17.jpg</video:thumbnail_loc>
+      <video:title>为什么聪明人几十年来一直在同样的问题上失败？</video:title>
+      <video:description>两百年来，人类用金钱和官僚制度协调自己，并解决了这两种工具能解决的一切：面包、学校、下水道。剩下的是像气候危机这样的问题，两种工具在这里都失灵了——随之而来的，是对新工具的追问。</video:description>
+      <video:player_loc>https://www.youtube.com/embed/p-Mln3S5EBA</video:player_loc>
+      <video:duration>94</video:duration>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V17-selection-effect/ko.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V17-selektionseffekt/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V17-selection-effect/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V17-effet-selection/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V17-efecto-seleccion/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V17-efeito-selecao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V17-effekt-otbora/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V17-selection-effect/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V17-selection-effect/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V17-selection-effect/yue.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V17-selection-effect/hi.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V17-selection-effect/tr.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V17-selection-effect/id.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V17-selection-effect/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V17-selection-effect/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V17-selection-effect/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V17.jpg</video:thumbnail_loc>
+      <video:title>왜 똑똑한 사람들은 수십 년째 같은 문제에서 실패할까요?</video:title>
+      <video:description>이백 년 동안 인류는 돈과 관료제로 스스로를 조율했고, 이 두 도구로 풀 수 있는 것은 모두 풀었습니다. 빵, 학교, 하수도. 남은 것은 기후 위기처럼 두 도구가 통하지 않는 문제이고, 그와 함께 새로운 도구에 대한 질문입니다.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/aL4jF3SmLr4</video:player_loc>
+      <video:duration>92</video:duration>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V17-selection-effect/ja.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V17-selektionseffekt/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V17-selection-effect/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V17-effet-selection/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V17-efecto-seleccion/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V17-efeito-selecao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V17-effekt-otbora/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V17-selection-effect/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V17-selection-effect/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V17-selection-effect/yue.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V17-selection-effect/hi.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V17-selection-effect/tr.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V17-selection-effect/id.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V17-selection-effect/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V17-selection-effect/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V17-selection-effect/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V17.jpg</video:thumbnail_loc>
+      <video:title>なぜ賢い人たちは、何十年も同じ問題でつまずき続けているのでしょうか？</video:title>
+      <video:description>二百年のあいだ、人類はお金と官僚制で自らを調整し、この二つの道具で解けることはすべて解いてきました。パン、学校、下水道。残っているのは、気候危機のように両方の道具が通用しない問題であり、それとともに新しい道具が問われています。</video:description>
+      <video:player_loc>https://www.youtube.com/embed/pTlF6C9J1GY</video:player_loc>
+      <video:duration>96</video:duration>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V17-selection-effect/zh-hant.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V17-selektionseffekt/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V17-selection-effect/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V17-effet-selection/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V17-efecto-seleccion/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V17-efeito-selecao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V17-effekt-otbora/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V17-selection-effect/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V17-selection-effect/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V17-selection-effect/yue.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V17-selection-effect/hi.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V17-selection-effect/tr.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V17-selection-effect/id.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V17-selection-effect/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V17-selection-effect/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V17-selection-effect/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V17.jpg</video:thumbnail_loc>
+      <video:title>為什麼聰明人幾十年來，一直在同樣的問題上失敗？</video:title>
+      <video:description>兩百年來，人類用金錢和官僚體系協調自己，並解決了這兩種工具能解決的一切：麵包、學校、下水道。剩下的是像氣候危機這樣的問題，兩種工具在這裡都失靈了——於是出現了對新工具的追問。</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Q9VtfavltfY</video:player_loc>
+      <video:duration>95</video:duration>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V17-selection-effect/yue.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V17-selektionseffekt/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V17-selection-effect/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V17-effet-selection/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V17-efecto-seleccion/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V17-efeito-selecao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V17-effekt-otbora/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V17-selection-effect/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V17-selection-effect/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V17-selection-effect/yue.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V17-selection-effect/hi.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V17-selection-effect/tr.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V17-selection-effect/id.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V17-selection-effect/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V17-selection-effect/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V17-selection-effect/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V17.jpg</video:thumbnail_loc>
+      <video:title>點解聰明人幾十年嚟，一直喺同一啲問題上面失敗？</video:title>
+      <video:description>兩百年嚟，人類用錢同官僚制度協調自己，解決咗呢兩樣工具解決得到嘅一切：麵包、學校、渠道。剩低嘅係好似氣候危機咁、兩樣工具都失效嘅問題，同埋需要新工具嘅問題。</video:description>
+      <video:player_loc>https://www.youtube.com/embed/o4kPRiTRQ0Q</video:player_loc>
+      <video:duration>89</video:duration>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V17-selection-effect/hi.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V17-selektionseffekt/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V17-selection-effect/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V17-effet-selection/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V17-efecto-seleccion/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V17-efeito-selecao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V17-effekt-otbora/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V17-selection-effect/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V17-selection-effect/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V17-selection-effect/yue.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V17-selection-effect/hi.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V17-selection-effect/tr.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V17-selection-effect/id.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V17-selection-effect/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V17-selection-effect/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V17-selection-effect/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V17.jpg</video:thumbnail_loc>
+      <video:title>होशियार लोग दशकों से एक ही समस्याओं पर नाकाम क्यों हो रहे हैं?</video:title>
+      <video:description>दो सौ सालों तक मानवता ने ख़ुद को पैसे और नौकरशाही से समन्वित किया – और वह सब हल कर लिया, जो ये दो औज़ार हल कर सकते हैं: रोटी, स्कूल, सीवर। बची हैं जलवायु संकट जैसी समस्याएँ, जिन पर दोनों औज़ार नाकाम होते हैं – और उनके साथ नए औज़ारों का सवाल।</video:description>
+      <video:player_loc>https://www.youtube.com/embed/FDi9lceRUlk</video:player_loc>
+      <video:duration>87</video:duration>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V17-selection-effect/tr.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V17-selektionseffekt/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V17-selection-effect/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V17-effet-selection/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V17-efecto-seleccion/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V17-efeito-selecao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V17-effekt-otbora/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V17-selection-effect/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V17-selection-effect/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V17-selection-effect/yue.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V17-selection-effect/hi.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V17-selection-effect/tr.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V17-selection-effect/id.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V17-selection-effect/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V17-selection-effect/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V17-selection-effect/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V17.jpg</video:thumbnail_loc>
+      <video:title>Akıllı insanlar neden onlarca yıldır aynı sorunlarda başarısız oluyor?</video:title>
+      <video:description>İki yüz yıl boyunca insanlık kendini para ve bürokrasiyle koordine etti ve bu iki aracın çözebildiği her şeyi çözdü: ekmek, okullar, kanalizasyon. Geriye iklim krizi gibi, iki aracın da yetmediği sorunlar kalıyor ve onlarla birlikte yeni araçlar sorusu.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/mx2IDd_PV8s</video:player_loc>
+      <video:duration>93</video:duration>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V17-selection-effect/id.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V17-selektionseffekt/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V17-selection-effect/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V17-effet-selection/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V17-efecto-seleccion/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V17-efeito-selecao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V17-effekt-otbora/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V17-selection-effect/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V17-selection-effect/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V17-selection-effect/yue.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V17-selection-effect/hi.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V17-selection-effect/tr.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V17-selection-effect/id.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V17-selection-effect/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V17-selection-effect/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V17-selection-effect/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V17.jpg</video:thumbnail_loc>
+      <video:title>Mengapa orang-orang cerdas selama puluhan tahun gagal pada masalah yang sama?</video:title>
+      <video:description>Selama dua ratus tahun, umat manusia mengoordinasi dirinya dengan uang dan birokrasi, dan memecahkan semua yang bisa dipecahkan oleh kedua alat ini: roti, sekolah, saluran pembuangan. Yang tersisa adalah masalah seperti krisis iklim, di mana kedua alat itu gagal, dan bersamanya muncul pertanyaan tentang alat-alat baru.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/yCAzcw2Kzkw</video:player_loc>
+      <video:duration>88</video:duration>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V17-selection-effect/fa.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V17-selektionseffekt/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V17-selection-effect/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V17-effet-selection/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V17-efecto-seleccion/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V17-efeito-selecao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V17-effekt-otbora/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V17-selection-effect/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V17-selection-effect/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V17-selection-effect/yue.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V17-selection-effect/hi.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V17-selection-effect/tr.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V17-selection-effect/id.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V17-selection-effect/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V17-selection-effect/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V17-selection-effect/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V17.jpg</video:thumbnail_loc>
+      <video:title>چرا آدم‌های باهوش دهه‌هاست در برابر همان مسائل شکست می‌خورند؟</video:title>
+      <video:description>بشر دویست سال خودش را با پول و بوروکراسی هماهنگ کرد و هر چه این دو ابزار می‌توانستند حل کنند، حل کرد: نان، مدرسه، فاضلاب. آنچه می‌ماند مسائلی مانند بحران اقلیمی است که هر دو ابزار در برابرشان شکست می‌خورند، و همراه با آن‌ها پرسش ابزارهای تازه.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/pTLtIuKp_Vs</video:player_loc>
+      <video:duration>96</video:duration>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V17-selection-effect/ar.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V17-selektionseffekt/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V17-selection-effect/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V17-effet-selection/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V17-efecto-seleccion/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V17-efeito-selecao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V17-effekt-otbora/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V17-selection-effect/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V17-selection-effect/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V17-selection-effect/yue.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V17-selection-effect/hi.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V17-selection-effect/tr.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V17-selection-effect/id.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V17-selection-effect/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V17-selection-effect/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V17-selection-effect/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V17.jpg</video:thumbnail_loc>
+      <video:title>لماذا يفشل الأذكياء منذ عقود أمام المشكلات نفسها؟</video:title>
+      <video:description>طوال مئتي عام نسقت البشرية نفسها بالمال والبيروقراطية، وحلت كل ما تستطيع هاتان الأداتان حله: الخبز، والمدارس، والمجاري. وما يبقى مشكلات مثل أزمة المناخ، تفشل أمامها الأداتان، ومعها يطرح سؤال الأدوات الجديدة.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/zptvYtWMJgU</video:player_loc>
+      <video:duration>103</video:duration>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V17-selection-effect/sq.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V17-selektionseffekt/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V17-selection-effect/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V17-effet-selection/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V17-efecto-seleccion/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V17-efeito-selecao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V17-effekt-otbora/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V17-selection-effect/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V17-selection-effect/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V17-selection-effect/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V17-selection-effect/yue.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V17-selection-effect/hi.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V17-selection-effect/tr.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V17-selection-effect/id.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V17-selection-effect/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V17-selection-effect/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V17-selection-effect/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V17.jpg</video:thumbnail_loc>
+      <video:title>Pse njerëzit e zgjuar dështojnë prej dekadash me të njëjtat probleme?</video:title>
+      <video:description>Për dyqind vjet njerëzimi u koordinua me para dhe burokraci dhe zgjidhi gjithçka që këto dy mjete mund ta zgjidhnin: bukën, shkollat, kanalizimet. Mbeten probleme si kriza klimatike, ku të dyja mjetet nuk mjaftojnë, dhe me to lind pyetja për mjetet e reja.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/w7NuGcSXCRA</video:player_loc>
+      <video:duration>82</video:duration>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V16-entscheidungshorizont/de.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V16-entscheidungshorizont/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V16-decision-horizon/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V16-horizon-decision/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V16-horizonte-decision/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V16-horizonte-decisao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V16-gorizont-resheniy/ru.html" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hans.html" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V16-decision-horizon/ko.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V16-decision-horizon/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V16-decision-horizon/yue.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V16-decision-horizon/hi.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V16-decision-horizon/tr.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V16-decision-horizon/id.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V16-decision-horizon/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V16-decision-horizon/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V16-decision-horizon/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V16.jpg</video:thumbnail_loc>
+      <video:title>In welcher Welt muss eine Entscheidung von heute bestehen?</video:title>
+      <video:description>Konzernchefin, Politiker, Student, junge Eltern: Ihre großen Entscheidungen wirken erst in zwanzig Jahren. 1975 genügte dafür ein Blick auf die Gegenwart, 1995 brauchte es Phantasie – bis 2046 ändern sich nicht mehr nur die Dinge, sondern die Strukturen selbst.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v16-decision-horizon/de-V16-entscheidungshorizont-mesh-rw.mp4</video:content_loc>
+      <video:duration>92</video:duration>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V16-decision-horizon/en.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V16-entscheidungshorizont/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V16-decision-horizon/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V16-horizon-decision/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V16-horizonte-decision/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V16-horizonte-decisao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V16-gorizont-resheniy/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V16-decision-horizon/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V16-decision-horizon/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V16-decision-horizon/yue.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V16-decision-horizon/hi.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V16-decision-horizon/tr.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V16-decision-horizon/id.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V16-decision-horizon/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V16-decision-horizon/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V16-decision-horizon/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V16.jpg</video:thumbnail_loc>
+      <video:title>In what world must a decision made today hold up?</video:title>
+      <video:description>CEO, politician, student, young parents: their big decisions take effect only twenty years later. In 1975 a look at the present was enough, in 1995 it took imagination – by 2046 it is no longer just things that change, but the structures themselves.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v16-decision-horizon/en-V16-decision-horizon-mesh-rw.mp4</video:content_loc>
+      <video:duration>94</video:duration>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V16-horizon-decision/fr.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V16-entscheidungshorizont/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V16-decision-horizon/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V16-horizon-decision/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V16-horizonte-decision/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V16-horizonte-decisao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V16-gorizont-resheniy/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V16-decision-horizon/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V16-decision-horizon/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V16-decision-horizon/yue.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V16-decision-horizon/hi.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V16-decision-horizon/tr.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V16-decision-horizon/id.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V16-decision-horizon/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V16-decision-horizon/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V16-decision-horizon/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V16.jpg</video:thumbnail_loc>
+      <video:title>Dans quel monde une décision prise aujourd'hui doit-elle tenir ?</video:title>
+      <video:description>PDG, homme politique, étudiant, jeunes parents : leurs grandes décisions ne produisent leurs effets que vingt ans plus tard. En 1975, un regard sur le présent suffisait, en 1995 il fallait de l'imagination – d'ici 2046, ce ne sont plus seulement les objets qui changent, mais les structures elles-mêmes.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v16-decision-horizon/fr-V16-horizon-decision-mesh-rw.mp4</video:content_loc>
+      <video:duration>90</video:duration>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V16-horizonte-decision/es.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V16-entscheidungshorizont/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V16-decision-horizon/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V16-horizon-decision/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V16-horizonte-decision/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V16-horizonte-decisao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V16-gorizont-resheniy/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V16-decision-horizon/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V16-decision-horizon/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V16-decision-horizon/yue.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V16-decision-horizon/hi.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V16-decision-horizon/tr.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V16-decision-horizon/id.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V16-decision-horizon/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V16-decision-horizon/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V16-decision-horizon/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V16.jpg</video:thumbnail_loc>
+      <video:title>¿En qué mundo tiene que sostenerse una decisión de hoy?</video:title>
+      <video:description>Directora general, político, estudiante, padres jóvenes: sus grandes decisiones surten efecto solo veinte años después. En 1975 bastaba con mirar el presente, en 1995 hacía falta imaginación; hasta 2046 ya no cambian solo las cosas, sino las propias estructuras.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v16-decision-horizon/es-V16-horizonte-decision-mesh-rw.mp4</video:content_loc>
+      <video:duration>96</video:duration>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V16-horizonte-decisao/pt.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V16-entscheidungshorizont/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V16-decision-horizon/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V16-horizon-decision/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V16-horizonte-decision/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V16-horizonte-decisao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V16-gorizont-resheniy/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V16-decision-horizon/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V16-decision-horizon/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V16-decision-horizon/yue.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V16-decision-horizon/hi.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V16-decision-horizon/tr.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V16-decision-horizon/id.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V16-decision-horizon/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V16-decision-horizon/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V16-decision-horizon/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V16.jpg</video:thumbnail_loc>
+      <video:title>Em que mundo uma decisão de hoje precisa se sustentar?</video:title>
+      <video:description>CEO, político, estudante, pais jovens: suas grandes decisões só produzem efeito vinte anos depois. Em 1975 bastava olhar para o presente, em 1995 era preciso imaginação – até 2046 já não mudam só as coisas, mas as próprias estruturas.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v16-decision-horizon/pt-V16-horizonte-decisao-mesh-rw.mp4</video:content_loc>
+      <video:duration>102</video:duration>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V16-gorizont-resheniy/ru.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V16-entscheidungshorizont/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V16-decision-horizon/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V16-horizon-decision/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V16-horizonte-decision/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V16-horizonte-decisao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V16-gorizont-resheniy/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V16-decision-horizon/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V16-decision-horizon/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V16-decision-horizon/yue.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V16-decision-horizon/hi.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V16-decision-horizon/tr.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V16-decision-horizon/id.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V16-decision-horizon/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V16-decision-horizon/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V16-decision-horizon/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V16.jpg</video:thumbnail_loc>
+      <video:title>В каком мире должно устоять решение, принятое сегодня?</video:title>
+      <video:description>Глава концерна, политик, студент, молодые родители: их большие решения начинают действовать лишь через двадцать лет. В 1975 году хватало взгляда на настоящее, в 1995-м требовалось воображение – к 2046 году меняются уже не только вещи, но и сами структуры.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v16-decision-horizon/ru-V16-gorizont-resheniy-mesh-rw.mp4</video:content_loc>
+      <video:duration>97</video:duration>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V16-decision-horizon/zh-hans.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V16-entscheidungshorizont/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V16-decision-horizon/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V16-horizon-decision/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V16-horizonte-decision/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V16-horizonte-decisao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V16-gorizont-resheniy/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V16-decision-horizon/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V16-decision-horizon/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hant.html" />
     <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V16-decision-horizon/yue.html" />
     <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V16-decision-horizon/hi.html" />
     <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V16-decision-horizon/tr.html" />
@@ -1493,9 +2213,16 @@
     <loc>https://the-gesamtschau.de/video/V16-decision-horizon/ko.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V16-entscheidungshorizont/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V16-decision-horizon/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V16-horizon-decision/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V16-horizonte-decision/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V16-horizonte-decisao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V16-gorizont-resheniy/ru.html" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hans.html" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V16-decision-horizon/ko.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V16-decision-horizon/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hant.html" />
     <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V16-decision-horizon/yue.html" />
     <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V16-decision-horizon/hi.html" />
     <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V16-decision-horizon/tr.html" />
@@ -1517,9 +2244,16 @@
     <loc>https://the-gesamtschau.de/video/V16-decision-horizon/ja.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V16-entscheidungshorizont/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V16-decision-horizon/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V16-horizon-decision/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V16-horizonte-decision/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V16-horizonte-decisao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V16-gorizont-resheniy/ru.html" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hans.html" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V16-decision-horizon/ko.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V16-decision-horizon/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hant.html" />
     <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V16-decision-horizon/yue.html" />
     <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V16-decision-horizon/hi.html" />
     <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V16-decision-horizon/tr.html" />
@@ -1538,12 +2272,50 @@
     </video:video>
   </url>
   <url>
-    <loc>https://the-gesamtschau.de/video/V16-decision-horizon/yue.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <loc>https://the-gesamtschau.de/video/V16-decision-horizon/zh-hant.html</loc>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V16-entscheidungshorizont/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V16-decision-horizon/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V16-horizon-decision/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V16-horizonte-decision/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V16-horizonte-decisao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V16-gorizont-resheniy/ru.html" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hans.html" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V16-decision-horizon/ko.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V16-decision-horizon/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V16-decision-horizon/yue.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V16-decision-horizon/hi.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V16-decision-horizon/tr.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V16-decision-horizon/id.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V16-decision-horizon/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V16-decision-horizon/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V16-decision-horizon/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V16.jpg</video:thumbnail_loc>
+      <video:title>今天做的決定，必須在什麼樣的世界裡站得住腳？</video:title>
+      <video:description>企業執行長、政治人物、學生、年輕父母：他們的重大決定，都要到二十年後才會見效。1975年看一眼現在就夠了，1995年已經需要想像力——而到2046年，改變的不再只是東西，而是結構本身。</video:description>
+      <video:player_loc>https://www.youtube.com/embed/rIbJ0mJ_AXc</video:player_loc>
+      <video:duration>87</video:duration>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V16-decision-horizon/yue.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V16-entscheidungshorizont/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V16-decision-horizon/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V16-horizon-decision/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V16-horizonte-decision/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V16-horizonte-decisao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V16-gorizont-resheniy/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V16-decision-horizon/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V16-decision-horizon/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hant.html" />
     <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V16-decision-horizon/yue.html" />
     <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V16-decision-horizon/hi.html" />
     <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V16-decision-horizon/tr.html" />
@@ -1565,9 +2337,16 @@
     <loc>https://the-gesamtschau.de/video/V16-decision-horizon/hi.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V16-entscheidungshorizont/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V16-decision-horizon/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V16-horizon-decision/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V16-horizonte-decision/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V16-horizonte-decisao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V16-gorizont-resheniy/ru.html" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hans.html" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V16-decision-horizon/ko.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V16-decision-horizon/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hant.html" />
     <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V16-decision-horizon/yue.html" />
     <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V16-decision-horizon/hi.html" />
     <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V16-decision-horizon/tr.html" />
@@ -1589,9 +2368,16 @@
     <loc>https://the-gesamtschau.de/video/V16-decision-horizon/tr.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V16-entscheidungshorizont/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V16-decision-horizon/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V16-horizon-decision/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V16-horizonte-decision/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V16-horizonte-decisao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V16-gorizont-resheniy/ru.html" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hans.html" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V16-decision-horizon/ko.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V16-decision-horizon/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hant.html" />
     <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V16-decision-horizon/yue.html" />
     <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V16-decision-horizon/hi.html" />
     <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V16-decision-horizon/tr.html" />
@@ -1613,9 +2399,16 @@
     <loc>https://the-gesamtschau.de/video/V16-decision-horizon/id.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V16-entscheidungshorizont/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V16-decision-horizon/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V16-horizon-decision/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V16-horizonte-decision/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V16-horizonte-decisao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V16-gorizont-resheniy/ru.html" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hans.html" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V16-decision-horizon/ko.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V16-decision-horizon/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hant.html" />
     <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V16-decision-horizon/yue.html" />
     <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V16-decision-horizon/hi.html" />
     <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V16-decision-horizon/tr.html" />
@@ -1637,9 +2430,16 @@
     <loc>https://the-gesamtschau.de/video/V16-decision-horizon/fa.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V16-entscheidungshorizont/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V16-decision-horizon/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V16-horizon-decision/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V16-horizonte-decision/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V16-horizonte-decisao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V16-gorizont-resheniy/ru.html" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hans.html" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V16-decision-horizon/ko.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V16-decision-horizon/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hant.html" />
     <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V16-decision-horizon/yue.html" />
     <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V16-decision-horizon/hi.html" />
     <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V16-decision-horizon/tr.html" />
@@ -1661,9 +2461,16 @@
     <loc>https://the-gesamtschau.de/video/V16-decision-horizon/ar.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V16-entscheidungshorizont/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V16-decision-horizon/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V16-horizon-decision/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V16-horizonte-decision/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V16-horizonte-decisao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V16-gorizont-resheniy/ru.html" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hans.html" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V16-decision-horizon/ko.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V16-decision-horizon/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hant.html" />
     <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V16-decision-horizon/yue.html" />
     <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V16-decision-horizon/hi.html" />
     <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V16-decision-horizon/tr.html" />
@@ -1685,9 +2492,16 @@
     <loc>https://the-gesamtschau.de/video/V16-decision-horizon/sq.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V16-entscheidungshorizont/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V16-decision-horizon/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V16-horizon-decision/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V16-horizonte-decision/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V16-horizonte-decisao/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V16-gorizont-resheniy/ru.html" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hans.html" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V16-decision-horizon/ko.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V16-decision-horizon/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V16-decision-horizon/zh-hant.html" />
     <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V16-decision-horizon/yue.html" />
     <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V16-decision-horizon/hi.html" />
     <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V16-decision-horizon/tr.html" />
