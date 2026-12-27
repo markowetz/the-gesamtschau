@@ -2,16 +2,16 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://the-gesamtschau.de/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <video:video>
-      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V21.jpg</video:thumbnail_loc>
-      <video:title>How small can the group be that founds a digital economic space?</video:title>
-      <video:description>A standard needs a community that already carries the contradictions of the future market: three stages of the value chain, three competing suppliers each, from at least three countries. This Minimal Viable Community (a term coined by Alex Markowetz) needs fair rules because no one can rule, and so becomes the crystallization point of a digital economic space.</video:description>
-      <video:content_loc>https://archive.org/download/the-gesamtschau-v21-minimal-viable-community/en-V21-minimal-viable-community-mesh-rw.mp4</video:content_loc>
-      <video:duration>130</video:duration>
-      <video:publication_date>2026-12-20</video:publication_date>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V22.jpg</video:thumbnail_loc>
+      <video:title>GSM: Europe's greatest digital success story that hardly anyone tells</video:title>
+      <video:description>In the 1980s, a car phone stopped working at the border. Instead of buying a turnkey system, European states and operators formed a community, standardized the interfaces rather than the devices – and with GSM created a world market with billions of connections. Today's task: to repeat that success story, this time at the application layer.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v22-gsm/en-V22-gsm-mesh-rw.mp4</video:content_loc>
+      <video:duration>267</video:duration>
+      <video:publication_date>2026-12-27</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:uploader info="https://the-gesamtschau.de/">Alex Markowetz</video:uploader>
     </video:video>
@@ -410,6 +410,533 @@
     <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/id.html" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/ar.html" />
     <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/sq.html" />
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V22-gsm/de.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V22-gsm/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V22-gsm/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V22-gsm/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V22-gsm/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V22-gsm/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V22-gsm/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V22-gsm/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V22-gsm/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V22-gsm/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V22-gsm/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V22-gsm/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V22-gsm/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V22-gsm/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V22-gsm/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V22-gsm/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V22-gsm/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V22-gsm/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V22.jpg</video:thumbnail_loc>
+      <video:title>GSM: Europas größte digitale Erfolgsgeschichte, die kaum jemand erzählt</video:title>
+      <video:description>In den Achtzigerjahren endete ein Autotelefon an der Grenze. Statt ein schlüsselfertiges System zu kaufen, gründeten europäische Staaten und Netzbetreiber eine Gemeinschaft, normten die Schnittstellen statt der Geräte – und schufen mit GSM einen Weltmarkt mit Milliarden Anschlüssen. Die Aufgabe heute: dieselbe Erfolgsgeschichte wiederholen, diesmal auf der Anwendungsebene.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v22-gsm/de-V22-gsm-mesh-rw.mp4</video:content_loc>
+      <video:duration>266</video:duration>
+      <video:publication_date>2026-12-27</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V22-gsm/en.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V22-gsm/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V22-gsm/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V22-gsm/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V22-gsm/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V22-gsm/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V22-gsm/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V22-gsm/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V22-gsm/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V22-gsm/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V22-gsm/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V22-gsm/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V22-gsm/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V22-gsm/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V22-gsm/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V22-gsm/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V22-gsm/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V22-gsm/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V22.jpg</video:thumbnail_loc>
+      <video:title>GSM: Europe's greatest digital success story that hardly anyone tells</video:title>
+      <video:description>In the 1980s, a car phone stopped working at the border. Instead of buying a turnkey system, European states and operators formed a community, standardized the interfaces rather than the devices – and with GSM created a world market with billions of connections. Today's task: to repeat that success story, this time at the application layer.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v22-gsm/en-V22-gsm-mesh-rw.mp4</video:content_loc>
+      <video:duration>267</video:duration>
+      <video:publication_date>2026-12-27</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V22-gsm/fr.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V22-gsm/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V22-gsm/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V22-gsm/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V22-gsm/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V22-gsm/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V22-gsm/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V22-gsm/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V22-gsm/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V22-gsm/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V22-gsm/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V22-gsm/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V22-gsm/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V22-gsm/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V22-gsm/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V22-gsm/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V22-gsm/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V22-gsm/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V22.jpg</video:thumbnail_loc>
+      <video:title>GSM : la plus grande réussite numérique de l'Europe, que presque personne ne raconte</video:title>
+      <video:description>Dans les années 1980, un téléphone de voiture s'arrêtait à la frontière. Au lieu d'acheter un système clés en main, des États et opérateurs européens ont formé une communauté, normalisé les interfaces plutôt que les appareils – et créé avec le GSM un marché mondial de plusieurs milliards de connexions. La tâche d'aujourd'hui : répéter cette réussite, cette fois au niveau des applications.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v22-gsm/fr-V22-gsm-mesh-rw.mp4</video:content_loc>
+      <video:duration>281</video:duration>
+      <video:publication_date>2026-12-27</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V22-gsm/es.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V22-gsm/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V22-gsm/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V22-gsm/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V22-gsm/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V22-gsm/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V22-gsm/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V22-gsm/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V22-gsm/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V22-gsm/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V22-gsm/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V22-gsm/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V22-gsm/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V22-gsm/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V22-gsm/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V22-gsm/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V22-gsm/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V22-gsm/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V22.jpg</video:thumbnail_loc>
+      <video:title>GSM: el mayor éxito digital de Europa, que casi nadie cuenta</video:title>
+      <video:description>En los años ochenta, un teléfono de coche dejaba de funcionar en la frontera. En lugar de comprar un sistema llave en mano, Estados y operadores europeos formaron una comunidad, normalizaron las interfaces en vez de los aparatos y, con el GSM, crearon un mercado mundial con miles de millones de conexiones. La tarea de hoy: repetir ese éxito, esta vez en la capa de aplicaciones.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v22-gsm/es-V22-gsm-mesh-rw.mp4</video:content_loc>
+      <video:duration>289</video:duration>
+      <video:publication_date>2026-12-27</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V22-gsm/pt.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V22-gsm/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V22-gsm/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V22-gsm/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V22-gsm/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V22-gsm/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V22-gsm/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V22-gsm/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V22-gsm/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V22-gsm/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V22-gsm/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V22-gsm/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V22-gsm/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V22-gsm/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V22-gsm/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V22-gsm/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V22-gsm/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V22-gsm/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V22.jpg</video:thumbnail_loc>
+      <video:title>GSM: o maior sucesso digital da Europa, que quase ninguém conta</video:title>
+      <video:description>Nos anos oitenta, um telefone de carro parava de funcionar na fronteira. Em vez de comprar um sistema chave na mão, Estados e operadoras europeias formaram uma comunidade, padronizaram as interfaces em vez dos aparelhos e, com o GSM, criaram um mercado mundial com bilhões de conexões. A tarefa de hoje: repetir esse sucesso, desta vez na camada de aplicações.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v22-gsm/pt-V22-gsm-mesh-rw.mp4</video:content_loc>
+      <video:duration>268</video:duration>
+      <video:publication_date>2026-12-27</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V22-gsm/ru.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V22-gsm/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V22-gsm/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V22-gsm/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V22-gsm/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V22-gsm/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V22-gsm/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V22-gsm/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V22-gsm/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V22-gsm/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V22-gsm/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V22-gsm/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V22-gsm/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V22-gsm/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V22-gsm/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V22-gsm/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V22-gsm/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V22-gsm/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V22.jpg</video:thumbnail_loc>
+      <video:title>GSM: крупнейший цифровой успех Европы, о котором почти никто не рассказывает</video:title>
+      <video:description>В 1980-е автомобильный телефон замолкал на границе. Вместо того чтобы купить систему под ключ, европейские государства и операторы создали сообщество, стандартизировали интерфейсы, а не устройства, и с GSM построили мировой рынок с миллиардами подключений. Задача сегодня: повторить этот успех, на этот раз на уровне приложений.</video:description>
+      <video:content_loc>https://archive.org/download/the-gesamtschau-v22-gsm/ru-V22-gsm-mesh-rw.mp4</video:content_loc>
+      <video:duration>288</video:duration>
+      <video:publication_date>2026-12-27</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V22-gsm/zh-hans.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V22-gsm/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V22-gsm/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V22-gsm/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V22-gsm/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V22-gsm/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V22-gsm/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V22-gsm/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V22-gsm/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V22-gsm/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V22-gsm/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V22-gsm/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V22-gsm/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V22-gsm/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V22-gsm/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V22-gsm/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V22-gsm/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V22-gsm/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V22.jpg</video:thumbnail_loc>
+      <video:title>GSM：几乎没人讲的欧洲最大数字成功故事</video:title>
+      <video:description>上世纪80年代，车载电话一到边境就不能用了。欧洲各国和网络运营商没有购买交钥匙系统，而是组成一个共同体，把接口而不是设备标准化，用GSM创造了一个拥有数十亿连接的世界市场。今天的任务：重演这个成功故事，这一次是在应用层。</video:description>
+      <video:player_loc>https://www.youtube.com/embed/2OKSKJUXPqE</video:player_loc>
+      <video:duration>291</video:duration>
+      <video:publication_date>2026-12-27</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V22-gsm/ko.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V22-gsm/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V22-gsm/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V22-gsm/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V22-gsm/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V22-gsm/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V22-gsm/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V22-gsm/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V22-gsm/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V22-gsm/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V22-gsm/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V22-gsm/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V22-gsm/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V22-gsm/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V22-gsm/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V22-gsm/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V22-gsm/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V22-gsm/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V22.jpg</video:thumbnail_loc>
+      <video:title>GSM: 거의 아무도 이야기하지 않는 유럽 최대의 디지털 성공 스토리</video:title>
+      <video:description>1980년대, 자동차 전화는 국경에서 끊겼습니다. 유럽의 국가들과 통신 사업자들은 턴키 시스템을 사는 대신 공동체를 만들고, 기기가 아니라 인터페이스를 표준화해 GSM으로 수십억 회선의 세계 시장을 만들었습니다. 오늘의 과제: 그 성공 스토리를 이번에는 애플리케이션 계층에서 되풀이하는 것.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Nen5JwPngug</video:player_loc>
+      <video:duration>301</video:duration>
+      <video:publication_date>2026-12-27</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V22-gsm/ja.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V22-gsm/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V22-gsm/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V22-gsm/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V22-gsm/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V22-gsm/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V22-gsm/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V22-gsm/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V22-gsm/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V22-gsm/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V22-gsm/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V22-gsm/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V22-gsm/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V22-gsm/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V22-gsm/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V22-gsm/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V22-gsm/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V22-gsm/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V22.jpg</video:thumbnail_loc>
+      <video:title>GSM：ほとんど語られない、ヨーロッパ最大のデジタル成功物語</video:title>
+      <video:description>1980年代、自動車電話は国境で通じなくなりました。ヨーロッパの国々と通信事業者は、ターンキー方式のシステムを買う代わりに共同体をつくり、端末ではなくインターフェースを標準化して、GSMで数十億回線の世界市場を生み出しました。今日の課題は、その成功物語を、今度はアプリケーション層で繰り返すことです。</video:description>
+      <video:player_loc>https://www.youtube.com/embed/ourfcfGlf_Y</video:player_loc>
+      <video:duration>330</video:duration>
+      <video:publication_date>2026-12-27</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V22-gsm/zh-hant.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V22-gsm/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V22-gsm/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V22-gsm/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V22-gsm/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V22-gsm/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V22-gsm/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V22-gsm/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V22-gsm/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V22-gsm/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V22-gsm/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V22-gsm/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V22-gsm/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V22-gsm/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V22-gsm/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V22-gsm/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V22-gsm/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V22-gsm/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V22.jpg</video:thumbnail_loc>
+      <video:title>GSM：幾乎沒人講的歐洲最大數位成功故事</video:title>
+      <video:description>1980年代，車用電話一到邊境就不能用了。歐洲各國和電信業者沒有購買統包系統，而是組成一個共同體，把介面而不是裝置標準化，用GSM創造了一個擁有數十億連線的世界市場。今天的任務：重演這個成功故事，這一次是在應用層。</video:description>
+      <video:player_loc>https://www.youtube.com/embed/0QhkcmPdvXU</video:player_loc>
+      <video:duration>292</video:duration>
+      <video:publication_date>2026-12-27</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V22-gsm/yue.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V22-gsm/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V22-gsm/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V22-gsm/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V22-gsm/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V22-gsm/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V22-gsm/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V22-gsm/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V22-gsm/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V22-gsm/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V22-gsm/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V22-gsm/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V22-gsm/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V22-gsm/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V22-gsm/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V22-gsm/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V22-gsm/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V22-gsm/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V22.jpg</video:thumbnail_loc>
+      <video:title>GSM：幾乎冇人講嘅歐洲最大數碼成功故事</video:title>
+      <video:description>1980年代，車載電話一去到邊境就用唔到。歐洲各國同網絡營運商冇買交鑰匙系統，而係組成一個共同體，將介面而唔係部機標準化，用GSM創造咗一個有幾十億用戶嘅世界市場。今日嘅任務：重演呢個成功故事，今次係喺應用層。</video:description>
+      <video:player_loc>https://www.youtube.com/embed/epB5Qcq0eUM</video:player_loc>
+      <video:duration>309</video:duration>
+      <video:publication_date>2026-12-27</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V22-gsm/tr.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V22-gsm/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V22-gsm/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V22-gsm/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V22-gsm/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V22-gsm/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V22-gsm/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V22-gsm/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V22-gsm/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V22-gsm/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V22-gsm/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V22-gsm/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V22-gsm/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V22-gsm/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V22-gsm/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V22-gsm/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V22-gsm/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V22-gsm/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V22.jpg</video:thumbnail_loc>
+      <video:title>GSM: Avrupa'nın neredeyse kimsenin anlatmadığı en büyük dijital başarı hikâyesi</video:title>
+      <video:description>1980'lerde bir araç telefonu sınırda susuyordu. Avrupalı devletler ve işletmeciler anahtar teslim bir sistem satın almak yerine bir topluluk kurdu, cihazları değil arayüzleri standartlaştırdı ve GSM ile milyarlarca bağlantılı bir dünya pazarı yarattı. Bugünün görevi: bu başarı hikâyesini bu kez uygulama katmanında tekrarlamak.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Byr0cMePySg</video:player_loc>
+      <video:duration>277</video:duration>
+      <video:publication_date>2026-12-27</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V22-gsm/fa.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V22-gsm/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V22-gsm/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V22-gsm/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V22-gsm/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V22-gsm/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V22-gsm/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V22-gsm/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V22-gsm/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V22-gsm/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V22-gsm/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V22-gsm/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V22-gsm/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V22-gsm/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V22-gsm/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V22-gsm/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V22-gsm/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V22-gsm/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V22.jpg</video:thumbnail_loc>
+      <video:title>GSM: بزرگ‌ترین داستان موفقیت دیجیتال اروپا که تقریباً کسی تعریفش نمی‌کند</video:title>
+      <video:description>در دهه 1980، تلفن خودرو در مرز از کار می‌افتاد. دولت‌ها و اپراتورهای اروپایی به جای خرید یک سیستم کلید در دست، جامعه‌ای تشکیل دادند، به جای دستگاه‌ها رابط‌ها را استاندارد کردند و با GSM بازاری جهانی با میلیاردها اشتراک ساختند. وظیفه امروز: تکرار همین داستان موفقیت، این بار در لایه کاربرد.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/r2N_-qWV-WA</video:player_loc>
+      <video:duration>325</video:duration>
+      <video:publication_date>2026-12-27</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V22-gsm/hi.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V22-gsm/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V22-gsm/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V22-gsm/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V22-gsm/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V22-gsm/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V22-gsm/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V22-gsm/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V22-gsm/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V22-gsm/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V22-gsm/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V22-gsm/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V22-gsm/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V22-gsm/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V22-gsm/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V22-gsm/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V22-gsm/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V22-gsm/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V22.jpg</video:thumbnail_loc>
+      <video:title>GSM: यूरोप की सबसे बड़ी डिजिटल सफलता की कहानी, जिसे शायद ही कोई सुनाता है</video:title>
+      <video:description>1980 के दशक में कार फ़ोन सीमा पर पहुँचते ही बंद हो जाता था। एक टर्नकी सिस्टम ख़रीदने की जगह यूरोप के राज्यों और ऑपरेटरों ने एक समुदाय बनाया, उपकरणों की जगह इंटरफ़ेस का मानक बनाया, और GSM के साथ अरबों कनेक्शन वाला एक विश्व बाज़ार खड़ा किया। आज का काम: इसी सफलता की कहानी को दोहराना, इस बार ऐप्लिकेशन लेयर पर।</video:description>
+      <video:player_loc>https://www.youtube.com/embed/UXaH629_Gj8</video:player_loc>
+      <video:duration>316</video:duration>
+      <video:publication_date>2026-12-27</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V22-gsm/id.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V22-gsm/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V22-gsm/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V22-gsm/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V22-gsm/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V22-gsm/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V22-gsm/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V22-gsm/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V22-gsm/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V22-gsm/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V22-gsm/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V22-gsm/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V22-gsm/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V22-gsm/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V22-gsm/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V22-gsm/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V22-gsm/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V22-gsm/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V22.jpg</video:thumbnail_loc>
+      <video:title>GSM: kisah sukses digital terbesar Eropa yang hampir tak pernah diceritakan</video:title>
+      <video:description>Pada tahun 1980-an, telepon mobil berhenti berfungsi di perbatasan. Alih-alih membeli sistem siap pakai, negara-negara dan operator Eropa membentuk sebuah komunitas, menstandarkan antarmuka alih-alih perangkat, dan dengan GSM menciptakan pasar dunia dengan miliaran sambungan. Tugas hari ini: mengulang kisah sukses itu, kali ini di lapisan aplikasi.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/uR8g2FI3rgY</video:player_loc>
+      <video:duration>291</video:duration>
+      <video:publication_date>2026-12-27</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V22-gsm/ar.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V22-gsm/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V22-gsm/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V22-gsm/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V22-gsm/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V22-gsm/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V22-gsm/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V22-gsm/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V22-gsm/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V22-gsm/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V22-gsm/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V22-gsm/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V22-gsm/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V22-gsm/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V22-gsm/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V22-gsm/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V22-gsm/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V22-gsm/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V22.jpg</video:thumbnail_loc>
+      <video:title>GSM: أعظم قصة نجاح رقمية في أوروبا، ولا يكاد أحد يرويها</video:title>
+      <video:description>في ثمانينيات القرن العشرين، كان هاتف السيارة يتوقف عن العمل عند الحدود. وبدلًا من شراء نظام جاهز بتسليم مفتاح، شكّلت الدول والمشغلون الأوروبيون مجتمعًا، ووحّدوا الواجهات لا الأجهزة، فأنشأوا بنظام GSM سوقًا عالمية بمليارات الاشتراكات. ومهمة اليوم: تكرار قصة النجاح هذه، ولكن هذه المرة في طبقة التطبيقات.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/5-OrTHGi50I</video:player_loc>
+      <video:duration>338</video:duration>
+      <video:publication_date>2026-12-27</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://the-gesamtschau.de/video/V22-gsm/sq.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V22-gsm/de.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V22-gsm/en.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://the-gesamtschau.de/video/V22-gsm/fr.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://the-gesamtschau.de/video/V22-gsm/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://the-gesamtschau.de/video/V22-gsm/pt.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://the-gesamtschau.de/video/V22-gsm/ru.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://the-gesamtschau.de/video/V22-gsm/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://the-gesamtschau.de/video/V22-gsm/ko.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://the-gesamtschau.de/video/V22-gsm/ja.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://the-gesamtschau.de/video/V22-gsm/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://the-gesamtschau.de/video/V22-gsm/yue.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://the-gesamtschau.de/video/V22-gsm/tr.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://the-gesamtschau.de/video/V22-gsm/fa.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://the-gesamtschau.de/video/V22-gsm/hi.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://the-gesamtschau.de/video/V22-gsm/id.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://the-gesamtschau.de/video/V22-gsm/ar.html" />
+    <xhtml:link rel="alternate" hreflang="sq" href="https://the-gesamtschau.de/video/V22-gsm/sq.html" />
+    <video:video>
+      <video:thumbnail_loc>https://the-gesamtschau.de/videos/V22.jpg</video:thumbnail_loc>
+      <video:title>GSM: Historia më e madhe dixhitale e suksesit të Europës që pothuajse askush nuk e tregon</video:title>
+      <video:description>Në vitet tetëdhjetë, një telefon makine heshtë në kufi. Shtetet dhe operatorët evropianë, në vend që të blinin një sistem çelësi në dorë, themeluan një komunitet, standardizuan ndërfaqet dhe jo pajisjet, dhe krijuan me GSM një treg botëror me miliarda lidhje. Detyra e sotme: të përsëritet kjo histori suksesi, këtë herë në shtresën e aplikimit.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/p0NbAlkyBxE</video:player_loc>
+      <video:duration>298</video:duration>
+      <video:publication_date>2026-12-27</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
   <url>
     <loc>https://the-gesamtschau.de/video/V21-minimal-viable-community/de.html</loc>
