@@ -18,9 +18,9 @@ SHOWS = {
     'pt': '75730',
     'fr': '75731',
     'ru': '75734',
-    # 10 neue Shows (2026-12-13; podcast-production gs_common NEW_LANGS)
+    # 11 neue Shows (2026-12-13, sq seit 2026-12-30; podcast-production gs_common NEW_LANGS)
     'ja': '86826', 'ko': '86836', 'zh-hans': '86829', 'zh-hant': '86827', 'yue': '86830',
-    'tr': '86833', 'fa': '86835', 'hi': '86831', 'id': '86834', 'ar': '86832',
+    'tr': '86833', 'fa': '86835', 'hi': '86831', 'id': '86834', 'ar': '86832', 'sq': '86870',
 }
 
 episode_ids = {}

@@ -328,7 +328,8 @@
            data-episode-fa="7b0e34b3"
            data-episode-hi="ea0d128a"
            data-episode-id="a38b98a4"
-           data-episode-ar="895b50f7"></div>
+           data-episode-ar="895b50f7"
+           data-episode-sq="d1a70e4a"></div>
       <div class="platform-links">
         <a id="spotify-link" href="https://open.spotify.com/show/4psTvnCyofQGobrBVnlsoS" target="_blank" rel="noopener">
           <img src="icons/spotify.png" alt="" /> Spotify
@@ -666,6 +667,7 @@
       'hi': 'https://feeds.transistor.fm/the-gesamtschau-e0589922-b57b-4007-b79c-6587d57da1c5',
       'id': 'https://feeds.transistor.fm/the-gesamtschau-bahasa-indonesia',
       'ar': 'https://feeds.transistor.fm/the-gesamtschau-fae50605-9a88-4cbb-afc1-fa8cb64867bc',
+      'sq': 'https://feeds.transistor.fm/the-gesamtchau-squip',
     };
 
     // Videos: neuestes Video aus videos.json, Sprache folgt der Sprachwahl
@@ -721,7 +723,9 @@
       } catch (e) { /* Sektion bleibt verborgen */ }
     }
 
-    const pick = (m, lang) => m[lang] || m.en;   // fehlende Sprache (z. B. sq ohne Podcast) → Englisch
+    const pick = (m, lang) => m[lang] || m.en;   // fehlende Sprache → Englisch
+    // Verzeichnis, in dem die Show dieser Sprache nicht steht (sq bei Spotify und Apple): Knopf ausblenden
+    const showOrHide = (a, url) => { a.style.display = url ? '' : 'none'; if (url) a.href = url; };
     window.onLangChange = lang => {      // nach js/lang.js: setLang() → Texte, Knöpfe, dann dies
       currentLang = lang;
       const ytLink = document.getElementById('youtube-link');
@@ -729,9 +733,9 @@
       const rssLink = document.getElementById('rss-link');
       if (rssLink) rssLink.href = pick(RSS_FEEDS, lang);
       const spotifyLink = document.getElementById('spotify-link');
-      if (spotifyLink) spotifyLink.href = pick(SPOTIFY_URLS, lang);
+      if (spotifyLink) showOrHide(spotifyLink, SPOTIFY_URLS[lang]);
       const appleLink = document.getElementById('apple-link');
-      if (appleLink) appleLink.href = pick(APPLE_URLS, lang);
+      if (appleLink) showOrHide(appleLink, APPLE_URLS[lang]);
       const transistorLink = document.getElementById('transistor-link');
       const player = document.getElementById('podcast-player');
       if (transistorLink && player) {
