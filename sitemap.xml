@@ -816,7 +816,7 @@
   </url>
   <url>
     <loc>https://the-gesamtschau.de/video/V22-gsm/hi.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V22-gsm/de.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V22-gsm/en.html" />
@@ -839,9 +839,9 @@
       <video:thumbnail_loc>https://the-gesamtschau.de/videos/V22.jpg</video:thumbnail_loc>
       <video:title>GSM: यूरोप की सबसे बड़ी डिजिटल सफलता की कहानी, जिसे शायद ही कोई सुनाता है</video:title>
       <video:description>1980 के दशक में कार फ़ोन सीमा पर पहुँचते ही बंद हो जाता था। एक टर्नकी सिस्टम ख़रीदने की जगह यूरोप के राज्यों और ऑपरेटरों ने एक समुदाय बनाया, उपकरणों की जगह इंटरफ़ेस का मानक बनाया, और GSM के साथ अरबों कनेक्शन वाला एक विश्व बाज़ार खड़ा किया। आज का काम: इसी सफलता की कहानी को दोहराना, इस बार ऐप्लिकेशन लेयर पर।</video:description>
-      <video:player_loc>https://www.youtube.com/embed/UXaH629_Gj8</video:player_loc>
-      <video:duration>316</video:duration>
-      <video:publication_date>2026-12-27</video:publication_date>
+      <video:player_loc>https://www.youtube.com/embed/ZJ5uHRwJZkI</video:player_loc>
+      <video:duration>289</video:duration>
+      <video:publication_date>2026-12-31</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -1870,7 +1870,7 @@
   </url>
   <url>
     <loc>https://the-gesamtschau.de/video/V20-interoperability/hi.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V20-interoperabilitaet/de.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V20-interoperability/en.html" />
@@ -1893,9 +1893,9 @@
       <video:thumbnail_loc>https://the-gesamtschau.de/videos/V20.jpg</video:thumbnail_loc>
       <video:title>क्या प्लेटफ़ॉर्म का एकाधिकार डिजिटलीकरण की क़ीमत है?</video:title>
       <video:description>अगर हर कंपनी हर दूसरी कंपनी से कारोबार करना चाहे, तो जोड़ने की मेहनत N² के साथ बढ़ती है। प्लेटफ़ॉर्म इसे N तक घटाता है, पर बीच में एक ताक़त बन जाता है; इंटरऑपरेबिलिटी, यानी मानक बनी कारोबारी प्रक्रियाएँ, भी इसे N तक घटाती है और सबको सबसे सीधे कारोबार करने देती है।</video:description>
-      <video:player_loc>https://www.youtube.com/embed/G7WPD7odU_c</video:player_loc>
-      <video:duration>166</video:duration>
-      <video:publication_date>2026-12-13</video:publication_date>
+      <video:player_loc>https://www.youtube.com/embed/eDmqoVF26pQ</video:player_loc>
+      <video:duration>162</video:duration>
+      <video:publication_date>2026-12-31</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -3389,7 +3389,7 @@
   </url>
   <url>
     <loc>https://the-gesamtschau.de/video/V15-hierarchy/hi.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://the-gesamtschau.de/video/V15-hierarchie/de.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://the-gesamtschau.de/video/V15-hierarchy/en.html" />
@@ -3412,9 +3412,9 @@
       <video:thumbnail_loc>https://the-gesamtschau.de/videos/V15.jpg</video:thumbnail_loc>
       <video:title>किसी पदानुक्रम की कमज़ोरियाँ उसके लोगों की वजह से हैं, या उसके ढाँचे की वजह से?</video:title>
       <video:description>ढाँचे की वजह से: सरकारी विभागों और कॉरपोरेशनों में एक जैसा, पदानुक्रम ख़ुद आमदनी की खाई बनाता है, हर पदोन्नति पर छानता है और बाहर दुश्मन की छवि गढ़ता है। डिजिटलीकरण पदानुक्रमों का क्षरण करता है और उनकी जगह नेटवर्क लाता है।</video:description>
-      <video:player_loc>https://www.youtube.com/embed/eq2se5_-3Hc</video:player_loc>
-      <video:duration>110</video:duration>
-      <video:publication_date>2026-12-12</video:publication_date>
+      <video:player_loc>https://www.youtube.com/embed/OApbxBhvKkI</video:player_loc>
+      <video:duration>104</video:duration>
+      <video:publication_date>2026-12-31</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
