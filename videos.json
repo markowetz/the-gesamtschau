@@ -397,6 +397,142 @@
    }
   },
   {
+   "id": "V19",
+   "thumb": "videos/V19.jpg",
+   "duration": 89.0,
+   "published": "2027-01-01T09:01:04",
+   "title": {
+    "de": "Warum zerbricht eine starre Ordnung am ersten großen Schock?",
+    "en": "Why does a rigid order break at the first big shock?",
+    "fr": "Pourquoi un ordre rigide se brise-t-il au premier grand choc ?",
+    "es": "¿Por qué un orden rígido se rompe con el primer gran choque?",
+    "pt": "Por que uma ordem rígida se quebra no primeiro grande choque?",
+    "ru": "Почему жёсткий порядок ломается при первом же сильном ударе?",
+    "ja": "なぜ硬直した秩序は、最初の大きな衝撃で壊れてしまうのでしょうか？",
+    "ko": "경직된 질서는 왜 첫 번째 큰 충격에 무너질까요?",
+    "zh-hans": "为什么僵化的秩序，一遇到大冲击就会崩溃？",
+    "zh-hant": "為什麼僵化的秩序，一遇到大衝擊就會崩潰？",
+    "yue": "點解僵化嘅秩序，一遇到大衝擊就會崩潰？",
+    "tr": "Katı bir düzen neden ilk büyük şokta kırılır?",
+    "id": "Mengapa tatanan yang kaku patah pada guncangan besar pertama?",
+    "hi": "एक कठोर व्यवस्था पहले बड़े झटके में ही क्यों टूट जाती है?",
+    "ar": "لماذا ينكسر النظام الجامد عند أول صدمة كبيرة؟",
+    "fa": "چرا یک نظم خشک در نخستین شوک بزرگ می‌شکند؟",
+    "sq": "Pse një rend i ngurtë thyhet me goditjen e parë të madhe?"
+   },
+   "description": {
+    "de": "Nach Ashbys Gesetz fängt ein System einen Stoß von außen nur so gut auf, wie es sich innen umbauen kann. Konzerne, Ämter und Lieferketten brauchen dafür Monate bis Jahre, Maschinen Millisekunden. Bestehen werden Systeme, die sich im Tempo von Software umbauen.",
+    "en": "According to Ashby's law, a system can absorb a blow from outside only as well as it can rebuild itself inside. Corporations, agencies and supply chains need months to years for that, machines need milliseconds. The systems that last will rebuild themselves at the speed of software.",
+    "fr": "Selon la loi d'Ashby, un système n'encaisse un choc extérieur que dans la mesure où il peut se transformer de l'intérieur. Entreprises, administrations et chaînes d'approvisionnement ont besoin de mois, voire d'années, les machines de millisecondes. Les systèmes qui dureront se transformeront au rythme du logiciel.",
+    "es": "Según la ley de Ashby, un sistema solo absorbe un golpe externo en la medida en que puede transformarse por dentro. Empresas, administraciones y cadenas de suministro necesitan meses o años para ello; las máquinas, milisegundos. Perdurarán los sistemas que se transformen al ritmo del software.",
+    "pt": "Segundo a lei de Ashby, um sistema só absorve um choque externo na medida em que consegue se transformar por dentro. Empresas, órgãos públicos e cadeias de fornecimento precisam de meses a anos para isso; as máquinas, de milissegundos. Vão durar os sistemas que se transformam no ritmo do software.",
+    "ru": "По закону Эшби система выдерживает удар извне лишь настолько, насколько способна перестроиться изнутри. Корпорациям, ведомствам и цепочкам поставок для этого нужны месяцы и годы, машинам – миллисекунды. Выстоят системы, которые перестраиваются со скоростью программ.",
+    "ja": "アシュビーの法則によれば、システムが外からの打撃を受け止められるのは、内側で自らを組み替えられる程度までです。大企業や役所やサプライチェーンにはそのために何か月から何年もかかり、機械ならミリ秒で済みます――生き残るのは、ソフトウェアの速さで組み替わるシステムです。",
+    "ko": "애시비의 법칙에 따르면 시스템은 밖에서 오는 타격을, 안에서 스스로를 재편할 수 있는 만큼만 견뎌 냅니다. 대기업, 정부 기관, 공급망은 그러는 데 몇 달에서 몇 년이 걸리지만 기계는 밀리초면 충분하며, 살아남는 것은 소프트웨어의 속도로 재편하는 시스템입니다.",
+    "zh-hans": "根据阿什比定律，一个系统能承受多大的外部打击，取决于它在内部能多好地重组自己。大企业、政府机关和供应链为此需要几个月到几年，机器只需要几毫秒——能留下来的，是以软件的速度重组自己的系统。",
+    "zh-hant": "根據艾希比定律，一個系統能承受多大的外部打擊，取決於它在內部能多好地重組自己。大企業、政府機關和供應鏈為此需要幾個月到幾年，機器只需要幾毫秒——能留下來的，是以軟體的速度重組自己的系統。",
+    "yue": "根據艾希比定律，一個系統可以承受幾大嘅外來打擊，取決於佢喺內部可以幾好咁重組自己。大企業、政府部門同供應鏈要用幾個月到幾年，機器只要幾毫秒——可以留低嘅，係用軟件嘅速度重組自己嘅系統。",
+    "tr": "Ashby yasasına göre bir sistem dışarıdan gelen bir darbeyi ancak içeride kendini yeniden kurabildiği ölçüde karşılayabilir. Şirketler, devlet daireleri ve tedarik zincirleri bunun için aylar, hatta yıllar harcar; makineler ise milisaniyeler – kalıcı olacak sistemler kendini yazılım hızında yeniden kuranlardır.",
+    "id": "Menurut hukum Ashby, sebuah sistem hanya dapat menahan pukulan dari luar sebaik kemampuannya membangun ulang dirinya dari dalam. Korporasi, instansi pemerintah, dan rantai pasok butuh berbulan-bulan hingga bertahun-tahun untuk itu, mesin hanya milidetik – sistem yang bertahan adalah yang membangun ulang dirinya secepat perangkat lunak.",
+    "hi": "ऐशबी के नियम के अनुसार कोई व्यवस्था बाहर के धक्के को उतना ही झेल पाती है, जितना वह भीतर से ख़ुद को नए सिरे से गढ़ सकती है। बड़ी कंपनियों, सरकारी दफ़्तरों और आपूर्ति शृंखलाओं को इसमें महीनों से बरसों लगते हैं, मशीनों को मिलीसेकंड – टिकेंगी वही व्यवस्थाएँ, जो सॉफ़्टवेयर की रफ़्तार से ख़ुद को गढ़ती हैं।",
+    "ar": "بحسب قانون آشبي، لا يمتص النظام ضربة من الخارج إلا بقدر ما يستطيع إعادة بناء نفسه من الداخل. تحتاج الشركات الكبرى والهيئات الحكومية وسلاسل التوريد إلى شهور أو سنوات لذلك، والآلات إلى أجزاء من الثانية، والأنظمة التي ستبقى هي التي تعيد بناء نفسها بسرعة البرمجيات.",
+    "fa": "بنا بر قانون اشبی، یک سیستم ضربه بیرونی را فقط به اندازه توانش در بازسازی درونی تاب می‌آورد. شرکت‌های بزرگ، ادارات و زنجیره‌های تأمین برای این کار ماه‌ها تا سال‌ها وقت لازم دارند و ماشین‌ها میلی‌ثانیه‌ها؛ سیستم‌هایی می‌مانند که خود را با سرعت نرم‌افزار بازسازی کنند.",
+    "sq": "Sipas ligjit të Ashby-t, një sistem e absorbon një goditje nga jashtë vetëm aq mirë sa mund të rindërtohet nga brenda. Korporatat, institucionet dhe zinxhirët e furnizimit shpenzojnë për këtë muaj, madje vite; makinat shpenzojnë milisekonda – sistemet që do të mbijetojnë janë ato që rindërtohen me shpejtësinë e softuerit."
+   },
+   "youtube": {
+    "de": "UEBkoRaAiqg",
+    "en": "-dhpRA4T-g4",
+    "fr": "1kTNxtWdqLk",
+    "es": "gBP51RBK1zs",
+    "pt": "3Isb9706doA",
+    "ru": "rage0g8YZbM",
+    "ja": "WEhCusbMLQI",
+    "ko": "NZy2HIdytw4",
+    "zh-hans": "Y1_QtZNRJDY",
+    "zh-hant": "-L8IHWdvi8s",
+    "yue": "Xm_yjy-hqEw",
+    "tr": "gcn9lGb2uc4",
+    "id": "miQbR4AsgGs",
+    "hi": "I4FGC20qTrU",
+    "ar": "6yeMx2AwMxQ",
+    "fa": "GCfu6k0vQJE",
+    "sq": "jDufO32o9K0"
+   },
+   "mp4": {
+    "de": "https://archive.org/download/the-gesamtschau-v19-variety/de-V19-varietaet-mesh-rw.mp4",
+    "en": "https://archive.org/download/the-gesamtschau-v19-variety/en-V19-variety-mesh-rw.mp4",
+    "fr": "https://archive.org/download/the-gesamtschau-v19-variety/fr-V19-variete-mesh-rw.mp4",
+    "es": "https://archive.org/download/the-gesamtschau-v19-variety/es-V19-variedad-mesh-rw.mp4",
+    "pt": "https://archive.org/download/the-gesamtschau-v19-variety/pt-V19-variedade-mesh-rw.mp4",
+    "ru": "https://archive.org/download/the-gesamtschau-v19-variety/ru-V19-raznoobrazie-mesh-rw.mp4"
+   },
+   "archive": "https://archive.org/details/the-gesamtschau-v19-variety",
+   "license": "CC BY-ND 4.0",
+   "posts": {
+    "Bluesky": {
+     "de": "https://bsky.app/profile/the-gesamtschau-de.bsky.social/post/3n5zo6lp65t2h",
+     "en": "https://bsky.app/profile/the-gesamtschau-en.bsky.social/post/3n5zobmwrgj2g",
+     "fr": "https://bsky.app/profile/the-gesamtschau-fr.bsky.social/post/3n5zoepietv2n",
+     "es": "https://bsky.app/profile/the-gesamtschau-es.bsky.social/post/3n5zohmewte2y",
+     "pt": "https://bsky.app/profile/the-gesamtschau-pt.bsky.social/post/3n5zolbh4tz23",
+     "ru": "https://bsky.app/profile/the-gesamtschau-ru.bsky.social/post/3n5zoogxngl2y"
+    },
+    "Telegram": {
+     "de": "https://t.me/the_gesamtschau_de/14",
+     "fr": "https://t.me/the_gesamtschau_fr/14",
+     "es": "https://t.me/the_gesamtschau_es/14",
+     "pt": "https://t.me/the_gesamtschau_pt/14",
+     "ru": "https://t.me/the_gesamtschau_ru/14"
+    },
+    "Mastodon": {
+     "de": "https://mastodon.social/@The_Gesamtschau/117885496250066047",
+     "en": "https://mastodon.social/@the_gesamtschau_en/117885498850634482",
+     "fr": "https://mastodon.social/@the_gesamtschau_fr/117885501821840736",
+     "es": "https://mastodon.social/@the_gesamtschau_es/117885504231649870",
+     "pt": "https://mastodon.social/@the_gesamtschau_pt/117885506751606107",
+     "ru": "https://mastodon.social/@the_gesamtschau_ru/117885509749669704"
+    },
+    "Facebook": {
+     "en": "https://www.facebook.com/637436586112398/videos/3027409434294931/"
+    },
+    "Instagram": {},
+    "Threads": {},
+    "X (en)": {
+     "en": "https://x.com/The_Gesamtschau/status/2138916022858011074"
+    },
+    "YouTube": {
+     "de": "https://www.youtube.com/shorts/UEBkoRaAiqg",
+     "en": "https://www.youtube.com/shorts/-dhpRA4T-g4",
+     "fr": "https://www.youtube.com/shorts/1kTNxtWdqLk",
+     "es": "https://www.youtube.com/shorts/gBP51RBK1zs",
+     "pt": "https://www.youtube.com/shorts/3Isb9706doA",
+     "ru": "https://www.youtube.com/shorts/rage0g8YZbM"
+    },
+    "LinkedIn (en)": {
+     "en": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7544680916363739137/"
+    }
+   },
+   "page": {
+    "de": "video/V19-varietaet/de.html",
+    "en": "video/V19-variety/en.html",
+    "fr": "video/V19-variete/fr.html",
+    "es": "video/V19-variedad/es.html",
+    "pt": "video/V19-variedade/pt.html",
+    "ru": "video/V19-raznoobrazie/ru.html",
+    "zh-hans": "video/V19-variety/zh-hans.html",
+    "ko": "video/V19-variety/ko.html",
+    "ja": "video/V19-variety/ja.html",
+    "zh-hant": "video/V19-variety/zh-hant.html",
+    "yue": "video/V19-variety/yue.html",
+    "tr": "video/V19-variety/tr.html",
+    "fa": "video/V19-variety/fa.html",
+    "hi": "video/V19-variety/hi.html",
+    "id": "video/V19-variety/id.html",
+    "ar": "video/V19-variety/ar.html",
+    "sq": "video/V19-variety/sq.html"
+   }
+  },
+  {
    "id": "V17",
    "thumb": "videos/V17.jpg",
    "duration": 88.0,
@@ -496,8 +632,12 @@
     "Facebook": {
      "en": "https://www.facebook.com/637436586112398/videos/2560914267653108/"
     },
-    "Instagram": {},
-    "Threads": {},
+    "Instagram": {
+     "en": "https://www.instagram.com/reel/DhpP-iMO3Ro/"
+    },
+    "Threads": {
+     "en": "https://www.threads.com/@the_gesamtschau/post/DhpQUFBOO4j"
+    },
     "X (en)": {
      "en": "https://x.com/The_Gesamtschau/status/2136385593705697596"
     },
